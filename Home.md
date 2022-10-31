@@ -123,7 +123,7 @@ Particular pins on converter board ICs will be probed onto in the following step
 17. Remove the LED panel and turn the power supply current limit down to 0.15A. Starting from 0V, turn on the supply and slowly increase the voltage. The pro-micro should light up at about 3.5V. Continue to increase the supply to 24V if current is not exceeding the power supply limit set.
 
 18. Verify that 5V is present on:
-* Pins 2 and 4 of the GPIO header (top photo below)
+* Pins 2 and 4 of the GPIO header (top photo below, showing pin 2)
 * The HV pin of the level shifter board (bottom photo below) – probing to the pin that is labelled as “HV” as opposed to the location in the photo
 
 <p align="center">
@@ -133,3 +133,16 @@ Particular pins on converter board ICs will be probed onto in the following step
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/5V%20Check%20level%20shifter%20voltage.jpg" alt="5V Check level shifter voltage" height="700px"/>
 </p>
+
+19. A further check of the GPIO pins is now optional, but strongly recommended. Since a 3.3V supply is not yet present from the Pi, it is possible that pins 1, 3, 5, 13, 16, 17, and 18 of the GPIO header (along with the fan 3V3 header pin) may show some voltage. A 5V level equal to that on pins 2 and 4 should however not be present elsewhere on the GPIO header. For a continuity test of 5V/3V3/ground with power removed to all pins, the pressed estop will present an additional ground on pin 13.
+
+20. With power applied, download the motor/light test program to the pro-micro by plugging in a micro USB lead to the pro micro. Programming the pro micro should not be performed without the main board feeding power to the pro micro directly, as this will attempt to power all the electronics from the USB connection.
+
+21. Unplug the programming lead from the pro micro, then turn the supply off and increase the current limit to 1.5A. Attach the two led panels (LEDs should never be connected whilst power is applied to the main board, which would result in a current spike). Reapply 24V. The panels should now alternately fade.
+
+22. Turn off the supply, reduce the current limit to 0.15A, disconnect the LED panels and reapply 24V. 
+
+
+
+
+
