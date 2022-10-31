@@ -188,5 +188,5 @@ Particular pins on converter board ICs will be probed onto in the following step
 
 31. Adjust the converter module supplying the Pi as to make the digital supply line to the load cell amplifiers (being supplied from this converter) between 0 to 0.1V above the analogue supply line (e.g. VDD is 0-0.1V above VCC on the HX711 module or the associated pads, as per the photo below). This means with an increase in Pi processing load, or a removal of one of the load cells, the diodes between these rails should avoid conduction.
 
-
+#### 0.1V setup photo ####
 
