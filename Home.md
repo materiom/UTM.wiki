@@ -172,9 +172,9 @@ Particular pins on converter board ICs will be probed onto in the following step
 
 29. Turn on the supply, starting at 0V.  At 2V, the pin of JP1 furthest from the linear regulator on the amplifier board (top photo) should have about 1.2V on it, being provided by the regulator. The pin closest to the regulator should be very close to 0V. At 3.5V when the DC-DC converters start to operate, the two pins should be about 2.5V, with the pin closest to the regulator being brought up via the clamp diodes between the digital and analogue supply rails. The same voltage as measured on the latter should now be present on the analogue power pins on the load cell amplifier  modules, with a slightly higher voltage appearing on the digital power pins (bottom photo). Slowly continue to increase the supply monitoring these pins. The analogue/digital supply rails and voltages on either side of the JP1 jumper should reach 5V and stop increasing.
 
-30. Turn off the supply. Install JP1 on the amplifier board (photo below). Connect both load cells. Attach the raspberry pi to the GPIO connector and connect a keyboard/mouse/screen. Turn up the current limit on the power supply to 3A. Apply power. The rasperry pi should sucesffully boot.
+30. Turn off the supply. Install JP1 on the amplifier board (photo below). Connect both load cells. Attach the raspberry pi to the GPIO connector and connect a keyboard/mouse/screen. Turn up the current limit on the power supply to 3A. Apply power. The raspberry pi should successfully boot.
 
-31. Adjust the converter module suppling the Pi as to make the digital supply line to the load cell amplifiers (being supplied from thus converter) between 0 to 0.1V above the analogue supply line (e.g. VDD is 0-0.1V above VCC on the HX711 module or the associated pads)
+31. Adjust the converter module supplying the Pi as to make the digital supply line to the load cell amplifiers (being supplied from thus converter) between 0 to 0.1V above the analogue supply line (e.g. VDD is 0-0.1V above VCC on the HX711 module or the associated pads). This means with an increase in Pi processing load, or a removal of one of the load cells, the diodes between these rails should avoid conduction.
 
 
 
