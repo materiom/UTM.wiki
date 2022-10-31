@@ -170,7 +170,7 @@ Particular pins on converter board ICs will be probed onto in the following step
 
 28. Turn off the supply and decrease the voltage to zero. Decrease the current limit to 0.2A. Disconnect the actuator and LED panels. Connect the load cell amplifier board via a ribbon cable.
 
-29. Turn on the supply, starting at 0V.  At 2V, the pin of JP1 furthest from the linear regulator on the amplifier board (top photo) should have about 1.2V on it, this being provided by the linear regulator. The pin closest to the regulator should be very close to 0V. At 3.5V when the DC-DC converters start to operate, the two pins should be about 2.5V, with the pin closest to the regulator being brought up via the clamp diodes between the digital and analogue supply rails. The same voltage as measured on the latter should now be present on the analogue power pins on the load cell amplifier  modules, with a slightly higher voltage appearing on the digital power pins (bottom photo). Slowly continue to increase the supply voltage monitoring these pins. The analogue/digital supply rails and voltages on either side of the JP1 jumper should reach 5V and stop increasing with the supply all the way up to 24V.
+29. Turn on the supply, starting at 0V.  At 2V, the pin of JP1 furthest from the linear regulator on the amplifier board (top photo) should have about 1.2V on it, this being provided by the linear regulator. The pin closest to the regulator should be very close to 0V. At 3.5V when the DC-DC converters start to operate, the two pins should be about 2.5V, with the pin closest to the regulator being brought up via the clamp diodes between the digital and analogue supply rails. The same voltage as measured on the latter should now be present on the analogue power pins on the load cell amplifier  modules, with a slightly higher voltage appearing on the digital power pins (bottom photo). Slowly continue to increase the supply voltage monitoring these pins. The analogue/digital supply rails and voltages on either side of the JP1 jumper should reach 5V and stop increasing as the supply voltage is gradually increased all the way up to 24V.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Amplifier%20voltage%20check%201.jpg" alt="Amplifier voltage check 1" height="700px"/>
@@ -180,7 +180,7 @@ Particular pins on converter board ICs will be probed onto in the following step
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Amplifier%20voltage%20check%202.jpg" alt="Amplifier voltage check 2" height="700px"/>
 </p>
 
-30. Turn off the supply. Install JP1 on the amplifier board (photo below). Connect both load cells. Attach the raspberry pi to the GPIO connector and connect a keyboard/mouse/screen. Turn up the current limit on the power supply to 3A. Apply power. The raspberry pi should successfully boot.
+30. Turn off the supply. Install JP1 on the amplifier board (photo below). Connect both load cells. Attach the raspberry pi to the GPIO connector and the cooling fan to the appropriate fan header pins. Connect a keyboard/mouse/screen. Turn up the current limit on the power supply to 3A. Apply power. The raspberry pi should successfully boot.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Amplifier%20jumper%20installed.jpg" alt="Amplifier jumper installed" height="700px"/>
