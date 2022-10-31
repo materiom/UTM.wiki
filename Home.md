@@ -93,3 +93,19 @@ Particular pins on converter board ICs will be probed onto in the following step
 </p>
 
 11. Turn off the supply to reset the crowbar. Rotate the voltage setting pot a few turns counterclockwise to reduce the output. Turn the supply back on again (24V). Adjust the voltage setting pot to produce the desired 12V again.
+
+12. Change the multimeter onto the 10A (or similar range) - usually by changing probe plugs to different sockets. By metering directly across the module output terminals (not the CV/CC +V output and the power supply ground), adjust the output current to 0.7A as shown in the photo below (the 0.1A power supply current limit previously set should be sufficient for this step). This represents a conservative maximum for the lowest rated LED strip - an instrument version 2 suggestion overcomes this permitting use of mismatched LEDs. When probes are removed from a module (or with a bad connection), the voltage overshoot can cause the crowbar to trip and the associated module will stay in constant current mode (red and blue LEDs lit rather than returning to green) in which case turning the supply off and on would be needed to reset the crowbar. Be certain to change the meter leads back to the volts/ohms sockets after performing this current measurement/setup.
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/LED%20Converter%20set%20current.jpg" alt="LED Converter set current" height="700px"/>
+</p>
+
+13. Repeat steps 10-12 for the other CV/CC module (U4, TP2, RV2).
+
+14. Turn the supply voltage down to zero and turn off the supply. Install a LED panel on one of the LED outputs. Turn up the power supply current limit to 1A. Turn on the supply and slowly increase the applied voltage. The LED panel should start to light around 10V. Just after this, the green LED will transition to the blue LED on the associated converter. Current should peak at about 0.7A around 12V , then the red LED will light along with the blue LED (constant current mode). The supply current will fall as supply is increased further to 24V. Return the supply back to 0V, then swap the LED panel to the other output and perform the same test.
+
+15. LED setup is now complete. Turn off the supply. Move both LED jumpers from the setup position into the normal operating position. Note going forward at this point that commanding the LEDs to be off (e.g. zero level control signal from the pro-micro with no running code currently) may result in the panels being off, on dim, or flickering - this is expected and would need additional development work to overcome.
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/LED%20Jumper%20normal%20position.jpg" alt="LED Jumper normal position" height="700px"/>
+</p>
