@@ -24,7 +24,22 @@ Setup process:
 
 ![LED Panel current test](https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/LED%20Panel%20current%20test.jpg)
 
-Particular pins on converter board ICs will be probed onto in the following steps, these are shown in the photo below. Where only one meter probe is visible in the photos, the negative meter probe is attached to the bare wire just soldered to the negative of the DC input jack. The same pin of the large IC is probed to on both the constant voltage (+5V and motor supply boards, U10 and U6) and constant voltage/constant current (LED supply, U1 and U4) DC-DC converter boards. Note in this setup process, the final nylon nuts had yet to be added to fully mount the converter and load cell amplifier boards in place.
+Particular pins on converter board ICs will be probed onto in the following steps, these are shown in the photo below. Where only one meter probe is visible in the photos, the negative meter probe is attached to the bare wire just soldered to the negative of the DC input jack. The same pin of the large IC is probed to on both the constant voltage ("CV", +5V and motor supply boards, U10 and U6) and constant voltage/constant current ("CV/CC", LED supply, U1 and U4) DC-DC converter boards. Note in this setup process, the final nylon nuts had yet to be added to fully mount the converter and load cell amplifier boards in place.
 
 ![LED Converter pins labelled](https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/LED%20Converter%20pins%20labelled.jpg)
 
+3. Adjust trimmer potentiometers to give appropriate initial setup conditions:
+
+    1. Adjust voltage setpoints of all converters such that a 0-50 ohms is present between their +V output and pin 2 (labelled "A" previously) of the switching regulator ICs to achieve a minimum voltage output setting. With the specified modules, this is achieved by rotating the pot nearest the module power input in the case of the CV/CC modules (top photo), or the only pot in the case of the CV modules (bottom photo), counter clockwise. Perform this for all four modules.
+
+![LED Converter set low voltage](https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/LED%20Converter%20set%20low%20voltage.jpg)
+
+![5V Converter set low voltage](https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/5V%20Converter%20set%20low%20voltage.jpg)    
+
+    
+    2. Adjust current setpoints of both CV/CC converters such that 0-50 ohms is present between ground and pin 2 of the op amp IC (labelled “B” previously) to achieve a minimum current output setting. With the specified modules this is by rotating the pot nearest module output, counter clockwise. Then rotate the pot 1 turn clockwise to produce a low non-zero current setting.
+
+![LED Converter set low current](https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/LED%20Converter%20set%20low%20current.jpg)
+
+
+    3. test
