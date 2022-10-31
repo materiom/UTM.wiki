@@ -104,8 +104,32 @@ Particular pins on converter board ICs will be probed onto in the following step
 
 14. Turn the supply voltage down to zero and turn off the supply. Install a LED panel on one of the LED outputs. Turn up the power supply current limit to 1A. Turn on the supply and slowly increase the applied voltage. The LED panel should start to light around 10V. Just after this, the green LED will transition to the blue LED on the associated converter. Current should peak at about 0.7A around 12V , then the red LED will light along with the blue LED (constant current mode). The supply current will fall as supply is increased further to 24V. Return the supply back to 0V, then swap the LED panel to the other output and perform the same test.
 
-15. LED setup is now complete. Turn off the supply. Move both LED jumpers from the setup position into the normal operating position. Note going forward at this point that commanding the LEDs to be off (e.g. zero level control signal from the pro-micro with no running code currently) may result in the panels being off, on dim, or flickering - this is expected and would need additional development work to overcome.
+15. LED setup is now complete. Turn off the supply. Move both LED jumpers from the setup position into the normal operating position as per the photo below. Note going forward at this point that commanding the LEDs to be off (e.g. zero level control signal from the pro-micro with no running code currently) may result in the panels being off, on dim, or flickering - this is expected and would need additional development work to overcome.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/LED%20Jumper%20normal%20position.jpg" alt="LED Jumper normal position" height="700px"/>
+</p>
+
+16. With power turned off, install the two pi power jumpers (JP12, top photo). A low resistance path should now be present between the +V output of the associated CV converter (U10) and the VCC pin of the pro-micro (bottom photo).
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/5V%20Jumpers%20installed.jpg" alt="5V Jumpers installed" height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/5V%20Check%20continuity%20to%20pro%20micro.jpg" alt="5V Check continuity to pro micro" height="700px"/>
+</p>
+
+17. Remove the LED panel and turn the power supply current limit down to 0.15A. Starting from 0V, turn on the supply and slowly increase the voltage. The pro-micro should light up at about 3.5V. Continue to increase the supply to 24V if current is not exceeding the power supply limit set.
+
+18. Verify that 5V is present on:
+* Pins 2 and 4 of the GPIO header (top photo below)
+* The HV pin of the level shifter board (bottom photo below) – probing to the pin that is labelled as “HV” as opposed to the location in the photo
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/5V%20Check%20GPIO%20header%20voltage.jpg" alt="5V Check GPIO header voltage" height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/5V%20Check%20level%20shifter%20voltage.jpg" alt="5V Check level shifter voltage" height="700px"/>
 </p>
