@@ -170,5 +170,5 @@ Particular pins on converter board ICs will be probed onto in the following step
 
 28. Turn off the supply and decrease the voltage to zero. Decrease the current limit to 0.15A. Disconnect the actuator and LED panels. Connect the load cell amplifier board via a ribbon cable.
 
-29. Turn on the supply, starting at 0V.  
+29. Turn on the supply, starting at 0V.  At 2V, the pin of JP1 furthest from the linear regulator should have about 1.3V on it (being provided by the regulator). The pin closest to the regulator should be at 0V. At 3.5V when the DC-DC converters start to operate, the voltages should be about 2.8V and 2.4V respectivly, with the opposite side of the jumper being brought up via the clamp diodes between the digital and analog supply rails. A similar voltage should now be present on the digital power pins on the load cell amplifier modules, with a slightly lower voltage appearing on the analog power pins. Slowly continue to increase the supply monitoring these pins. The analog/digital supply rails and voltage on the JP1 pin furthest from the regulator should reach 5V and stop increasing.    
 
