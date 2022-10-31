@@ -142,6 +142,21 @@ Particular pins on converter board ICs will be probed onto in the following step
 
 22. Turn off the supply, reduce the current limit to 0.15A, disconnect the LED panels and reapply 24V. 
 
+23. Check that the motor driver converter output (U6) is around 1.5-2V. Connect the motor power jumpers (JP1, top photo). Whilst monitoring the converter output voltage, slowly increase it to 5V (bottom photo). Minimal change in current draw should result. 
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Motor%20jumpers%20installed.jpg" alt="Motor jumpers installed" height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Motor%20converter%20set%20voltage.jpg" alt="Motor converter set voltage" height="700px"/>
+</p>
+
+24. Between the cathode of D5 and anode of D2 (i.e. the legs in the air, if fitted correctly) a slowly oscillating positive-negative voltage should be present (photo below).
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Motor%20bridge%20output%20test.jpg" alt="Motor bridge output test" height="700px"/>
+</p>
 
 
 
