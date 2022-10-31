@@ -180,7 +180,7 @@ Particular pins on converter board ICs will be probed onto in the following step
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Amplifier%20voltage%20check%202.jpg" alt="Amplifier voltage check 2" height="700px"/>
 </p>
 
-30. Turn off the supply. Install JP1 on the amplifier board (photo below). Connect both load cells. Attach the raspberry pi to the GPIO connector and the cooling fan to the appropriate fan header pins. Connect a keyboard/mouse/screen. Turn up the current limit on the power supply to 3A. Apply power. The raspberry pi should successfully boot.
+30. Turn off the supply and reduce the voltage to 0V. Install JP1 on the amplifier board (photo below). Connect both load cells. Attach the raspberry pi to the GPIO connector and the cooling fan to the appropriate fan header pins. Remove any inserted SD cards (to avoid corruption with a slow power application). Connect a keyboard/mouse/screen. Turn up the current limit on the power supply to 2A. Slowly apply power. The raspberry pi should successfully power up, with maximum supply current requirement at any point in the process of increasing the supply voltage on the order of 0.8A.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Amplifier%20jumper%20installed.jpg" alt="Amplifier jumper installed" height="700px"/>
