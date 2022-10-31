@@ -170,5 +170,11 @@ Particular pins on converter board ICs will be probed onto in the following step
 
 28. Turn off the supply and decrease the voltage to zero. Decrease the current limit to 0.2A. Disconnect the actuator and LED panels. Connect the load cell amplifier board via a ribbon cable.
 
-29. Turn on the supply, starting at 0V.  At 2V, the pin of JP1 furthest from the linear regulator should have about 1.2V on it (being provided by the regulator). The pin closest to the regulator should be very close to 0V. At 3.5V when the DC-DC converters start to operate, the two pins should be about 2.5V, with the pin closest to the regulator being brought up via the clamp diodes between the digital and analogue supply rails. A similar voltage should now be present on the digital power pins on the load cell amplifier modules, with a slightly lower voltage appearing on the analogue power pins. Slowly continue to increase the supply monitoring these pins. The analogue/digital supply rails and voltages on either side of the JP1 jumper should reach 5V and stop increasing.
+29. Turn on the supply, starting at 0V.  At 2V, the pin of JP1 furthest from the linear regulator on the amplifier board (top photo) should have about 1.2V on it, being provided by the regulator. The pin closest to the regulator should be very close to 0V. At 3.5V when the DC-DC converters start to operate, the two pins should be about 2.5V, with the pin closest to the regulator being brought up via the clamp diodes between the digital and analogue supply rails. The same voltage as measured on the latter should now be present on the analogue power pins on the load cell amplifier  modules, with a slightly higher voltage appearing on the digital power pins (bottom photo). Slowly continue to increase the supply monitoring these pins. The analogue/digital supply rails and voltages on either side of the JP1 jumper should reach 5V and stop increasing.
+
+30. Turn off the supply. Install JP1 on the amplifier board (photo below). Connect both load cells. Attach the raspberry pi to the GPIO connector and connect a keyboard/mouse/screen. Turn up the current limit on the power supply to 3A. Apply power. The rasperry pi should sucesffully boot.
+
+31. Adjust the converter module suppling the Pi as to make the digital supply line to the load cell amplifiers (being supplied from thus converter) between 0 to 0.1V above the analogue supply line (e.g. VDD is 0-0.1V above VCC on the HX711 module or the associated pads)
+
+
 
