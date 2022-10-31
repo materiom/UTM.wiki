@@ -158,6 +158,11 @@ Particular pins on converter board ICs will be probed onto in the following step
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Motor%20bridge%20output%20test.jpg" alt="Motor bridge output test" height="700px"/>
 </p>
 
+25. Increase the converter output voltage to 24V (given the actuator specification and no additional speed reduction currently desired). Adjust the crowbar setpoint for the motor (TP3, RV3) to 1.19V. Verify that this crowbar works by instead adjusting the voltage at TP3 higher (counter clockwise pot adjustment) until it trips and the power supply goes into current limit. 
 
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Motor%20crowbar%20set%20trip%20point.jpg" alt="Motor crowbar set trip point" height="700px"/>
+</p>
 
+26. Turn off the supply to 0V to reset the crowbar. Rotate the crowbar setting pot a few turns clockwise to increase the trip point (reduce the voltage at TP3). Reapply 24V and adjust TP3 to be 1.19V.
 
