@@ -4,7 +4,7 @@ With the electronics assembled as previously described, setup is required and so
 
 For this process, a multimeter and suitably rated current-limited bench power supply will be required. Note that extremely low cost multimeters (e.g. sub £10) may be lacking in voltage precision for aspects of this setup process. Use of "switching" (switchmode) bench supplies (i.e. typified by their low cost, light weight and high current ratings) is also discouraged as their current limiting is slow to respond. Quality "linear" or "hybrid" supplies are strongly recommended. The photos also show a dedicated "trimmer adjustment" tool being used - a small tip flat screwdriver is equally suitable. Before commencing:
 
-* Ensure that the main controller board, amplifier board and raspberry pi are all disconnected from one another
+* Ensure that the main controller board, amplifier board and raspberry pi are all disconnected from one another. The jog control should also be disconnected.
 * Ensure that no jumper links are installed on either the controller or amplifier board
 * As shown in the photo below: 
   * A bridging connector for the external interlocks / estops needs to be prepared and installed on the external estop connector
@@ -66,3 +66,30 @@ Particular pins on converter board ICs will be probed onto in the following step
 
 5. Turn off the supply and increase the current limit to 0.1A. Turn on the supply and increase to 4V. Less than 50mA total current should be drawn. Check that some output voltage is now present on the outputs of all four converter modules.
 
+6. Continue slowly increasing the supply voltage to 24V. LEDs will illuminate on the CV/CC modules (though which LEDs are lit is indeterminate at this stage). The green power LED installed on the underside of the PCB should also be lit. All four converter modules should now be producing around 1-2V of output. Less than 50mA total current should still be drawn.
+
+7. Adjust the CV module that provides power to the Pi, etc (U10), firstly to 5.0V +/- 0.1V (photo below). At this point, TP4 should be about 1.16V (i.e. less than 1.24V trip level). Continue increasing the CV set point. Before 5.5V is reached, the crowbar should trip, putting the power supply into current limit and outputting only a few volts. This verifies basic functioning of the crowbar.  
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/5V%20Converter%20set%20voltage.jpg" alt="5V Converter set voltage" height="700px"/>
+</p>
+
+8. Turn off the supply to reset the crowbar. Rotate the voltage setting pot a few turns counterclockwise to reduce the output. Turn the supply back on again (24V). Adjust the voltage setting pot to produce the desired 5.0V +/- 0.1V again.
+
+9. Install the jumpers in the “setup” positions for the LEDs (JP14) as shown in the photo below. This provides the +5V just configured direct to the CV/CC modules, emulating a 100% brightness setting from the pro micro microcontroller. The green LEDs should now be lit on both CV/CC modules (constant voltage control) – if instead a blue LED remains lit, a slight further increase of the current setpoint should change to the green LED being lit.
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/LED%20Jumper%20setup%20position.jpg" alt="LED Jumper setup position" height="700px"/>
+</p>
+
+10. Given the LED test results, for the CV/CC module shown in the below photos (U1), adjust the output to 12.0V as per the top photo (the rated voltage of the LEDs). Adjust the crowbar test point to be at ~1.21V at this point (bottom photo, TP1 RV1, remembering TP voltage increases as the pot is rotated counter clockwise, i.e. decreasing the voltage at which a crowbar trip would occur). Verify the functioning of the crowbar in a similar manner to before. Slowly increase the voltage set point of the CV/CC module: when the crowbar trips, the module should change to constant current mode (green LED goes out, red and blue LEDs become lit).
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/LED%20Converter%20set%20voltage.jpg" alt="LED Converter set voltage" height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/LED%20Crowbar%20set%20trip%20point.jpg" alt="LED Crowbar set trip point" height="700px"/>
+</p>
+
+11. Turn off the supply to reset the crowbar. Rotate the voltage setting pot a few turns counterclockwise to reduce the output. Turn the supply back on again (24V). Adjust the voltage setting pot to produce the desired 12V again.
