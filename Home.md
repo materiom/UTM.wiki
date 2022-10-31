@@ -164,5 +164,11 @@ Particular pins on converter board ICs will be probed onto in the following step
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Motor%20crowbar%20set%20trip%20point.jpg" alt="Motor crowbar set trip point" height="700px"/>
 </p>
 
-26. Turn off the supply to 0V to reset the crowbar. Rotate the crowbar setting pot a few turns clockwise to increase the trip point (reduce the voltage at TP3). Reapply 24V and adjust TP3 to be 1.19V.
+26. Turn off the supply to reset the crowbar. Rotate the crowbar setting pot a few turns clockwise to increase the trip point (reduce the voltage at TP3). Reapply 24V and adjust TP3 to be 1.18V.
+
+27. Turn off the supply. Increase the current limit to ~2A. Ensure the estop is reset. Plug in the actuator and LED panels. Turn on the supply. The actuator should be oscillating in small movements back and forth along with the previous alternately fading LED panels.
+
+28. Turn off the supply and decrease the voltage to zero. Decrease the current limit to 0.15A. Disconnect the actuator and LED panels. Connect the load cell amplifier board via a ribbon cable.
+
+29. Turn on the supply, starting at 0V.  
 
