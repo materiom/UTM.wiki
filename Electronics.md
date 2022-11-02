@@ -1,3 +1,13 @@
+# Digital Linear Scales
+
+Please see [ Control-System => Digital Linear Scales ] for information on how to integrate the scales into the control system
+
+
+# Load Cells
+
+Please see [ Control-System => Load Cell ] for information on how to integrate the load cell amplifiers into the control system
+
+
 # Electronics verification and setup
 
 With the electronics assembled as previously described, setup is required and some basic checks need to be performed before components are elements are connected together and the unprotected “brick” power supply utilised.
