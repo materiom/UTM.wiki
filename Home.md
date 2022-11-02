@@ -12,8 +12,8 @@
      3. [[Assembly Guide|Electronics#Assembly Guide]]
      4. [[Verification Guide|Electronics#Verification Guide]]
   4. [[Control System| Control_System]]
-     1. Controlbackend (installation and use)
-     2. Graphical User Interface (installation and use)
+     1. Control software - backend (installation and use)
+     2. Graphical User Interface - frontend (installation and use)
   5. [[Commissioning the UTM| Commissioning]]
   6. [[Calibrating the UTM| Calibration]]
   7. [[Verification of the UTM results| Verification]]
