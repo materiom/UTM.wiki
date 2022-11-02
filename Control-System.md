@@ -77,7 +77,23 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
            led2: 50 // percentage
        }
        ```
+  - `info` - Information from the controller for regular events such as the test ending, configuration changes etc.
+    -```
+       {   
+           time: 167539373424.332, 
+           system: 'configuration',
+           event: 'changed'
+       }
+       ```
   - `alarm` - Alarm information from the controller for events such as the load cell or digital scales going `overlimit` or the emergency stop button being pressed.
+    -```
+       {   
+           time: 167539373424.332, 
+           system: 'load_cell',
+           error: 'limit danger',
+           value: 53.45
+       }
+       ```
 
 
 
