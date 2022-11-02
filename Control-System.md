@@ -42,9 +42,9 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
 
 ## Command Protocol
 
-### Publish commands (From GUI to Controller)
+### Send commands - (From GUI to Controller)
 
-  - **Controller / motor**
+  - **Motor**
     - `cmd:enable` - Enables the controller
     - `cmd:disable` - Disables the controller and halts the motor
     - `cmd:dir:0` - Stops the motor (direction = 0)
@@ -56,19 +56,19 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
     - `cmd:zero:extensometer` - Zero the digital scales/extensometer. This will zero the `displacement_rel` value but not the `displacement_abs` value as this is still used to ensure safety limits
    
 
-  - **Controller / LEDs**
+  - **Lighting**
     - `cmd:led:1:100` - Turn LED panel 1 ON with brightness 100% - 0-100% converted to 0-65535 for 16bit PWM
     - `cmd:led:2:30` - Turn LED panel 2 ON with brightness 30% - 0-100% converted to 0-65535 for 16bit PWM
     - `cmd:led:1:0` - Turn LED panel 1 OFF (brightness 0%)
 
-  - **Controller Status**
+  - **Status**
     - `status` - Get the status of EVERYTHING - this is the main command to use
     - `status:controller` - Get the status of the `Controller`
     - `status:loadcell` - Get the status of the `LoadCell`
     - `status:extensometer` - Get the status of the `Extensometer`
     - `status:led:n` - Get the status of the `LED` panel n = [1, 2]
   
-### Subscription events (From Controller to GUI)
+### Receive events - (From Controller to GUI)
 
   - `data` - Sending JSON data for all channels to the GUI
      - ```
@@ -113,10 +113,6 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
        ```
 
 
-
-
-
-
 ## Motor control
 
 The UTM linear actuator is controlled by the `Motor` class from motor.py. It acts as the intermediary between the the main controller class and the main micro-controller (UTM v1 => Arduino Pro Micro). The `Motor` class contains methods to enable, disable, start, stop, change direction of the motor. It also has a method to change the brightness of the LED panels on the main UTM printed circuit board if a camera is required to image the test sample.
@@ -125,9 +121,13 @@ Commands are all routed through the `Controller` class, which then calls `Motor`
 
 The `Motor` class is imported into the `controller.py` script and initialised based on the `{ motor : {...}}` section of the configuration file. 
 
+
+
 ## Load Cell
 
 The load cell on the UTM is connected to the main frame and upper sample grips. This enables the UTM to measure the force on a sample as it is tested. In the v1 design two physical load cells are connected the amplifier main PCB; a 50kg load cell and a 1000 kN load cell. The `load_cell.py` script contains a `LoadCell` class, which abstracts the interaction between the `Controller` class and the two 24 bit amplifiers (HX711 and NAU7802 breakout boards). The `LoadCell` class enables both amplifiers to be configured and read using the same method calls rather than having to create separate load cell classes for each amplifier. Through the `LoadCell` class you can `tare`, `calibrate` and `read` load cell force values. In some cases a user might find that the want to work with raw bit values from the load cell amplifiers and convert to forces/weights using their own code. This is not accounted for in the current code base but it is simple to add in a `read_raw` function.   
+
+
 
 ## Digital Linear Scales
 
@@ -136,9 +136,7 @@ The digital linear scales installed on the UTM are used to measure the displacem
 The digital linear scales used in the v1 UTM were bought from ebay.
 
 
-## Optical/Video Strain measurement
-
-
+## <strike>Optical/Video Strain measurement</strike>
 
 
 
@@ -163,7 +161,7 @@ sudo apt upgrade
       $ curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
       $ sudo apt-get install nodejs
       ```
-    - test with `node -v`
+    - Test that Node.js was installed correctly with `$ node -v`
  
   - Node modules
     - Install all the node_modules from the package.json file by running `$ npm install`. This command should install all the relevant modules with the correct versions.
