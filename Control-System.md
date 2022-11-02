@@ -28,6 +28,8 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
 
 #### Commands Reference
 
+  Publish commands (From GUI to Controller)
+
   - Controller / motor
     - `cmd:enable` - Enables the controller
     - `cmd:disable` - Disables the controller and halts the motor
@@ -41,6 +43,19 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
     - `cmd:led:1:100` - Turn LED panel 1 ON with brightness 100% - 0-100% converted to 0-65535 for 16bit PWM
     - `cmd:led:2:30` - Turn LED panel 2 ON with brightness 30% - 0-100% converted to 0-65535 for 16bit PWM
     - `cmd:led:1:0` - Turn LED panel 1 OFF (brightness 0%)
+
+  - Controller Status
+    - `status` - Get the status of EVERYTHING - this is the main command to use
+    - `status:controller` - Get the status of the `Controller`
+    - `status:loadcell` - Get the status of the `LoadCell`
+    - `status:extensometer` - Get the status of the `Extensometer`
+    - `status:led:n` - Get the status of the `LED` panel n = [1, 2]
+  
+Subscription events (From Controller to GUI)
+   - `data` - Sending JSON data for all channels to the GUI
+   - `status` - Sending `status` information to the GUI
+   - `alarm` - Alarm information from the controller for events such as the load cell or digital scales going `overlimit` or the emergency stop button being pressed.
+
 
 
 ## Command protocol
