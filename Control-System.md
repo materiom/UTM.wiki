@@ -20,16 +20,17 @@ The v1 control system has been designed in Python (v3.9) to make it easy for UTM
 
 
 
-## Control infrastructure
+## Infrastructure
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/d36110b1c364bd285d672055d6cf402f06e0dcad/gui/UTM_system_schematic.png" width="600" />
 </p>
-## Headless backend 
+
+## The headless backend 
 
 The control system is designed to run completely headless (without any user interface) if required. This headless behaviour has been designed in from v1 so that new GUIs could be designed by users. It also enables the future development of robotic UTM 'cells', where testing for multiple UTMs could be coordinated from a centralised management workstation.  
 
-## Control Communications - ZeroMQ library
+## Communications - ZeroMQ library
 
 Commands are sent between the GUI and control system `Controller` class using [ZeroMQ](https://zeromq.org). Two interprocess communication Unix sockets (`pub.ipc`, `sub.ipc`) are used in a publisher-subscriber model. ZeroMQ was chosen early in the UTM development as its performance is far superior to using `stdin` `stdout` when using Node.js `child_process` to `spawn` Python scripts. It also allows the possibility of `controller.py` to be automatically run when the Raspberry Pi boots up.
 
@@ -39,7 +40,7 @@ The Subscriber socket (`sub.ipc`) publishes data from the Controller back to the
 
 In order to write bespoke GUI applications the ZeroMQ sockets must be used to communicate the desired commands to the `Controller`. The `Controller` also 
 
-## Command protocol
+## Command Protocol
 
 ### Publish commands (From GUI to Controller)
 
