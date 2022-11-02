@@ -6,15 +6,27 @@ How to install the Materiom UTM GUI application
 
 ## Safety checks
 
+
+
 ## System configuration
+
+
 
 ## Define a test method
 
-## Define a sample
 
-## Conduct a test
 
-## Ending a tests
+## Define a sample
+
+
+
+## Start test
+
+
+
+## End test
+
+
 
 ## Review results
 
