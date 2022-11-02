@@ -36,31 +36,33 @@ sudo apt upgrade
 The UTM installation files comes with a basic configuration file to get started with the UTM. This is found in `/config/default.db`. If the configuration is altered in the GUI, a new `user.db` configuration will be created. 
 
 
+
+
 ### Module configuration
 
-### Machine manual control
+#### Machine manual control
 
 
-#### Enable/disable the machine
+  - Enable/disable the machine
+  - Change actuator direction
+  - Move the actuator to a known position
+  - Turn the LED Panels on/off and change brightness
 
 
-#### Change actuator direction
-
-
-#### Move the actuator to a known position
-
-
-#### Turn the LED Panels on/off and change brightness
+#### Data Logger
 
 
 
 
-## Define a test method
+
+
+## Test methods
 
 
 
 
-## Define a sample
+## Samples
+
 
 
 
