@@ -6,8 +6,8 @@ The control system is split into two distinct parts, the backend control system 
 
 Please refer to these two sections to install all the Python and Node.js libraries required for the UTM
 
-  1. [Control System - Python](https://github.com/materiom/UTM/wiki/Control-System/_edit#control-system-v1---python)
-  2. [GUI Installation](https://github.com/materiom/UTM/wiki/Control-System/_edit#gui-installation)
+  1. [Control System - Python](https://github.com/materiom/UTM/wiki/Control-System/#control-system-v1---python)
+  2. [GUI Installation](https://github.com/materiom/UTM/wiki/Control-System/#gui-installation)
 
 
 # Control system (v1) - Python
