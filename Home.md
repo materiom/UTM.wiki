@@ -1,17 +1,19 @@
 # Contents
 
   1. [[UTM Overview|UTM Overview]]
-  2. [[Mechanical Hardware|Mechanical Hardware]]
-     1.[[ Bill of materials|Mechanical_Hardware#Bill_of_materials]]
-     2. CAD
-     3. Assembly Guide
+  2. [[Mechanical Hardware|Mechanical]]
+     1. [[Bill of materials|Mechanical#Bill Of Materials]]
+     2. [[CAD files|Mechanical#CAD]]
+     3. [[Assembly Guide|Mechanical#Assembly Guide]]
+     4. [[Verification Guide|Mechanical#Verification Guide]]
   3. [[Electronics Hardware|Electronics]]
-     1. Bill of materials
-     2. Schematics
-     3. Assembly Guide
-  4. Control Software
-     1. Control backend (installation and use)
+     1. [[Bill of materials|Electronics#Bill Of Materials]]
+     2. [[CAD files|Electronics#Schematics]]
+     3. [[Assembly Guide|Electronics#Assembly Guide]]
+     4. [[Verification Guide|Electronics#Verification Guide]]
+  4. [[Control System| Control_System]]
+     1. Controlbackend (installation and use)
      2. Graphical User Interface (installation and use)
-  5. Commissioning the UTM
-  6. Calibration processes
-  7. Verification process
+  5. [[Commissioning the UTM| Commissioning]]
+  6. [[Calibrating the UTM| Calibration]]
+  7. [[Verification of the UTM results| Verification]]
