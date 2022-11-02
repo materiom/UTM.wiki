@@ -1,12 +1,35 @@
-# Installation
-How to install the Materiom UTM GUI application
+
+# Graphical User Interface
+
+
+
+## GUI Installation
+
+For Raspberry Pi 4B (4/8GB models) - Running Debian Bullseye
+
+### Nodejs / Electron 
+
+Before you start any installation, make sure the Raspberry Pi is up to date
+```
+sudo apt update
+sudo apt upgrade
+```
+
+  - Node.js - v18.12.0
+    - ```
+      $ curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+      $ sudo apt-get install nodejs
+      ```
+    - Test that Node.js was installed correctly with `$ node -v`
+ 
+  - Node modules
+    - Install all the node_modules from the package.json file by running `$ npm install`. This command should install all the relevant modules with the correct versions.
+    - NB Electron MUST be v20.3.0. DO NOT USE v21 as there is a bug in the version of Chromium to do with ArrayBuffers that causes ZeroMQ to complain and the GUI will fail to work.
+    - ZeroMQ can also complain if it is incorrectly installed for the ARM chips on the Raspberry Pi.
+    - These last two help points need expanding as we attempt to install the software on more and more Raspberry Pis 
 
 
 # User Guide
-
-## Safety checks
-
-
 
 ## System configuration
 
