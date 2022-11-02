@@ -22,8 +22,9 @@ The v1 control system has been designed in Python (v3.9) to make it easy for UTM
 
 ## Control infrastructure
 
+<p align="center">
 <img src="https://github.com/materiom/UTM/blob/d36110b1c364bd285d672055d6cf402f06e0dcad/gui/UTM_system_schematic.png" width="600" />
-
+</p>
 ## Headless backend 
 
 The control system is designed to run completely headless (without any user interface) if required. This headless behaviour has been designed in from v1 so that new GUIs could be designed by users. It also enables the future development of robotic UTM 'cells', where testing for multiple UTMs could be coordinated from a centralised management workstation.  
