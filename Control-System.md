@@ -78,7 +78,7 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
        }
        ```
   - `info` - Information from the controller for regular events such as the test ending, configuration changes etc.
-    -```
+     - ```
        {   
            time: 167539373424.332, 
            system: 'configuration',
@@ -86,7 +86,7 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
        }
        ```
   - `alarm` - Alarm information from the controller for events such as the load cell or digital scales going `overlimit` or the emergency stop button being pressed.
-    -```
+     - ```
        {   
            time: 167539373424.332, 
            system: 'load_cell',
