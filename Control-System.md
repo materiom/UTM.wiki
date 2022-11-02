@@ -55,26 +55,27 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
 
   - `data` - Sending JSON data for all channels to the GUI
      - ```
-              {
-               time: 121335973491.322, 
-               displacement_abs: 153.45,
-               displacement_rel: 134.56,
-               load_abs: 2.45,
-               load_rel: 2.44,
-               stress_eng: 104.98,
-               ... }
+       {
+           time: 121335973491.322, 
+           displacement_abs: 153.45,
+           displacement_rel: 134.56,
+           load_abs: 2.45,
+           load_rel: 2.44,
+           stress_eng: 104.98,
+           ...
+       }
        ```
 
   - `status` - Sending `status` information to the GUI
-    - - ```
-           {   
-               controller: 'running', 
-               load_cell: 'running',
-               digital_extensometer: 'running',
-               motor: 'stopped',
-               led1: 50, // percentage brightness
-               led2: 50, // percentage
-           }
+    - ```
+       {   
+           controller: 'running', 
+           load_cell: 'running',
+           digital_extensometer: 'running',
+           motor: 'stopped',
+           led1: 50, // percentage brightness
+           led2: 50 // percentage
+       }
        ```
   - `alarm` - Alarm information from the controller for events such as the load cell or digital scales going `overlimit` or the emergency stop button being pressed.
 
