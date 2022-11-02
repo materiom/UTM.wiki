@@ -14,19 +14,27 @@ The control system is designed to run completely headless (without any user inte
 
 <img src="https://github.com/materiom/UTM/blob/d36110b1c364bd285d672055d6cf402f06e0dcad/gui/UTM_system_schematic.png" width="600" />
 
+## Command protocol
+
 
 
 ## Motor control
 
+The UTM linear actuator is controlled by the `Motor` class from motor.py. It acts as the intermediary between the the main controller class and the main micro-controller (UTM v1 => Arduino Pro Micro). The `Motor` class contains methods to enable, disable, start, stop, change direction of the motor. It also has a method to change the brightness of the LED panels on the main UTM printed circuit board if a camera is required to image the test sample.
 
+Commands are all routed through the `Controller` class, which then calls `Motor` methods based how the command is parsed.
+
+The `Motor` class is imported into the `controller.py` script and initialised based on the `{ motor : {...}}` section of the configuration file. 
 
 ## Load Cell
 
+The load cell on the UTM is connected to the main frame and upper sample grips. This enables the UTM to measure the force on a sample as it is tested. In the v1 design two physical load cells are connected the amplifier main PCB; a 50kg load cell and a 1000 kN load cell. The `load_cell.py` script contains a `LoadCell` class, which abstracts the interaction between the `Controller` class and the two 24 bit amplifiers (HX711 and NAU7802 breakout boards). The `LoadCell` class enables both amplifiers to be configured and read using the same method calls rather than having to create separate load cell classes for each amplifier. Through the `LoadCell` class you can `tare`, `calibrate` and `read` load cell force values. In some cases a user might find that the want to work with raw bit values from the load cell amplifiers and convert to forces/weights using their own code. This is not accounted for in the current code base but it is simple to add in a `read_raw` function.   
 
+## Digital Linear Scales
 
+The digital linear scales installed on the UTM are used to measure the displacement of the lower sample grips during a test. As the linear actuator acts on a lever arm away from the sample, the rate of displacement of the actuator and the sample grips are not constant with each respect to each other. Therefore the linear scales enables a more accurate measure of displacement and displacement rate (speed) during a test.
 
-## Digital Extensometer
-
+The digital linear scales used in the v1 UTM were bought from ebay.
 
 
 ## Optical/Video Strain measurement
