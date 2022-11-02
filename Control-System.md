@@ -8,15 +8,15 @@ The control system is split into two distinct parts, the backend control system 
 The v1 control system has been designed in Python (v3.9) to make it easy for UTM users to follow and modify the code.
 
 
-### Control infrastructure
+## Control infrastructure
 
 <img src="https://github.com/materiom/UTM/blob/d36110b1c364bd285d672055d6cf402f06e0dcad/gui/UTM_system_schematic.png" width="600" />
 
-### Headless backend 
+## Headless backend 
 
 The control system is designed to run completely headless (without any user interface) if required. This headless behaviour has been designed in from v1 so that new GUIs could be designed by users. It also enables the future development of robotic UTM 'cells', where testing for multiple UTMs could be coordinated from a centralised management workstation.  
 
-### Control Communications - ZeroMQ library
+## Control Communications - ZeroMQ library
 
 Commands are sent between the GUI and control system `Controller` class using [ZeroMQ](https://zeromq.org). Two interprocess communication Unix sockets (`pub.ipc`, `sub.ipc`) are used in a publisher-subscriber model. ZeroMQ was chosen early in the UTM development as its performance is far superior to using `stdin` `stdout` when using Node.js `child_process` to `spawn` Python scripts. It also allows the possibility of `controller.py` to be automatically run when the Raspberry Pi boots up.
 
@@ -26,11 +26,11 @@ The Subscriber socket (`sub.ipc`) publishes data from the Controller back to the
 
 In order to write bespoke GUI applications the ZeroMQ sockets must be used to communicate the desired commands to the `Controller`. The `Controller` also 
 
-#### Commands Reference
+## Command protocol
 
-  Publish commands (From GUI to Controller)
+### Publish commands (From GUI to Controller)
 
-  - Controller / motor
+  - **Controller / motor**
     - `cmd:enable` - Enables the controller
     - `cmd:disable` - Disables the controller and halts the motor
     - `cmd:dir:0` - Stops the motor (direction = 0)
@@ -39,26 +39,47 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
     - `cmd:speed:50` - Change the motor speed to 50% - converted to 0-65535 for 16bit PWM.
     - `cmd:speed:0` - Change the motor speed to 0% - effectively stops the motor. The preferred way to do this is to use the `cmd:dir:0` command
 
-  - Controller / LEDs
+  - **Controller / LEDs**
     - `cmd:led:1:100` - Turn LED panel 1 ON with brightness 100% - 0-100% converted to 0-65535 for 16bit PWM
     - `cmd:led:2:30` - Turn LED panel 2 ON with brightness 30% - 0-100% converted to 0-65535 for 16bit PWM
     - `cmd:led:1:0` - Turn LED panel 1 OFF (brightness 0%)
 
-  - Controller Status
+  - **Controller Status**
     - `status` - Get the status of EVERYTHING - this is the main command to use
     - `status:controller` - Get the status of the `Controller`
     - `status:loadcell` - Get the status of the `LoadCell`
     - `status:extensometer` - Get the status of the `Extensometer`
     - `status:led:n` - Get the status of the `LED` panel n = [1, 2]
   
-Subscription events (From Controller to GUI)
-   - `data` - Sending JSON data for all channels to the GUI
-   - `status` - Sending `status` information to the GUI
-   - `alarm` - Alarm information from the controller for events such as the load cell or digital scales going `overlimit` or the emergency stop button being pressed.
+### Subscription events (From Controller to GUI)
+
+  - `data` - Sending JSON data for all channels to the GUI
+     - ```
+              {
+               time: 121335973491.322, 
+               displacement_abs: 153.45,
+               displacement_rel: 134.56,
+               load_abs: 2.45,
+               load_rel: 2.44,
+               stress_eng: 104.98,
+               ... }
+       ```
+
+  - `status` - Sending `status` information to the GUI
+    - - ```
+           {   
+               controller: 'running', 
+               load_cell: 'running',
+               digital_extensometer: 'running',
+               motor: 'stopped',
+               led1: 50, // percentage brightness
+               led2: 50, // percentage
+           }
+       ```
+  - `alarm` - Alarm information from the controller for events such as the load cell or digital scales going `overlimit` or the emergency stop button being pressed.
 
 
 
-## Command protocol
 
 
 
