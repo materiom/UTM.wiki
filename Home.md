@@ -1,3 +1,22 @@
+# Materiom Universal Testing Machine Wiki
+
+
+## Contents
+
+  - UTM Overview
+  - Hardware
+    - Bill of materials
+    - CAD
+    -Assembly Guide
+  - Electronics
+    - Bill of materials
+    - Schematics
+    - Assembly Guide
+  - Control Software
+    - Control backend (installation and use)
+    - Graphical User Interface (installation and use)
+  - 
+
 # Electronics verification and setup
 
 With the electronics assembled as previously described, setup is required and some basic checks need to be performed before components are elements are connected together and the unprotected “brick” power supply utilised.
