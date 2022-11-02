@@ -1,0 +1,1 @@
+Write this at the end of the project when everything is finished and looks nice for photos
