@@ -2,10 +2,22 @@
 How to install the Materiom UTM GUI application
 
 
+# User Guide
 
-# Main screen
+## Safety checks
 
-Screenshots
+## System configuration
+
+## Define a test method
+
+## Define a sample
+
+## Conduct a test
+
+## Ending a tests
+
+## Review results
+
 
 
 # Configuration
@@ -15,9 +27,25 @@ Screenshots
 ## Machine manual control
 
 
+### Enable/disable the machine
+
+
+### Move the actuator to a known position
+
+
+### Turn the LED Panels on/off and change brightness
+
 
 # Test Results
 
+
+## View previous tests
+
+
+## Explore test results
+
+
+## Export test results to CSV format
 
 
 
