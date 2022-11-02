@@ -1,11 +1,11 @@
 # Contents
 
-  1. [[UTM Overview|#UTM Overview]]
-  2. Hardware
-     1. Bill of materials
+  1. [[UTM Overview|UTM Overview]]
+  2. [[Mechanical Hardware|Mechanical Hardware]]
+     1.[[ Bill of materials|Mechanical_Hardware#Bill_of_materials]]
      2. CAD
      3. Assembly Guide
-  3. Electronics
+  3. [[Electronics Hardware|Electronics]]
      1. Bill of materials
      2. Schematics
      3. Assembly Guide
