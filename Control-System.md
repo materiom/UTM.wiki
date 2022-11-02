@@ -3,7 +3,7 @@
 The control system is split into two distinct parts, the backend control system (Python) and the frontend graphical user interface (Electron/Nodejs). Both the back and front ends of further split into different modules. This 'separation of concerns' is to enable different sections of the software to be upgraded in the furture without affecting the overaall functionality or requiring the whole code base to be refactored.
 
 
-# Control system v1 - Python
+# Control system (v1) - Python
 
 The v1 control system has been designed in Python (v3.9) to make it easy for UTM users to follow and modify the code.
 
@@ -12,8 +12,7 @@ The control system is designed to run completely headless (without any user inte
 
 ### Control infrastructure
 
-schematic image of the infrastructure
-
+<img src="https://github.com/materiom/UTM/blob/d36110b1c364bd285d672055d6cf402f06e0dcad/gui/UTM_system_schematic.png" width="600" />
 
 
 
