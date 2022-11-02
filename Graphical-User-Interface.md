@@ -33,9 +33,30 @@ sudo apt upgrade
 
 ## System configuration
 
+The UTM installation files comes with a basic configuration file to get started with the UTM. This is found in `/config/default.db`. If the configuration is altered in the GUI, a new `user.db` configuration will be created. 
+
+
+### Module configuration
+
+### Machine manual control
+
+
+#### Enable/disable the machine
+
+
+#### Change actuator direction
+
+
+#### Move the actuator to a known position
+
+
+#### Turn the LED Panels on/off and change brightness
+
+
 
 
 ## Define a test method
+
 
 
 
@@ -43,35 +64,25 @@ sudo apt upgrade
 
 
 
-## Start test
+
+## Conduct a test
+
+
+### Start test
+
+
+### Pause test
+
+
+### Resume test
+
+
+### End test
 
 
 
-## End test
 
-
-
-## Review results
-
-
-
-# Configuration
-
-## Module configuration
-
-## Machine manual control
-
-
-### Enable/disable the machine
-
-
-### Move the actuator to a known position
-
-
-### Turn the LED Panels on/off and change brightness
-
-
-# Test Results
+## Test Results
 
 
 ## View previous tests
