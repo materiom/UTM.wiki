@@ -156,6 +156,12 @@ Scaled provides its own clock signal
 
 # Control system (v1) - Arduino
 
-  - Installation of Arduino Code
+## Installation of Arduino Code
+  
+  - Use the Arduino IDE application to upload code
+  - Choose the Arduino Leonardo board (not Leonardo Eth.) to upload sketches (.ino files) to the Arduino Pro Micro
+  - Make sure the entire UTM PCB is powered up before connecting the Arduino and Raspberry Pi with a USB cable
 
   - Testing
+   - I<sup>2</sup>C
+   
