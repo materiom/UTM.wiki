@@ -7,6 +7,7 @@ The control system is split into two distinct parts, the backend control system 
 Please refer to these two sections to install all the Python and Node.js libraries required for the UTM
 
   1. [Control System - Python](https://github.com/materiom/UTM/wiki/Control-System/#control-system-v1---python)
+  2. [Control System - Arduino](https://github.com/materiom/UTM/wiki/Control-System/#control-system-v1---arduino)
   2. [GUI Installation](https://github.com/materiom/UTM/wiki/Graphical-User-Interface#gui-installation)
 
 
@@ -133,7 +134,13 @@ The load cell on the UTM is connected to the main frame and upper sample grips. 
 
 The digital linear scales installed on the UTM are used to measure the displacement of the lower sample grips during a test. As the linear actuator acts on a lever arm away from the sample, the rate of displacement of the actuator and the sample grips are not constant with each respect to each other. Therefore the linear scales enables a more accurate measure of displacement and displacement rate (speed) during a test.
 
-The digital linear scales used in the v1 UTM were bought from ebay.
+The digital linear scales used in the v1 UTM were bought from ebay...[MORE INFO]
+
+
 
 
 ## <strike>Optical/Video Strain measurement</strike>
+
+
+
+#
