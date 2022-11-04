@@ -138,6 +138,17 @@ The digital linear scales used in the v1 UTM were bought from ebay...[MORE INFO]
 
 
 
+### Digital protocol decoding
+
+"Shahe linear scales"
+
+2 Wire protocol, (Data, Clock) + VCC + GND wires
+
+Scaled provides its own clock signal 
+
+24bit - 6 x 4bit nibbles
+
+
 
 ## <strike>Optical/Video Strain measurement</strike>
 
