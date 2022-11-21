@@ -27,6 +27,12 @@ The v1 control system has been designed in Python (v3.9) to make it easy for UTM
 <img src="https://github.com/materiom/UTM/blob/d36110b1c364bd285d672055d6cf402f06e0dcad/gui/UTM_system_schematic.png" width="600" />
 </p>
 
+## Modules
+
+Each of the subsystem `DigitalExtensometer`, `LoadCell` and `Motor` classes are written in a similar way and have similar methods. They run multi-threaded; where one thread deals with the main loop and another is continuously reading (or writing) and storing data in another while loop. As of UTM v1, each of these modules are hardcoded in the `Controller` as they are the minimum required modules in order to operate the machine. The `Controller` class imports all of these modules and uses their `read()` methods to get the required data for control and to send to the `DataLogger` and `Test` classes.
+
+The current vision is that future add-on modules will be designed with a plugin architecture to allow people to extend the UTM capabilities. Examples of such upgrades might be sample temperature measurement or optical strain measurement. These plugins would require a data schema to describe the type of data that they are exposing to the `Controller`. This would allow the controller to import and use the plugin modules and to send data to the `data_logger` modules for recording.
+
 ## The headless backend 
 
 The control system is designed to run completely headless (without any user interface) if required. This headless behaviour has been designed in from v1 so that new GUIs could be designed by users. It also enables the future development of robotic UTM 'cells', where testing for multiple UTMs could be coordinated from a centralised management workstation.  
