@@ -91,6 +91,7 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
        ```
 
   - `status` - Sending `status` information to the GUI
+    - v1 - These statuses are hardcoded into the communications system. v2 should use data schemas for each module in order to decide which modules are installed/active and to get their status using a `status()` method.
     - ```
        {   
            controller: 'running', 
@@ -98,10 +99,11 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
            digital_extensometer: 'running',
            motor: 'stopped',
            led1: 50, // percentage brightness
-           led2: 50 // percentage
+           led2: 50 // percentage brightness
        }
        ```
   - `info` - Information from the controller for regular events such as the test ending, configuration changes etc.
+     - v1 - There are three required fields/keys; `time` = time of event in (unix), `system` = which subsystem created the event and `event` = type of event.
      - ```
        {   
            time: 167539373424.332, 
@@ -110,6 +112,7 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
        }
        ```
   - `alarm` - Alarm information from the controller for events such as the load cell or digital scales going `overlimit` or the emergency stop button being pressed.
+     - v1 - There are four required fields/keys; `time` = time of event in (unix), `system` = which subsystem created the error and `error` = type of error ie `warning` for subcritical errors and `danger` for critical emergencies that require a UTM full halt, `value` = value of the subsystem that caused the error. 
      - ```
        {   
            time: 167539373424.332, 
