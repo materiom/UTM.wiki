@@ -50,10 +50,10 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
 ## Command Protocol
 
 ### Send commands - (From GUI to Controller)
-
-  - **Motor**
+  - **Controller**
     - `cmd:enable` - Enables the controller
     - `cmd:disable` - Disables the controller and halts the motor
+  - **Motor**
     - `cmd:dir:0` - Stops the motor (direction = 0)
     - `cmd:dir:1` - Turns the motor in forwards direction - this is direction specific to how the Arduino and motor have been setup
     - `cmd:dir:2` - Turns the motor in backwards direction
