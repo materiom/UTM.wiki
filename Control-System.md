@@ -49,7 +49,7 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
 
 ## Command Protocol
 
-### Send commands - (From GUI to Controller)
+### Send commands - (From GUI to Controller) - uses the pub.ipc ZeroMQ channel
   - **Controller**
     - `cmd:enable` - Enables the controller
     - `cmd:disable` - Disables the controller and halts the motor
@@ -77,7 +77,7 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
     - `status:extensometer` - Get the status of the `Extensometer`
     - `status:led:n` - Get the status of the `LED` panel n = [1, 2]
   
-### Receive events - (From Controller to GUI)
+### Receive events - (From Controller to GUI) - uses the sub.ipc ZeroMQ channel
 
   - `data` - Sending JSON data for all channels to the GUI
      - ```
