@@ -59,7 +59,9 @@ In order to write bespoke GUI applications the ZeroMQ sockets must be used to co
     - `cmd:dir:2` - Turns the motor in backwards direction
     - `cmd:speed:50` - Change the motor speed to 50% - converted to 0-65535 for 16bit PWM.
     - `cmd:speed:0` - Change the motor speed to 0% - effectively stops the motor. The preferred way to do this is to use the `cmd:dir:0` command
+  - **Load Cell**
     - `cmd:zero:load_cell` - Zero the load cell. This will zero the `loadcell_rel` value but not the `loadcell_abs` value as this is still used to ensure safety limits
+  - **Digital Extensometer**
     - `cmd:zero:extensometer` - Zero the digital scales/extensometer. This will zero the `displacement_rel` value but not the `displacement_abs` value as this is still used to ensure safety limits
    
 
