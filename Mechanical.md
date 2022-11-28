@@ -13,16 +13,17 @@ The current configuration of the instrument can be established by observing to w
 Change from compression to tensile test and sample load:
 1. Ensure that no sample is loaded.
 2. Press the "compression test home" button. This moves the moving fixture/grip as far back as possible on the given travel range. Observe the warning message and click OK.
-3. When the actuator stops moving, the gas struts will be under no force (this being the location they were installed at for that particular travel range). Remove both gas struts - two cap screws each, being careful not to drop them in the instrument.
+3. When the actuator stops moving, the gas struts will be under no force (this being the location they were installed at previously). Remove both gas struts - two cap screws each, being careful not to drop them in the instrument.
 4. Press the "tensile test home" button. This moves the moving fixture/grip as far forward as possible, with the coupling block ending 15mm from the end of linear rails (the same location being shared by all ranges). Observe the warning message and click OK.
 5. Reinstall the gas struts using the tensile test hole on the instrument frame - fitting the non-slotted end of the gas struts to the tapped holes either side of the coupling block, and the slotted ends to the instrument frame.
 6. Select the appropriate travel range for your test by loosening and rotating the retaining plate that keeps the range pin captive, and move the range pin to the desired travel range. Use caution - heavy levers and trap hazards. When the range pin is reinserted be sure to replace and re-tighten the retaining plate for the pin.
-7. Press the "tensile test instrument pre-load position" button. Ensure no sample is loaded. This will move the instrument 5mm in the direction of the test, loading the mechanical elements of the instrument against the gas struts.
+7. Press the "tensile test instrument pre-load position" button. Ensure no sample is loaded. Observe the warning message and click OK. This will move the instrument 5mm in the direction of the test, loading the mechanical elements of the instrument against the gas struts.
 8. Load a sample into the sample grips/fixtures and check camera imagery/marks as appropriate.
 9. Select the test type and start the test.
 
 Step 7 can be proceeded from for performing a new test without configuration changes. Pressing the "tensile test home" button and proceeding from step 6 can be performed for a simple range change. 
 
+BEN: SHOULD WE RE-HOME THE ACTUATOR ON PRESSING THE PRE-LOAD POSITION BUTTON AND MOVE IT AT FULL SPEED FOR A FEW SECONDS? OR CAN WE RELY ON THE SCALE/OPTICAL POSITION?
 
 Change from tensile to compression test and sample load:
 1. Ensure that no sample is loaded.
@@ -32,7 +33,7 @@ Change from tensile to compression test and sample load:
 5. Remove both gas struts - two cap screws each, being careful not to drop them in the instrument.
 6. Press the "compression test home" button. This moves the moving fixture/grip as far backwards as possible on the selected range. Observe the warning message and click OK.
 7. Reinstall the gas struts using the tensile test hole on the instrument frame - fitting the non-slotted end of the gas struts to the tapped holes at the far opposite end of the slider plate vs. the coupling block, and the slotted ends to the instrument frame (which should align to hole associated with that travel range).
-8. Press the "compression test instrument pre-load position" button. Ensure no sample is loaded. This will move the instrument 5mm in the direction of the test, loading the mechanical elements of the instrument against the gas struts.
+8. Press the "compression test instrument pre-load position" button. Ensure no sample is loaded. Observe the warning message and click OK. This will move the instrument 5mm in the direction of the test, loading the mechanical elements of the instrument against the gas struts.
 9. Load a sample into the sample grips/fixtures and check camera imagery/marks as appropriate. Be sure that the stationary grip/fixture is in an appropriate position (i.e. at least in a position beyond that which could result in an instrument crash).
 10. Select the test type and start the test.
 
