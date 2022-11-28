@@ -23,7 +23,7 @@ Change from compression to tensile test and sample load:
 
 Step 7 can be proceeded from for performing a new test without configuration changes. Pressing the "tensile test home" button and proceeding from step 6 can be performed for a simple range change. 
 
-BEN: SHOULD WE RE-HOME THE ACTUATOR ON PRESSING THE PRE-LOAD POSITION BUTTON AND MOVE IT AT FULL SPEED FOR A FEW SECONDS? OR CAN WE RELY ON THE SCALE/OPTICAL POSITION?
+BEN: SHOULD WE RE-HOME THE ACTUATOR ON PRESSING THE PRE-LOAD POSITION BUTTON AND MOVE IT AT FULL SPEED FOR A FEW SECONDS? OR CAN WE RELY ON THE SCALE/OPTICAL POSITION RELATIVE DISPLACEMENT TO BE ALWAYS CORRECT?
 
 Change from tensile to compression test and sample load:
 1. Ensure that no sample is loaded.
