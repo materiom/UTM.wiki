@@ -22,7 +22,7 @@ Change from compression to tensile test and starting a test:
 
 Step 7 can be proceeded from for performing a new test without configuration changes. Pressing the "tensile test home" button and proceeding from step 6 can be performed for a simple range change. 
 
-BEN: SHOULD WE RE-HOME THE ACTUATOR ON PRESSING THE PRE-LOAD POSITION BUTTON AND MOVE IT AT FULL SPEED FOR A FEW SECONDS? OR CAN WE RELY ON THE SCALE/OPTICAL POSITION RELATIVE DISPLACEMENT TO BE ALWAYS CORRECT?
+BEN: I AM THINKING OF PRE-LOADING BY MOVING AT FULL SPEED FOR A FEW SECONDS AS THIS AVOIDS PROBLEMS IF THE DATUM POSITION IS CHANGED, AND IS A FIXED % OF TOTAL POSSIBLE TEST STRAIN?
 
 GENERAL: SHOULD WE HAVE A GRIP CONTACT (FORCE) ZERO GAUGE LENGTH SETTING PROCESS, OR LEAVE IT TO THE USER TO USE THE MANUAL JOG TO SET IT?
 
@@ -38,4 +38,3 @@ Change from tensile to compression test and starting a test:
 9. A second message will appear: "Load a sample into the sample grips/fixtures and check camera imagery/marks as appropriate. Check that the stationary grip/fixture is in an appropriate position relative to the maximum possible instrument travel. Use the manual jog control to manually move the grips if required to load a sample / obtain the correct grip separation. Press OK to start the test". Perform this as instructed, and press OK to start the test. The fixed grip should at least be positioned such that instrument fixture-fixture crash is impossible.
 
 Step 8 can be proceeded from for performing a new test without configuration changes. If a range change is required follow steps 2-5 for the compression - tensile test changeover (just installing one strut on step 5 is sufficient to support the moving parts) and proceed from step 4 in the above for a tensile - compression test. This is because the tensile "tensile test home" position is a specially designed location and range pin setting independent.
-
