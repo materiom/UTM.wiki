@@ -10,7 +10,7 @@ More significant is 1. the configured travel range (range pin location), and 2. 
 
 The current configuration of the instrument can be established by observing to which frame holes the gas struts have been mounted. Figure ???? shows the configurations. The tensile test hole is appropriate for any range (40/80/120/160mm). The compression test holes are range specific.
 
-Change from compression to tensile test and sample load:
+Change from compression to tensile test and starting a test:
 1. Ensure that no sample is loaded.
 2. Press the "compression test home" button. A warning will appear "Warning: the instrument will now move the grips/fixtures as far apart  as possible. Ensure there is sufficient clearance between grips/fixtures/moving elements and that no sample is loaded." Observe the warning message and click OK.
 3. When the actuator stops moving, the gas struts will be under no force (this being the location they were installed at by the previous user). Remove both gas struts - two cap screws each, being careful not to drop them in the instrument.
@@ -26,7 +26,7 @@ BEN: SHOULD WE RE-HOME THE ACTUATOR ON PRESSING THE PRE-LOAD POSITION BUTTON AND
 
 GENERAL: SHOULD WE HAVE A GRIP CONTACT (FORCE) ZERO GAUGE LENGTH SETTING PROCESS, OR LEAVE IT TO THE USER TO USE THE MANUAL JOG TO SET IT?
 
-Change from tensile to compression test and sample load:
+Change from tensile to compression test and starting a test:
 1. Ensure that no sample is loaded.
 2. Press the "tensile test home" button. A warning will appear "Warning: the instrument will now move the grips/fixtures as close together as possible. Ensure there is sufficient clearance between grips/fixtures/moving elements and that no sample is loaded." This moves the moving fixture/grip as far forward as possible, with the coupling block ending 15mm from the end of the linear rails. Observe the warning message and click OK.
 3. When the actuator stops moving, the gas struts will be under no force (this being the location they were installed at for a tensile test previously). 
