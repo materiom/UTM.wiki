@@ -13,7 +13,7 @@ The current configuration of the instrument can be established by observing to w
 Change from compression to tensile test and sample load:
 1. Ensure that no sample is loaded.
 2. Press the "compression test home" button. This moves the moving fixture/grip as far back as possible on the given travel range. Observe the warning message and click OK.
-3. When the actuator stops moving, the gas struts will be under no force (this being the location they were installed at previously). Remove both gas struts - two cap screws each, being careful not to drop them in the instrument.
+3. When the actuator stops moving, the gas struts will be under no force (this being the location they were installed at by the previous user). Remove both gas struts - two cap screws each, being careful not to drop them in the instrument.
 4. Press the "tensile test home" button. This moves the moving fixture/grip as far forward as possible, with the coupling block ending 15mm from the end of linear rails (the same location being shared by all ranges). Observe the warning message and click OK.
 5. Reinstall the gas struts using the tensile test hole on the instrument frame - fitting the non-slotted end of the gas struts to the tapped holes either side of the coupling block, and the slotted ends to the instrument frame.
 6. Select the appropriate travel range for your test by loosening and rotating the retaining plate that keeps the range pin captive, and move the range pin to the desired travel range. Use caution - heavy levers and trap hazards. When the range pin is reinserted be sure to replace and re-tighten the retaining plate for the pin.
