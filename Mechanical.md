@@ -1,6 +1,34 @@
 UTM mechanical setup
 
-CAD Files for laser cut mechanical parts
+# Laser cutting of steel parts
+
+The UTM is predominantly build around a set of laser cut steel parts from 4 thicknesses of mild steel plate: 4mm, 8mm 12mm and 25mm. The parts will need to be ordered from a suitable local laser cutting company. The design of the load carrying parts assume a grade of steel equal to or better than "S275" - i.e. a yield strength of 275MPa. 
+
+There are a number of points to be familiar with when ordering your parts.
+
+This steel was carried off the shelf by the company used to build the prototype instrument (Charles Day (Steels) Ltd, Sheffield, UK). Your company may or may not carry steel "on the shelf" for cutting - inquire with your company.
+
+Depending on your suppliers operating model, they may or may not charge a surcharge for each discrete thickness cut. The prototype design was originally based around 8, 12, and 25mm thick steel to keep the number of different thicknesses to a minimum. Some 8mm parts have been transitioned to 4mm in this documented design to reduce weight and material cost and since their thickness change is minimally critical, only affecting bolt lengths, and since in hindsight our supplier did not charge for handling additional thicknesses of material. These parts can be changed back to 8mm if desired.
+
+Depending on your supplier's facilities/capabilities/laser power, different thickness parts may have limitations on minimum feature sizes and hole diameters, as well as typical tolerances. The prototype was successfully built with +/- 0.25mm tolerances on all parts spanning two cut faces, except for the 25mm parts at +/- 0.75mm. Your supplier will likely be surprised with very small size of some of the 25mm thick parts for the clamps, however this did not prove an apparent problem.
+
+Some laser cutting companies can take a stack of CAD files, one for each discrete part, along with quantities required. On one hand, their practice may be to nest your parts with jobs from other customers. On the other hand, they may charge by square area of each part, rather than actual material in your part. To make this process simpler and reduce costs, files are described below with parts already nested in a modestly optimum fashion for each material thickness. This layout could be improved further if desired (e.g. common cut lines shared by parts).
+
+Stock sheet steel tends have a degree of bow associated with it, which as will be illustrated later in the build process, can be quite significant over a long length of material. In the table below, a number of parts have been explicitly mirrored in the CAD file layout and their orientation maintained between the mirrored parts such that bow in the alligned directions will cancel out. This is mechanically critical on parts listed as "required": parts that form the lever assembly. For parts with "preferable" listed, the function is more to aid with assembly or cosmetic. When the files are passed to the company, the fact that some parts have critical relative allignment in the file must be pointed out in case they do rearrange the file contents.
+
+A number of parts 
+
+
+
+
+
+Tolerances, hole size limits
+
+Specifying etch marks
+
+Bowed direction parts
+
+
 
 | CAD File reference number | Source FreeCAD file | Number of etched drill targets | Number in 4mm | Number in 8mm | Number in 12mm | Number in 25mm | Mirroring? |
 | :-:                       | :--                                                            | :-: | :-: | :-: | :-: | :-: | :-:        |
