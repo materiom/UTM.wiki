@@ -3,9 +3,14 @@ UTM mechanical setup
 CAD Files for laser cut mechanical parts
 
 | CAD File reference number | Source FreeCAD file | Number of etched drill targets | Number in 8mm | Number in 12mm | Number in 25mm | Mirroring? |
-| :-:                       | :--                              | --- | :-: | :-: | :-: | :-:        |
+| :-:                       | :--                              | :-: | :-: | :-: | :-: | :-:        |
 | 1                         | Side mounting plate.FCStd        | 5   | 2   | 0   | 0   | Preferable |
 | 2                         | Flexture end plate support.FCStd | 0   | 2   | 0   | 0   | Preferable |
+| 3                         | Front back feet plates           | 0   | 2   | 0   | 0   | Preferable |
+| 4                         | Left right feet plate            | 0   | 1   | 0   | 0   | N/A        |
+| 5                         | Lever arm FEA.dxf                | 0   | 2   | 0   | 0   | Required   |
+| 6                         | Stack pivot arm FEA.dxf          | 0   | 2   | 1   | 0   | Required   |
+| 7                         | Coupling plate.dxf               | 5   | 1   | 0   | 0   | N/A        |
 
 
 
