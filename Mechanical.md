@@ -1,5 +1,26 @@
 UTM mechanical setup
 
+CAD Files for laser cut mechanical parts
+
+| CAD File reference number | Source FreeCAD file | Number of etched drill targets | Number in 8mm | Number in 12mm | Number in 25mm |
+| 1 | xyz | 123 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Info on test protocol sequence:
