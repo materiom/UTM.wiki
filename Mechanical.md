@@ -98,7 +98,9 @@ Please see the "future instrument revisions and additions" section for additiona
 ..................... Note file names need updating in the case of revised files
 
 
+# Ordering of machined steel "coupling block"
 
+To detail.
 
 
 
