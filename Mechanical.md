@@ -20,23 +20,45 @@ If any components of the instrument are modified from the FreeCAD files in the f
 
 Please see the "future instrument revisions and additions" section for additional parts that may be desired to include in the laser cutting order.
 
-4mm cut layout image
+4mm cut layout image:
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/4mm%20CAD%20file%20part%20layout.png" alt="Layout of 4mm CAD file" height="700px"/>
+</p>
 
 (No etched holes for 4mm thick parts)
 
-8mm cut layout image
+8mm cut layout image:
 
-8mm cut etched marks image
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/8mm%20CAD%20file%20part%20layout.png" alt="Layout of 8mm CAD file" height="700px"/>
+</p>
 
-12mm cut layout image
+8mm cut etched marks image:
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/Electronics%20setup%20connections.jpg" alt="Etch marks in 8mm CAD file" height="700px"/>
+</p>
+
+12mm cut layout image:
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/12mm%20CAD%20file%20part%20layout.png" alt="Layout of 12mm CAD file" height="700px"/>
+</p>
 
 (No etched holes for 12mm thick parts)
 
-25mm cut layout image
+25mm cut layout image:
 
-25mm cut etched marks image
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/25mm%20CAD%20file%20part%20layout.png" alt="Layout of 25mm CAD file" height="700px"/>
+</p>
 
+25mm cut etched marks image:
 
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/25mm%20CAD%20file%20etch%20targets.png" alt="Etch marks in 25mm CAD file" height="700px"/>
+</p>
 
 
 
