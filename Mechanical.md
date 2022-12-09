@@ -43,7 +43,7 @@ Please see the "future instrument revisions and additions" section for additiona
 12mm cut layout image:
 
 <p align="center">
-<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/12mm%20CAD%20file%20part%20layout.png" alt="Layout of 12mm CAD file" height="700px"/>
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/12mm%20CAD%20file%20part%20layout.png" alt="Layout of 12mm CAD file" max-height="700px"/>
 </p>
 
 (No etched holes for 12mm thick parts)
@@ -51,7 +51,7 @@ Please see the "future instrument revisions and additions" section for additiona
 25mm cut layout image:
 
 <p align="center">
-<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/25mm%20CAD%20file%20part%20layout.png" alt="Layout of 25mm CAD file" height="700px"/>
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/25mm%20CAD%20file%20part%20layout.png" alt="Layout of 25mm CAD file" max-height="700px"/>
 </p>
 
 25mm cut etched marks image:
