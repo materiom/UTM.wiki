@@ -124,7 +124,9 @@ Please see the "future instrument revisions and additions" section for additiona
 
 To detail.
 
+# Drilling and finishing of laser cut steel parts (+ other minor operations)
 
+To detail via videos uploaded.
 
 
 
