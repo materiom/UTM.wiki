@@ -18,6 +18,8 @@ A number of parts include etched targets. These targets are for holes that need 
 
 If any components of the instrument are modified from the FreeCAD files in the future, the 30mm holes (Side mounting plate/pivot arm/lever arms) will need togging to construction lines and their respective 13mm diameter pilot holes toggled to normal lines before DXF export. The crosshairs inside holes which are to be etched also need toggling to normal lines for them to appear on the export.
 
+Please see the "future instrument revisions and additions" section for additional parts that may be desired to include in the laser cutting order.
+
 4mm cut layout image
 
 (No etched holes for 4mm thick parts)
