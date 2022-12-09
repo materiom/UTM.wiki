@@ -2,31 +2,49 @@ UTM mechanical setup
 
 # Laser cutting of steel parts
 
-The UTM is predominantly build around a set of laser cut steel parts from 4 thicknesses of mild steel plate: 4mm, 8mm 12mm and 25mm. The parts will need to be ordered from a suitable local laser cutting company. The design of the load carrying parts assume a grade of steel equal to or better than "S275" - i.e. a yield strength of 275MPa. 
+The UTM is predominantly build around a set of laser cut steel parts from 4 thicknesses of mild steel plate: 4mm, 8mm 12mm and 25mm. The parts will need to be ordered from a suitable local laser cutting company. The design of the load carrying parts assume a grade of steel equal to or better than "S275" - i.e. a yield strength of 275MPa. A higher strength grade of steel can of course be used.
 
 There are a number of points to be familiar with when ordering your parts.
 
 This steel was carried off the shelf by the company used to build the prototype instrument (Charles Day (Steels) Ltd, Sheffield, UK). Your company may or may not carry steel "on the shelf" for cutting - inquire with your company.
 
-Depending on your suppliers operating model, they may or may not charge a surcharge for each discrete thickness cut. The prototype design was originally based around 8, 12, and 25mm thick steel to keep the number of different thicknesses to a minimum. Some 8mm parts have been transitioned to 4mm in this documented design to reduce weight and material cost and since their thickness change is minimally critical, only affecting bolt lengths, and since in hindsight our supplier did not charge for handling additional thicknesses of material. These parts can be changed back to 8mm if desired.
+Depending on your suppliers operating model, they may or may not charge a surcharge for each discrete thickness cut. The prototype design was originally based around 8, 12, and 25mm thick steel to keep the number of different thicknesses to a minimum. Some 8mm parts have been transitioned to 4mm in this documented design to reduce weight and material cost since their thickness change is minimally critical (only affecting bolt lengths) and since in hindsight our supplier did not charge for handling additional thicknesses of material. These parts can be changed back to 8mm if desired, depending on your circumstances.
 
-Depending on your supplier's facilities/capabilities/laser power, different thickness parts may have limitations on minimum feature sizes and hole diameters, as well as typical tolerances. The prototype was successfully built with +/- 0.25mm tolerances on all parts spanning two cut faces, except for the 25mm parts at +/- 0.75mm. Your supplier will likely be surprised with very small size of some of the 25mm thick parts for the clamps, however this did not prove an apparent problem.
+Depending on your supplier's facilities/capabilities/laser power, different thickness parts may have different limitations on minimum feature sizes and hole diameters, as well as typical tolerances. The prototype was successfully built with +/- 0.25mm tolerances on all parts spanning two cut faces, except for the 25mm parts at +/- 0.75mm. Your supplier will likely be surprised with very small size of some of the 25mm thick parts for the clamps, however this did not prove an apparent problem with our supplier.
 
-Some laser cutting companies can take a stack of CAD files, one for each discrete part, along with quantities required. On one hand, their practice may be to nest your parts with jobs from other customers. On the other hand, they may charge by square area of each part, rather than actual material in your part. To make this process simpler and reduce costs, files are described below with parts already nested in a modestly optimum fashion for each material thickness. This layout could be improved further if desired (e.g. common cut lines shared by parts).
+Some laser cutting companies can take a stack of CAD files, one for each discrete part, along with quantities required. On one hand, their operating practice may be to nest your parts with jobs from other customers. On the other hand, they may charge by square area of each part, rather than actual material in your part. To make this process simpler and reduce costs, files are described below with parts already nested in a modestly optimum fashion for each material thickness. This layout could be improved further if desired (e.g. common cut lines shared by parts).
 
-Stock sheet steel tends have a degree of bow associated with it, which as will be illustrated later in the build process, can be quite significant over a long length of material. In the table below, a number of parts have been explicitly mirrored in the CAD file layout and their orientation maintained between the mirrored parts such that bow in the alligned directions will cancel out. This is mechanically critical on parts listed as "required": parts that form the lever assembly. For parts with "preferable" listed, the function is more to aid with assembly or cosmetic. When the files are passed to the company, the fact that some parts have critical relative allignment in the file must be pointed out in case they do rearrange the file contents.
+Stock sheet steel tends have a degree of bow associated with it, which as will be illustrated later in the build process, and this can be critically significant over a long length of material. In the table below, a number of parts have been explicitly mirrored in the CAD file layout and their orientation maintained between the mirrored parts such that bow in the aligned directions will cancel out when they are bolted together. This is mechanically critical on parts listed as "required": parts that form the lever assembly. The pivot arm was successfully approximated to this, consisting of 8+12+8mm plates in the prototype build. For parts with "preferable" listed, the function is more to aid with assembly or cosmetic. _When the files are passed to the company, the fact that some parts have critical relative alignment in the file must be pointed out in case they do rearrange the file contents._
 
-A number of parts 
+A number of parts include etched targets. These targets are for holes that need to be smaller than the allowable minimum hole sizes for laser cutting - mostly for holes that need threading (tapping). The locations of these etched marks are highlighted in separate files and and the number of targets on each part included in the table. _These files will need also passing to your company and clear instructions given that the features shown are to be etched and not cut. _
+
+If any components of the instrument are modified from the FreeCAD files in the future, the 30mm holes (Side mounting plate/pivot arm/lever arms) will need togging to construction lines and their respective 13mm diameter pilot holes toggled to normal lines before DXF export. The crosshairs inside holes which are to be etched also need toggling to normal lines for them to appear on the export.
+
+4mm cut layout image
+
+(No etched holes for 4mm thick parts)
+
+8mm cut layout image
+
+8mm cut etched marks image
+
+12mm cut layout image
+
+(No etched holes for 12mm thick parts)
+
+25mm cut layout image
+
+25mm cut etched marks image
 
 
 
 
 
-Tolerances, hole size limits
 
-Specifying etch marks
 
-Bowed direction parts
+
+
+
 
 
 
