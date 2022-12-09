@@ -71,51 +71,51 @@ Please see the "future instrument revisions and additions" section for additiona
 
 
 | CAD File reference number | Source FreeCAD file | Number of etched drill targets | Number in 4mm | Number in 8mm | Number in 12mm | Number in 25mm | Mirroring? |
-| :-:                       | :--                                                              | :-: | :-: | :-: | :-: | :-: | :-:        |
-| 1                         | Side mounting plate.FCStd                                        | 5   | 0   | 2   | 0   | 0   | Preferable |
-| 2                         | Flexture end plate support.FCStd                                 | 0   | 0   | 2   | 0   | 0   | Preferable |
-| 3                         | Front back feet plates.FCStd                                     | 0   | 0   | 2   | 0   | 0   | Preferable |
-| 4                         | Left right feet plate.FCStd                                      | 0   | 0   | 1   | 0   | 0   | N/A        |
-| 5                         | Lever arm FEA.FCStd                                              | 0   | 0   | 2   | 0   | 0   | Required   |
-| 6                         | Stack pivot arm FEA.FCStd                                        | 0   | 0   | 2   | 1   | 0   | Required   |
-| 7                         | Coupling plate.FCStd                                             | 5   | 0   | 1   | 0   | 0   | N/A        |
-| 8                         | Actuator adaptor FEA.FCStd                                       | 0   | 0   | 2   | 0   | 0   | Preferable |
-| 9                         | Tapped plate for slider rail mounting.FCStd                      | 28  | 0   | 1   | 0   | 0   | N/A        |
-| 10                        | Stack actuator location plate spacer 8-12-8.FCStd                | 0   | 0   | 2   | 1   | 0   | N/A        |
-| 11                        | Actuator location plate.FCStd                                    | 0   | 0   | 2   | 0   | 0   | N/A        |
-| 12                        | Gas strut coupling adapter non slotted.FCStd                     | 1   | 0   | 2   | 0   | 0   | N/A        |
-| 13                        | Gas strut coupling adapter slotted.FCStd                         | 1   | 0   | 2   | 0   | 0   | N/A        |
-| 14                        | Stack 8-12-8 spacer.FCStd                                        | 0   | 0   | 10  | 5   | 0   | N/A        |
-| 15                        | Steel tube centering plate.FCStd                                 | 0   | 0   | 2   | 0   | 0   | N/A        |
-| 16                        | Flexible coolant pipe mount for LEDs spacer.FCStd                | 0   | 0   | 4   | 0   | 0   | N/A        |
-| 17                        | Interlock microswitch bracket.FCStd                              | 4   | 0   | 2   | 0   | 0   | N/A        |
-| 18                        | Diagonal brace strut to side panels.FCStd                        | 0   | 0   | 2   | 0   | 0   | Preferable |
-| 19                        | Spanner.FCStd                                                    | 0   | 0   | 1   | 0   | 0   | N/A        |
-| 20                        | Enclosure ends U bracket with rail end holes.FCStd               | 0   | 2   | 0   | 0   | 0   | N/A        |
-| 21                        | Enclosure ends U bracket without rail end holes.FCStd            | 0   | 2   | 0   | 0   | 0   | N/A        |
-| 22                        | Enclosure middle U bracket slotted panel with cable notch.FCStd  | 0   | 2   | 0   | 0   | 0   | N/A        |
-| 23                        | Enclosure middle U bracket slotted panel.FCStd                   | 0   | 1   | 0   | 0   | 0   | N/A        |
-| 24                        | Enclosure ends right angle bracket.FCStd                         | 0   | 4   | 0   | 0   | 0   | N/A        |
-| 25                        | Enclosure middle T bracket.FCStd                                 | 0   | 2   | 0   | 0   | 0   | Preferable |
-| 26                        | Enclosure middle H bracket.FCStd                                 | 0   | 1   | 0   | 0   | 0   | N/A        |
-| 27                        | Actuator pin retainer plate.FCStd                                | 0   | 2   | 0   | 0   | 0   | N/A        |
-| 28                        | Range pin retainer plate all pin locations.FCStd                 | 0   | 1   | 0   | 0   | 0   | N/A        |
-| 29                        | Range pin retainer plate single pin location.FCStd               | 0   | 1   | 0   | 0   | 0   | N/A        |
-| 30                        | Inner tube clamp plate to jaw.FCStd                              | 0   | 2   | 0   | 0   | 0   | N/A        |
-| 31                        | Inner tube clamp plate to base.FCStd                             | 0   | 2   | 0   | 0   | 0   | N/A        |
-| 32                        | Flexible coolant pipe mount for LEDs.FCStd                       | 0   | 4   | 0   | 0   | 0   | N/A        |
-| 33                        | Camera spacer plate.FCStd                                        | 0   | 0   | 0   | 2   | 0   | N/A        |
-| 34                        | Spacer for diagonal brace.FCStd                                  | 0   | 0   | 0   | 2   | 0   | N/A        |
-| 35                        | Camera mount plate.FCStd                                         | 0   | 0   | 0   | 2   | 0   | N/A        |
-| 36                        | Installation preload tool.FCStd                                  | 0   | 0   | 0   | 1   | 0   | N/A        |
-| 37                        | Center steady for compression tests.FCStd                        | 2   | 0   | 0   | 0   | 1   | N/A        |
-| 38                        | Tabbed end plate FEA.FCStd                                       | 2   | 0   | 0   | 0   | 1   | N/A        |
-| 39                        | DYLF-102 mounting plate.FCStd                                    | 17  | 0   | 0   | 0   | 1   | N/A        |
-| 40                        | Size adaptor blank low load - limited thread.FCStd               | 1   | 0   | 0   | 0   | 5   | N/A        |
-| 41                        | Clamp top.FCStd                                                  | 1   | 0   | 0   | 0   | 2   | N/A        |
-| 42                        | Clamp base.FCStd                                                 | 0   | 0   | 0   | 0   | 2   | N/A        |
-| 43                        | Clamp roller halves.FCStd                                        | 0   | 0   | 0   | 0   | 4   | N/A        |
-| 44                        | Clamp jaw.FCStd                                                  | 2   | 0   | 0   | 0   | 2   | N/A        |
+| :-:                         | :--                                                              | :-: | :-: | :-: | :-: | :-: | :-:        |
+| 4-1                         | Enclosure ends U bracket with rail end holes.FCStd               | 0   | 2   | 0   | 0   | 0   | N/A        |
+| 4-2                         | Enclosure ends U bracket without rail end holes.FCStd            | 0   | 2   | 0   | 0   | 0   | N/A        |
+| 4-3                         | Enclosure middle U bracket slotted panel with cable notch.FCStd  | 0   | 2   | 0   | 0   | 0   | N/A        |
+| 4-4                         | Enclosure middle U bracket slotted panel.FCStd                   | 0   | 1   | 0   | 0   | 0   | N/A        |
+| 4-5                         | Enclosure ends right angle bracket.FCStd                         | 0   | 4   | 0   | 0   | 0   | N/A        |
+| 4-6                         | Enclosure middle T bracket.FCStd                                 | 0   | 2   | 0   | 0   | 0   | Preferable |
+| 4-7                         | Enclosure middle H bracket.FCStd                                 | 0   | 1   | 0   | 0   | 0   | N/A        |
+| 4-8                         | Actuator pin retainer plate.FCStd                                | 0   | 2   | 0   | 0   | 0   | N/A        |
+| 4-9                         | Range pin retainer plate all pin locations.FCStd                 | 0   | 1   | 0   | 0   | 0   | N/A        |
+| 4-10                        | Range pin retainer plate single pin location.FCStd               | 0   | 1   | 0   | 0   | 0   | N/A        |
+| 4-11                        | Inner tube clamp plate to jaw.FCStd                              | 0   | 2   | 0   | 0   | 0   | N/A        |
+| 4-12                        | Inner tube clamp plate to base.FCStd                             | 0   | 2   | 0   | 0   | 0   | N/A        |
+| 4-13                        | Flexible coolant pipe mount for LEDs.FCStd                       | 0   | 4   | 0   | 0   | 0   | N/A        |
+| 8-1                         | Side mounting plate.FCStd                                        | 5   | 0   | 2   | 0   | 0   | Preferable |
+| 8-2                         | Flexture end plate support.FCStd                                 | 0   | 0   | 2   | 0   | 0   | Preferable |
+| 8-3                         | Front back feet plates.FCStd                                     | 0   | 0   | 2   | 0   | 0   | Preferable |
+| 8-4                         | Left right feet plate.FCStd                                      | 0   | 0   | 1   | 0   | 0   | N/A        |
+| 8-5                         | Lever arm FEA.FCStd                                              | 0   | 0   | 2   | 0   | 0   | Required   |
+| 8-6 and 12-7                | Stack pivot arm FEA.FCStd                                        | 0   | 0   | 2   | 1   | 0   | Required   |
+| 8-7                         | Coupling plate.FCStd                                             | 5   | 0   | 1   | 0   | 0   | N/A        |
+| 8-8                         | Actuator adaptor FEA.FCStd                                       | 0   | 0   | 2   | 0   | 0   | Preferable |
+| 8-9                         | Tapped plate for slider rail mounting.FCStd                      | 28  | 0   | 1   | 0   | 0   | N/A        |
+| 8-10 and 12-4               | Stack actuator location plate spacer 8-12-8.FCStd                | 0   | 0   | 2   | 1   | 0   | N/A        |
+| 8-11                        | Actuator location plate.FCStd                                    | 0   | 0   | 2   | 0   | 0   | N/A        |
+| 8-12                        | Gas strut coupling adapter non slotted.FCStd                     | 1   | 0   | 2   | 0   | 0   | N/A        |
+| 8-13                        | Gas strut coupling adapter slotted.FCStd                         | 1   | 0   | 2   | 0   | 0   | N/A        |
+| 8-14 and 12-3               | Stack 8-12-8 spacer.FCStd                                        | 0   | 0   | 10  | 5   | 0   | N/A        |
+| 8-15                        | Steel tube centering plate.FCStd                                 | 0   | 0   | 2   | 0   | 0   | N/A        |
+| 8-16                        | Flexible coolant pipe mount for LEDs spacer.FCStd                | 0   | 0   | 4   | 0   | 0   | N/A        |
+| 8-17                        | Interlock microswitch bracket.FCStd                              | 4   | 0   | 2   | 0   | 0   | N/A        |
+| 8-18                        | Diagonal brace strut to side panels.FCStd                        | 0   | 0   | 2   | 0   | 0   | Preferable |
+| 8-19                        | Spanner.FCStd                                                    | 0   | 0   | 1   | 0   | 0   | N/A        |
+| 12-1                        | Camera spacer plate.FCStd                                        | 0   | 0   | 0   | 2   | 0   | N/A        |
+| 12-2                        | Spacer for diagonal brace.FCStd                                  | 0   | 0   | 0   | 2   | 0   | N/A        |
+| 12-5                        | Camera mount plate.FCStd                                         | 0   | 0   | 0   | 2   | 0   | N/A        |
+| 12-6                        | Installation preload tool.FCStd                                  | 0   | 0   | 0   | 1   | 0   | N/A        |
+| 25-1                        | Center steady for compression tests.FCStd                        | 2   | 0   | 0   | 0   | 1   | N/A        |
+| 25-2                        | Tabbed end plate FEA.FCStd                                       | 2   | 0   | 0   | 0   | 1   | N/A        |
+| 25-3                        | DYLF-102 mounting plate.FCStd                                    | 17  | 0   | 0   | 0   | 1   | N/A        |
+| 25-4                        | Size adaptor blank low load - limited thread.FCStd               | 1   | 0   | 0   | 0   | 5   | N/A        |
+| 25-5                        | Clamp top.FCStd                                                  | 1   | 0   | 0   | 0   | 2   | N/A        |
+| 25-6                        | Clamp base.FCStd                                                 | 0   | 0   | 0   | 0   | 2   | N/A        |
+| 25-7                        | Clamp roller halves.FCStd                                        | 0   | 0   | 0   | 0   | 4   | N/A        |
+| 25-8                        | Clamp jaw.FCStd                                                  | 2   | 0   | 0   | 0   | 2   | N/A        |
 
 ..................... Note file names need updating in the case of revised files
 
