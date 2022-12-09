@@ -57,7 +57,7 @@ Please see the "future instrument revisions and additions" section for additiona
 25mm cut etched marks image:
 
 <p align="center">
-<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/25mm%20CAD%20file%20etch%20targets.png" alt="Etch marks in 25mm CAD file" height="700px"/>
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/25mm%20CAD%20file%20etch%20targets.png" alt="Etch marks in 25mm CAD file" max-height="700px"/>
 </p>
 
 
