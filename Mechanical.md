@@ -1,5 +1,3 @@
-UTM mechanical setup
-
 # Laser cutting of steel parts
 
 The UTM is predominantly build around a set of laser cut steel parts from 4 thicknesses of mild steel plate: 4mm, 8mm 12mm and 25mm. The parts will need to be ordered from a suitable local laser cutting company. The design of the load carrying parts assume a grade of steel equal to or better than "S275" - i.e. a yield strength of 275MPa. A higher strength grade of steel can of course be used.
@@ -113,7 +111,7 @@ Note file names need updating in the case of revised files
 
 
 
-Info on test protocol sequence:
+# Info on test protocol sequence: (work in progress to inform software)
 
 When you come to use the instrument, it may have been configured in one of various possible configurations by the previous user - for example, load cell type/rating, load cell position (with the centre steady), grip type, etc. These can be changed to the required configuration ad-hoc by the user with no special protocol.
 
