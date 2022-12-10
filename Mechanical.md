@@ -155,9 +155,19 @@ The extruded aluminium "2020" rail ordered will need sawing into lengths for con
 
 Assuming extruded aluminium rail was ordered in 2m lengths and threaded bar in 1m lengths, the following table specifies optimised cutting from the supplied lengths:
 
-| Stock section | Lengths to cut | Holes to tap |
-| :-:           | :-:            | :-:          |
-| Rail 1        | 
+| Stock section | Lengths to cut      | Holes to tap    | Purpose         |              
+| :-:           | :-:                 | :-:             | :-:             |
+| Rail 1        | 3x 610mm            | None            | Vertical struts | 
+|               | 1x 116mm            | None            | Long retainer   |
+|               | Remaining < 54mm    | One end         | Left/right feet |
+| Rail 2        | 3x 610mm            | None            | Vertical struts |
+|               | 1x 116mm            | None            | Long retainer   |
+|               | Remaining < 54mm    | One end         | Left/right feet |
+| Rail 3        | 2x 610mm            | None            | Vertical struts |
+|               | 1x 612mm            | None            | Camera rail     |
+|               | 1x 116mm            | None            | Long retainer   |
+|               | Remaining < 52mm    | (scrap)         | (scrap)         |
+| Rail 4        |  
 
 
 
