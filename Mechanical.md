@@ -130,7 +130,13 @@ Please see the "future instrument revisions and additions" section for additiona
 
 # Ordering of machined steel "coupling block"
 
-To detail.
+To build this instrument, one machined part is required that is beyond the scope achievable with a drill press and associated skills: the "coupling block". This will need to be commissioned from a suitable small scale engineering company. This block transfers 
+
+
+..... before this block is ordered, see the section on how the choice of the M16 thread system relates to the load cell sourced, and the concequences if the high load rated load cell you source for your instrument has a different thread system.
+
+
+
 
 # Drilling and finishing of laser cut steel parts (+ other minor operations)
 
