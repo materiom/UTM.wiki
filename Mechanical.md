@@ -1,4 +1,8 @@
-# Laser cutting of steel parts
+# Off the shelf mechanical parts bill of materials and unusual tooling
+
+
+
+# Ordering of laser cut steel parts
 
 The UTM is predominantly build around a set of laser cut steel parts from 4 thicknesses of mild steel plate: 4mm, 8mm 12mm and 25mm. The parts will need to be ordered from a suitable local laser cutting company. The design of the load carrying parts assume a grade of steel equal to or better than "S275" - i.e. a yield strength of 275MPa. A higher strength grade of steel can of course be used.
 
