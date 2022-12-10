@@ -130,7 +130,15 @@ Please see the "future instrument revisions and additions" section for additiona
 
 # Ordering of machined steel "coupling block"
 
-To build this instrument, one machined part is required that is beyond the scope achievable with a drill press and associated skills: the "coupling block". This will need to be commissioned from a suitable small scale engineering company. This block transfers 
+To build this instrument, one machined part is required that is beyond the scope achievable with a drill press and associated skills: the "coupling block". This will need to be commissioned from a suitable small scale engineering company. This block transfers force from the threaded bar attached to the moving clamp / fixture to the lever assembly via a pin through the block. The block is constrained to a linear motion by the "coupling plate" / sliding carriages to which the bottom of the block is attached.
+
+This part is specified in the PDF file at ????, a screenshot of which is shown below.
+
+When a machinist is working on a part in a milling vice, there is usually one main face from which other faces and features have been referenced / made square. For this part, this face should be the bottom face where the threaded mounting holes are located, and the verbatim attempts to give an appreciation of this (perhaps the diagram could be improved in the future, e.g. with quantified tolerances).
+
+The three allignment aspects noted are:
+- The axis of the M16 hole must intersect with the axis of the 30mm hole (aside from the proxy of them being at the same height) as a deviation would cause a force which attempts to rotate (pitch) the coupling block.
+- The axis of the M16 hole should be perpendicular to the axis of the 30mm role
 
 
 ..... before this block is ordered, see the section on how the choice of the M16 thread system relates to the load cell sourced, and the concequences if the high load rated load cell you source for your instrument has a different thread system.
