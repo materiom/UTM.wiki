@@ -151,34 +151,37 @@ The reality is that a skilled professional engineering company would probably ac
 
 # Cutting of aluminium rail, steel box tube, and threaded bar sections to length. Tapping of aluminium rail sections.
 
-The extruded aluminium "2020" rail ordered will need sawing into lengths for construction of the guard frame, together with ends of certain lengths requiring threading (tapping). Studs of specific lengths need sawing from the M12 and M16x1.5 threaded bar ordered. The 100mm steel box tube may well be supplied in excess of the 1500mm length requested (the section for the prototype was delivered at 1600mm) and can optionally be cut to the design length.
+The extruded aluminium "2020" rail ordered will need sawing into lengths for construction of the guard frame, together with ends of certain lengths requiring threading (tapping) to M6. Studs of specific lengths need sawing from the M12 and M16x1.5 threaded bar ordered. The 100mm steel box tube may well be supplied in excess of the 1500mm length requested (the section for the prototype was delivered at 1600mm) and can optionally be cut to the design length.
 
 Assuming extruded aluminium rail was ordered in 2m lengths and threaded bar in 1m lengths, the following table specifies optimised cutting from the supplied lengths:
 
-| Stock section   | Lengths to cut      | Holes to tap    | Purpose         |              
-| :-:             | :-:                 | :-:             | :-:             |
-| Rail 1          | 3x 610mm            | None            | Vertical struts | 
-|                 | 1x 116mm            | None            | Long retainer   |
-|                 | Remaining < 54mm    | One end         | Left/right feet |
-| Rail 2          | 3x 610mm            | None            | Vertical struts |
-|                 | 1x 116mm            | None            | Long retainer   |
-|                 | Remaining < 54mm    | One end         | Left/right feet |
-| Rail 3          | 2x 610mm            | None            | Vertical struts |
-|                 | 1x 612mm            | None            | Camera rail     |
-|                 | 1x 116mm            | None            | Long retainer   |
-|                 | Remaining < 52mm    | (scrap)         | (scrap)         |
-| Rail 4          | 1x 1550mm           | Both ends       | Main rail       |
-|                 | 3x 116mm            | Both ends       | Front/back feet spacers |
-|                 | Remaining <102mm    | Both ends       | Short retainer (design: 100mm, likely ~95mm) |
-| Rail 5          | 1x 1550mm           | Both ends       | Main rail       |
-|                 | Remaining <450mm    | (spare)         | (spare)         |
-| Rail 6          | 1x 1550mm           | Both ends       | Main rail       |
-|                 | Remaining <450mm    | (spare)         | (spare)         |
-| Rail 7          | 1x 1550mm           | Both ends       | Main rail       |
-|                 | Remaining <450mm    | (spare)         | (spare)         |
-| Remaining rails | (spare)             | (spare)         | (spare)         |
+| Stock section        | Lengths to cut      | Holes to tap to M6 | Purpose                                                  |              
+| :-:                  | :-:                 | :-:                | :-:                                                      |
+| Rail 1               | 3x 610mm            | None               | Vertical strut                                           | 
+|                      | 1x 116mm            | None               | Long "retainer" for slotted in enclosure panels          |
+|                      | Remaining < 54mm    | One end            | Mounting stubs for left/right rubber feet                |
+| Rail 2               | 3x 610mm            | None               | Vertical strut                                           |
+|                      | 1x 116mm            | None               | Long "retainer" for slotted in panels                    |
+|                      | Remaining < 54mm    | One end            | Mounting stubs for left/right rubber feet                |
+| Rail 3               | 2x 610mm            | None               | Vertical struts                                          |
+|                      | 1x 612mm            | None               | Camera rail                                              |
+|                      | 1x 116mm            | None               | Long "retainer" for slotted in enclosure panels          |
+|                      | Remaining < 52mm    | (scrap)            | (scrap)                                                  |
+| Rail 4               | 1x 1550mm           | Both ends          | Main rail running length of frame                        |
+|                      | 3x 116mm            | Both ends          | Ties / rubber feet mounts between front back feet plates |
+|                      | Remaining <102mm    | Both ends          | Short "retainer" for slotted in enclosure panels         |
+| Rail 5               | 1x 1550mm           | Both ends          | Main rail running length of frame                        |
+|                      | Remaining <450mm    | (spare)            | (spare)                                                  |
+| Rail 6               | 1x 1550mm           | Both ends          | Main rail running length of frame                        |
+|                      | Remaining <450mm    | (spare)            | (spare)                                                  |
+| Rail 7               | 1x 1550mm           | Both ends          | Main rail running length of frame                        |
+|                      | Remaining <450mm    | (spare)            | (spare)                                                  |
+| Remaining rails      | (spare)             | (spare)            | (spare)                                                  |
+| M12 threaded rod 1   |
+| M12 threaded rod 2   |
+| M16x1.5 threaded rod |
 
-The two left right feet sections are non-critical as to length - they are "stubs" onto which the left and right rubber feet attach. From the remaining spare rail sections (and from an appropriate section appropriate given future developments re electronics mounting provisions) a small extra piece should be cut to pas the short retainer up to a total length of ~100mm (fitting in a gap dictated by the box tube cross section dimensions).
+The final lengths of the two left right feet sections and the "short retainer" are dictated by the width of the cut produced by the saw blade and will be less than 52 and 102mm respectively. The left right feet sections are "stubs" onto which rubber feet attach and their length is not critical. For the short retainer, the length is dictated by the separation between the two side plates when mounted to the box tube. From the remaining spare rail sections (and from an appropriate section appropriate given future developments re electronics mounting provisions) a small extra piece should be cut to pad the short retainer up to a total length of ~100mm.
 
 
 
