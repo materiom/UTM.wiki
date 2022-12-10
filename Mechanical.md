@@ -136,12 +136,14 @@ This part is specified in the PDF file at ????, a screenshot of which is shown b
 
 When a machinist is working on a part in a milling vice, there is usually one main face from which other faces and features have been referenced / made square. For this part, this face should be the bottom face where the threaded mounting holes are located, and the verbatim attempts to give an appreciation of this (perhaps the diagram could be improved in the future, e.g. with quantified tolerances).
 
-The three allignment aspects noted are:
+The three alignment aspects noted are:
 - The axis of the M16 hole must intersect with the axis of the 30mm hole (aside from the proxy of them being at the same height) as a deviation would cause a force which attempts to rotate (pitch) the coupling block.
-- The axis of the M16 hole should be perpendicular to the axis of the 30mm role
+- The axis of the M16 hole should be perpendicular to the axis of the 30mm hole, as opposed to either being relative to exterior faces of the block, else poor alignment of the 30mm pin to the lever arms will result when the clamp is properly aligned down the instrument axis. In any case, there is room in several parts to adjust the rotational alignment of the coupling block.
+- The parallelism of the M16 and 30mm hole axes is most important relative to the lower face of the coupling block. An error in the former would pitch the moving clamp up or down, and error in the latter would create poor alignment of the 30mm pin to the lever arms.
 
+The reality is that a skilled professional engineering company would probably achieve results that would enable a functioning instrument without any particular special considerations, but either a revision of this description or proper tolerancing in the future would be recommended.
 
-..... before this block is ordered, see the section on how the choice of the M16 thread system relates to the load cell sourced, and the concequences if the high load rated load cell you source for your instrument has a different thread system.
+..... Before this block is ordered, see the section on how the choice of the M16 thread system relates to the load cell sourced, and the consequences if the high load rated load cell you source for your instrument has a different thread system.
 
 
 
