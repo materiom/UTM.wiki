@@ -149,7 +149,21 @@ The reality is that a skilled professional engineering company would probably ac
 
 ..... Before this block is ordered, see the section on how the choice of the M16 thread system relates to the load cell sourced, and the consequences if the high load rated load cell you source for your instrument has a different thread system. Also see the recommendation re producing square ends on the steel spacer tubes later.
 
-# Cutting of aluminium rail, steel box tube, and threaded bar sections to length
+# Cutting of aluminium rail, steel box tube, and threaded bar sections to length. Tapping of aluminium rail sections.
+
+The extruded aluminium "2020" rail ordered will need sawing into lengths for construction of the guard frame, together with ends of certain lengths requiring threading (tapping). Studs of specific lengths need sawing from the M12 and M16x1.5 threaded bar ordered. The 100mm steel box tube may well be supplied in excess of the 1500mm length requested (the section for the prototype was delivered at 1600mm) and can optionally be cut to the design length.
+
+Assuming extruded aluminium rail was ordered in 2m lengths and threaded bar in 1m lengths, the following table specifies optimised cutting from the supplied lengths:
+
+| Stock section | Lengths to cut | Holes to tap |
+| :-:           | :-:            | :-:          |
+| Rail 1        | 
+
+
+
+Also M16 threaded bar cutting
+
+
 
 
 # Drilling and finishing of laser cut steel parts (+ other minor operations)
