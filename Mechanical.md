@@ -179,10 +179,10 @@ Assuming extruded aluminium rail was ordered in 2m lengths and threaded bar in 1
 | Remaining rails      | (spare)             | (spare)            | (spare)                                                  |
 | M12 threaded rod 1   | 6x 154mm            | N/A                | Studs running through the full width of the instrument   |
 |                      | 1x 57mm             | N/A                | Pivot arm "short" tie studs                              |
-| M12 threaded rod 2   | 6x 74mm             | N/A                | Pivot arm "long" tie studs, basic lever arm tie studs    |
+| M12 threaded rod 2   | 6x 74mm             | N/A                | Pivot arm "long" tie studs, lever arm tie studs without pin retainer plates    |
 |                      | 2x 57mm             | N/A                | Pivot arm "short" tie studs                              |
 |                      | 2x 110mm            | N/A                | Lever arm tie studs with pin retainer plates             |
-| M16x1.5 threaded rod |
+| M16x1.5 threaded rod |                     |                    | TO ADD RECOMMENDED CUTTING LENGTHS FOR CLAMPS ETC        |
 
 The final lengths of the two left right feet sections and the "short retainer" are dictated by the width of the cut produced by the saw blade and will be less than 52 and 102mm respectively. The left right feet sections are "stubs" onto which rubber feet attach and their length is not critical. For the short retainer, the length is dictated by the separation between the two side plates when mounted to the box tube. From the remaining spare rail sections (and from an appropriate section appropriate given future developments re electronics mounting provisions) a small extra piece should be cut to pad the short retainer up to a total length of ~100mm.
 
