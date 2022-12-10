@@ -201,6 +201,8 @@ Rails that require their ends tapping can be performed easily with a simple hand
 
 To detail via videos uploaded.
 
+Mechanical – custom designed component files
+Mechanical – additional modelling and assembly files
 
 
 
