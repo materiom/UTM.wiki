@@ -1,6 +1,6 @@
 # Off the shelf mechanical parts bill of materials and unusual tooling
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/X52MUNTvpIQ/0.jpg)](https://www.youtube.com/watch?v=X52MUNTvpIQ)
+
 
 # Ordering of laser cut steel parts
 
