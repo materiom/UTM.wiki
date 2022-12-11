@@ -197,7 +197,13 @@ Sawing of these items can be performed by hand, but if you have access to a powe
 </p>
 
 Some notes about the process include:
-
+- Ensure that, in the case of a saw like the one shown, that both the front and rear jaws are set perpendicular to the saw blade, and that they uniformly grip a workpiece. They may have been moved by a previous user.
+- Ensure that when holding long workpieces such as the aluminium rail and threaded bar that they are set flat in the bottom of the vice jaws. Separate supports may be available, however the floor may be uneven and they may need packing/adjusting as visible in the photos to achieve a level workpiece.
+- Test cuts to check squareness are strongly recommended. Squareness of the ends of the box tube is not especially critical, however squareness does make alignment of the side plates to it later on easier. It may be necessary, in addition to adjusting the jaws to be perpendicular to the saw blade, to tilt the tube to attain a square cut in both directions.
+- Vice jaws should be kept clean in between interchanging workpieces
+- End stops are useful for repeated cut lengths. For pieces longer than the settable end stop range, one specific previously cut piece can be used to set the cut length of successive pieces, being careful to avoid burrs that would change the length.
+- The box tube will have a seam down one face (visible in the photos). This will be positioned to the rear of the instrument during build, and should be placed upwards in the saw vice to minimise rocking of the workpiece. The left-right symmetry of the box tube, which helps most with the build process, is illustrated by the set square.
+- Be aware that cutting fluid will run down the length of the box tube (if used) and a bucket should be placed at the far end during cutting. 
 
 Rails that require their ends tapping can be performed easily with a simple hand tap, so long as rail with an appropriate central hole size has been purchased. Use of the second tap in a series is sufficient to perform this in one operation. Holes should be tapped to the maximum length of the tap, and as per standard practice a light oil used and the tap flutes periodically cleaned of chips.
 
