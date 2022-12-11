@@ -240,9 +240,9 @@ There are two methods to tap holes recommended in this build - power tapping in 
 
 This process will provide excellent alignment of the two sets of holes relative to each other and ensures that the mounting holes are cited in the centre of available rail alignment play from their design locations.
 
-[![Link to video on Youtube](http://i3.ytimg.com/vi/dl5rtH5fo8g/hqdefault.jpg)](http://www.youtube.com/watch?v=dl5rtH5fo8g)
 
-[![Link to video on Youtube](http://i3.ytimg.com/vi/4__XVBZI_BU/hqdefault.jpg)](http://www.youtube.com/watch?v=4__XVBZI_BU)
+
+
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/o-b3tjnqOGw/hqdefault.jpg)](http://www.youtube.com/watch?v=o-b3tjnqOGw)
 
