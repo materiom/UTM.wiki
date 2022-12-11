@@ -204,20 +204,21 @@ Some tips about the sawing process include:
 - End stops are useful for repeated cut lengths (top right photo). For pieces longer than the settable end stop range, one specific previously cut piece can be used to set the cut length of successive pieces, being careful to avoid burrs that would change the length (as used to set up the top left photo).
 - It may be deemed reasonable to carefully hold the end of the threaded bar in the top right photo whilst cutting to mitigate vibration / chatter.
 - The box tube will have a seam down one face (bottom right photo). This will be positioned to the rear of the instrument during build, and should be placed upwards in the saw vice to minimise rocking of the workpiece. The left-right symmetry of the box tube, which helps most with the build process, is illustrated by the set square.
-- Be aware that cutting fluid will run down the length of the box tube (if used) and a bucket should be placed at the far end during cutting.
+- Be aware that cutting fluid will run down the length of the box tube (if used) and a bucket should be placed at the far end during cutting (bottom left photo).
 
 Rails that require their ends tapping can be performed easily with a simple hand tap, so long as rail with an appropriate central hole size has been purchased. Use of the second tap in a series is sufficient to perform this in one operation. Holes should be tapped to the maximum length of the tap, and as per standard practice a light oil used and the tap flutes periodically cleaned of chips.
 
-
-
-
-
-
-
-
-
-
 # Drilling and finishing of laser cut steel parts (+ other minor operations)
+
+With the laser cut parts supplied and the box tube optionally trimmed to the design length, a series of manual operations are required. These cover for example:
+- Drilling the laser cut pilot holes for the 30mm pins out to their final size, which ensures smoother holes with a much higher diameter and alignment accuracy than that attainable by laser cutting
+- Drilling a variety of smaller holes, and subsequently tapping a large number of them
+- A variety of other operations, including countersinking, counterboring, and producing the conical pockets for the ball bearings in the sample clamps
+- Additionally detailed are the holes that need drilling in the screened box for the load cell amplifiers
+
+To perform these operations, access to a certain amount of tooling is assumed which is typical of a university workshop or modestly equipped home shop. More unusual tooling is listed previously in the bill of materials. Access to a good quality drill press and/or "mini-mill" is required, with low speed ranges for drilling the 30mm holes and suitable provisions to support long items such as the side panels and box tube. These videos span two locations - both a home and a university workshop.
+
+The videos in this section were taken live during construction of the prototype instrument, and occasionally improvements to the operations being performed are detailed, or additional notes about previous parts made.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/X52MUNTvpIQ/hqdefault.jpg)](http://www.youtube.com/watch?v=X52MUNTvpIQ)
 
