@@ -241,11 +241,11 @@ The videos in this section span both a home and university workshop, and were ta
 
 
 
-[![Link to video on Youtube](http://i3.ytimg.com/vi/xi1NaU19Ua4/hqdefault.jpg)](http://www.youtube.com/watch?v=xi1NaU19Ua4)
 
-[![Link to video on Youtube](http://i3.ytimg.com/vi/9DA0cT6YC6U/hqdefault.jpg)](http://www.youtube.com/watch?v=9DA0cT6YC6U)
 
-[![Link to video on Youtube](http://i3.ytimg.com/vi/w64HXTRnMsY/hqdefault.jpg)](http://www.youtube.com/watch?v=w64HXTRnMsY)
+
+
+
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/MMPYUWFrUDc/hqdefault.jpg)](http://www.youtube.com/watch?v=MMPYUWFrUDc)
 
