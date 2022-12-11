@@ -26,7 +26,7 @@ Please see the "future instrument revisions and additions" section for additiona
 
 4mm cut layout image:
 
-<p align="center">
+<p text-align="center">
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/4mm%20CAD%20file%20part%20layout.PNG" alt="Layout of 4mm CAD file" max-height="700px"/>
 </p>
 
