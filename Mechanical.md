@@ -190,7 +190,8 @@ Assuming extruded aluminium rail was ordered in 2m lengths and threaded bar in 1
 
 The final lengths of the two left right feet sections and the "short retainer" are dictated by the width of the cut produced by the saw blade and will be less than 52 and 102mm respectively. The left right feet sections are "stubs" onto which rubber feet attach and their length is not critical. For the short retainer, the length is dictated by the separation between the two side plates when mounted to the box tube. From the remaining spare rail sections (and from an appropriate section appropriate given future developments re electronics mounting provisions) a small extra piece should be cut to pad the short retainer up to a total length of ~100mm.
 
-Description of band sawing process
+Sawing of these items can be performed by hand, but if you have access to a powered hacksaw or bandsaw, use of them is recommended - not only is it much faster, but with proper setup accurate square cuts can be easily achieved.
+
 
 Rails that require their ends tapping can be performed easily with a simple hand tap, so long as rail with an appropriate central hole size has been purchased. Use of the second tap in a series is sufficient to perform this in one operation. Holes should be tapped to the maximum length of the tap, and as per standard practice a light oil used and the tap flutes periodically cleaned of chips.
 
