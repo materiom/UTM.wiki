@@ -1,5 +1,6 @@
 # Off the shelf mechanical parts bill of materials and unusual tooling
 
+This list details off the shelf mechanical components and fasteners required. It also lists additional tooling that was bought to enable construction of the prototype instrument. Studying the rest of this section is strongly recommend, as access to a certain amount of tooling is assumed, especially in the "Drilling and finishing of laser cut steel parts (+ other minor operations)" section.
 
 
 # Ordering of laser cut steel parts
@@ -216,9 +217,9 @@ With the laser cut parts supplied and the box tube optionally trimmed to the des
 - A variety of other operations, including countersinking, counterboring, and producing the conical pockets for the ball bearings in the sample clamps
 - Additionally detailed are the holes that need drilling in the screened box for the load cell amplifiers
 
-To perform these operations, access to a certain amount of tooling is assumed which is typical of a university workshop or modestly equipped home shop. More unusual tooling is listed previously in the bill of materials. Access to a good quality drill press and/or "mini-mill" is required, with low speed ranges for drilling the 30mm holes and suitable provisions to support long items such as the side panels and box tube. These videos span two locations - both a home and a university workshop.
+To perform these operations, access to a certain amount of tooling is assumed which is typical of a university workshop or modestly equipped home shop. More unusual tooling is listed previously in the bill of materials. Access to a good quality drill press and/or "mini-mill" is required, with low speed ranges for drilling the 30mm holes and suitable provisions to support long items such as the side panels and box tube. 
 
-The videos in this section were taken live during construction of the prototype instrument, and occasionally improvements to the operations being performed are detailed, or additional notes about previous parts made.
+The videos in this section span both a home and university workshop, and were taken live during construction of the prototype instrument. Occasionally improvements to the operations being performed are detailed, or additional made notes about a previous video.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/X52MUNTvpIQ/hqdefault.jpg)](http://www.youtube.com/watch?v=X52MUNTvpIQ)
 
