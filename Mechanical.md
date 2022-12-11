@@ -190,20 +190,21 @@ Assuming extruded aluminium rail was ordered in 2m lengths and threaded bar in 1
 
 The final lengths of the two left right feet sections and the "short retainer" are dictated by the width of the cut produced by the saw blade and will be less than 52 and 102mm respectively. The left right feet sections are "stubs" onto which rubber feet attach and their length is not critical. For the short retainer, the length is dictated by the separation between the two side plates when mounted to the box tube. From the remaining spare rail sections (and from an appropriate section appropriate given future developments re electronics mounting provisions) a small extra piece should be cut to pad the short retainer up to a total length of ~100mm.
 
-Sawing of these items can be performed by hand, but if you have access to a powered hacksaw or bandsaw, use of them is recommended - not only is it much faster, but with proper setup accurate square cuts can be easily achieved. The photos below illustrate this process - the notes here should be adapted to your equipment.
+Sawing of these items can be performed by hand, but if you have access to a powered hacksaw or bandsaw, use of them is recommended - not only are they  much faster, but with proper setup accurate square cuts can be easily achieved. The photos below illustrate this process - the notes here should be adapted to your equipment. Responsible technical staff should also be consulted as appropriate on machine operation.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/Bandsawing%20photos%20tiled.jpg" alt="Photos detailing bandsawing" max-height="700px"/>
 </p>
 
-Some notes about the process include:
-- Ensure that, in the case of a saw like the one shown, that both the front and rear jaws are set perpendicular to the saw blade, and that they uniformly grip a workpiece. They may have been moved by a previous user.
-- Ensure that when holding long workpieces such as the aluminium rail and threaded bar that they are set flat in the bottom of the vice jaws. Separate supports may be available, however the floor may be uneven and they may need packing/adjusting as visible in the photos to achieve a level workpiece.
+Some tips about the sawing process include:
+- Ensure that, in the case of a saw like the one shown, that both the front and rear vice jaws are set perpendicular to the saw blade, and similarly that they uniformly grip a workpiece. They may have been moved/realigned by a previous user.
+- Ensure that when holding long workpieces such as the aluminium rail and threaded bar that they are set flat in the bottom of the vice jaws. Separate supports may be available, however the floor may be uneven and without packing/adjustment (as visible in the top and bottom left photos) a non-square cut may result.
 - Test cuts to check squareness are strongly recommended. Squareness of the ends of the box tube is not especially critical, however squareness does make alignment of the side plates to it later on easier. It may be necessary, in addition to adjusting the jaws to be perpendicular to the saw blade, to tilt the tube to attain a square cut in both directions.
 - Vice jaws should be kept clean in between interchanging workpieces
-- End stops are useful for repeated cut lengths. For pieces longer than the settable end stop range, one specific previously cut piece can be used to set the cut length of successive pieces, being careful to avoid burrs that would change the length.
-- The box tube will have a seam down one face (visible in the photos). This will be positioned to the rear of the instrument during build, and should be placed upwards in the saw vice to minimise rocking of the workpiece. The left-right symmetry of the box tube, which helps most with the build process, is illustrated by the set square.
-- Be aware that cutting fluid will run down the length of the box tube (if used) and a bucket should be placed at the far end during cutting. 
+- End stops are useful for repeated cut lengths (top right photo). For pieces longer than the settable end stop range, one specific previously cut piece can be used to set the cut length of successive pieces, being careful to avoid burrs that would change the length (as used to set up the top left photo).
+- It may be deemed reasonable to carefully hold the end of the threaded bar in the top right photo whilst cutting to mitigate vibration / chatter.
+- The box tube will have a seam down one face (bottom right photo). This will be positioned to the rear of the instrument during build, and should be placed upwards in the saw vice to minimise rocking of the workpiece. The left-right symmetry of the box tube, which helps most with the build process, is illustrated by the set square.
+- Be aware that cutting fluid will run down the length of the box tube (if used) and a bucket should be placed at the far end during cutting.
 
 Rails that require their ends tapping can be performed easily with a simple hand tap, so long as rail with an appropriate central hole size has been purchased. Use of the second tap in a series is sufficient to perform this in one operation. Holes should be tapped to the maximum length of the tap, and as per standard practice a light oil used and the tap flutes periodically cleaned of chips.
 
