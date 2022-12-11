@@ -219,7 +219,7 @@ With the laser cut parts supplied and the box tube optionally trimmed to the des
 
 To perform these operations, access to a certain amount of tooling is assumed which is typical of a university workshop or modestly equipped home shop. More unusual tooling is listed previously in the bill of materials. Access to a good quality drill press and/or "mini-mill" is required, with low speed ranges for drilling the 30mm holes and suitable provisions to support long items such as the side panels and box tube. 
 
-The videos in this section span both a home and university workshop, and were taken live during construction of the prototype instrument. Occasionally improvements to the operations being performed are detailed, or additional made notes about a previous video.
+The videos in this section span both a home and university workshop, and were taken live during construction of the prototype instrument. The clutter of the former is not a reflection on Materiom or the University Of Sheffield. Occasionally improvements to the operations being performed are detailed, or additional made notes about a previous video.
 
 
 
