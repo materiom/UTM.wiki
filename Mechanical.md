@@ -198,14 +198,16 @@ Rails that require their ends tapping can be performed easily with a simple hand
 
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/KCU2sT0wNrU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 
 
 
 
 
 # Drilling and finishing of laser cut steel parts (+ other minor operations)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/X52MUNTvpIQ/hqdefault.jpg)](http://www.youtube.com/watch?v=X52MUNTvpIQ)
+
+
 
 To detail via videos uploaded.
 
