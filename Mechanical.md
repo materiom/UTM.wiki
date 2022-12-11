@@ -205,9 +205,69 @@ Rails that require their ends tapping can be performed easily with a simple hand
 
 # Drilling and finishing of laser cut steel parts (+ other minor operations)
 
-<p text-align="center">
-[![Link to video on Youtube](http://i3.ytimg.com/vi/RymM7YztO60/hqdefault.jpg)](https://www.youtube.com/watch?v=RymM7YztO60)
-</p>
+[![Link to video on Youtube](http://i3.ytimg.com/vi/X52MUNTvpIQ/hqdefault.jpg)](http://www.youtube.com/watch?v=X52MUNTvpIQ)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/dl5rtH5fo8g/hqdefault.jpg)](http://www.youtube.com/watch?v=dl5rtH5fo8g)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/4__XVBZI_BU/hqdefault.jpg)](http://www.youtube.com/watch?v=4__XVBZI_BU)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/o-b3tjnqOGw/hqdefault.jpg)](http://www.youtube.com/watch?v=o-b3tjnqOGw)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/zpzaHgMYmG0/hqdefault.jpg)](http://www.youtube.com/watch?v=zpzaHgMYmG0)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/f-8UMz2MLos/hqdefault.jpg)](http://www.youtube.com/watch?v=f-8UMz2MLos)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/cJGMK54Cuy4/hqdefault.jpg)](http://www.youtube.com/watch?v=cJGMK54Cuy4)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/eBU3dhqw1oU/hqdefault.jpg)](http://www.youtube.com/watch?v=eBU3dhqw1oU)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/hJ1FYqO0qGc/hqdefault.jpg)](http://www.youtube.com/watch?v=hJ1FYqO0qGc)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/AEEbqDg1JNM/hqdefault.jpg)](http://www.youtube.com/watch?v=AEEbqDg1JNM)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/xi1NaU19Ua4/hqdefault.jpg)](http://www.youtube.com/watch?v=xi1NaU19Ua4)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/9DA0cT6YC6U/hqdefault.jpg)](http://www.youtube.com/watch?v=9DA0cT6YC6U)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/w64HXTRnMsY/hqdefault.jpg)](http://www.youtube.com/watch?v=w64HXTRnMsY)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/MMPYUWFrUDc/hqdefault.jpg)](http://www.youtube.com/watch?v=MMPYUWFrUDc)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/Us68Ejt9ETo/hqdefault.jpg)](http://www.youtube.com/watch?v=Us68Ejt9ETo)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/hyOrstDOZvc/hqdefault.jpg)](http://www.youtube.com/watch?v=hyOrstDOZvc)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/HAViLC8nbpE/hqdefault.jpg)](http://www.youtube.com/watch?v=HAViLC8nbpE)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/h_KR05LLOwA/hqdefault.jpg)](http://www.youtube.com/watch?v=h_KR05LLOwA)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/SAIw0fc52og/hqdefault.jpg)](http://www.youtube.com/watch?v=SAIw0fc52og)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/9S-EmsyDXFE/hqdefault.jpg)](http://www.youtube.com/watch?v=9S-EmsyDXFE)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/9Wm5EpNzl4E/hqdefault.jpg)](http://www.youtube.com/watch?v=9Wm5EpNzl4E)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/cS8RyLSZ4_w/hqdefault.jpg)](http://www.youtube.com/watch?v=cS8RyLSZ4_w)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/Jo-w_a8nX4A/hqdefault.jpg)](http://www.youtube.com/watch?v=Jo-w_a8nX4A)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/8vYOhp_HqtQ/hqdefault.jpg)](http://www.youtube.com/watch?v=8vYOhp_HqtQ)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/c-ktT9rTlAs/hqdefault.jpg)](http://www.youtube.com/watch?v=c-ktT9rTlAs)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/lXABsbRKo4I/hqdefault.jpg)](http://www.youtube.com/watch?v=lXABsbRKo4I)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/4h98Ij86uYQ/hqdefault.jpg)](http://www.youtube.com/watch?v=4h98Ij86uYQ)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/lY-ctPC_BVg/hqdefault.jpg)](http://www.youtube.com/watch?v=lY-ctPC_BVg)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/zdEmkqkpkDc/hqdefault.jpg)](http://www.youtube.com/watch?v=zdEmkqkpkDc)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/p2BN07DPkNE/hqdefault.jpg)](http://www.youtube.com/watch?v=p2BN07DPkNE)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/8UN6rfrZKHs/hqdefault.jpg)](http://www.youtube.com/watch?v=8UN6rfrZKHs)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/tnExhQRo59k/hqdefault.jpg)](http://www.youtube.com/watch?v=tnExhQRo59k)
 
 
 
