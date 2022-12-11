@@ -223,6 +223,23 @@ The videos in this section span both a home and university workshop, and were ta
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/X52MUNTvpIQ/hqdefault.jpg)](http://www.youtube.com/watch?v=X52MUNTvpIQ)
 
+The first operation to be performed is to produce the tapped holes in the plate used to mount the linear slide rails - part (8-9).
+
+This plate has an array of etch marks on it that show the location of the hole centres. An array of suitable holes need to be initially drilled and subsequently threaded to a M5 thread to to attach the rails with. During the prototype build, simple punching and drilling of these holes was found to be generally inadequate given the 0.5mm misalignment tolerance offered by the 6mm holes through the linear rails, and as a result the following process is in hindsight recommended:
+
+- Visually align a linear rail to the etch targets and g-clamp in place (some distance from both ends) using suitable soft materials between the g-clamp and the linear rail. The clamps should be positioned to offer enough clearance to get the end holes of the rails onto a drill table or otherwise a block of wood placed on it.
+- Using a 6mm drill bit (i.e. same size as holes in the rails), "dimple" the start of holes at the very ends of the rails, and optionally one near the centre of the rail if feasible
+- Remove the g-clamps and rail. Change to a 4.2mm drill bit (the tapping size for M5 thread) and successively drill and then tap each of these holes in turn to a M5 thread.
+
+There are two methods to tap holes recommended in this build - power tapping in the video above described in the context of producing this part to handle the large number of holes, and hand tapping using the machine as a guide, detailed in the video below. The latter video shows the full process of aligning onto, drilling, and then tapping a hole in sequence, which should be adapted to power tapping if desired.
+
+- Once these initial holes are tapped, deburr them as appropriate, and attach the linear rail using suitable temporary M5 screws that are sufficiently short as to not protrude through the bottom of the work piece. Line up the linear rail against the etched marks again, and tighten the screws.
+- Repeat this process to create the remainder of the holes on the linear rail. 
+- Repeat this process for the second linear rail, checking with calipers that when it is initially aligned and clamped into place that a gap of ????? exists between the rails.
+- Once completed, carefully clean the linear rails of swarf and chippings.
+
+This process will provide excellent alignment of the two sets of holes relative to each other and ensures that the mounting holes are cited in the centre of available rail alignment play from their design locations.
+
 [![Link to video on Youtube](http://i3.ytimg.com/vi/dl5rtH5fo8g/hqdefault.jpg)](http://www.youtube.com/watch?v=dl5rtH5fo8g)
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/4__XVBZI_BU/hqdefault.jpg)](http://www.youtube.com/watch?v=4__XVBZI_BU)
