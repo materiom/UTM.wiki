@@ -19,7 +19,7 @@ to be written at the end of the project when we have awesome pictures
      2. [[Control software - user guide| Control-System#User Guide]]
      3. [[Graphical User Interface - installation| Graphical User Interface#Installation]]
      4. [[Graphical User Interface - user guide| Graphical User Interface#User Guide]]
-  4. [[Commissioning and calibrating the UTM| Calibration]]
+  4. [[Commissioning and calibrating the UTM| Commissioning-and-Calibration ]]
   5. [[Verification of UTM results| Verification]]
 
 # Safety
