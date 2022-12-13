@@ -1,5 +1,28 @@
 # Overview
 
+Detailed on this page is information on the steps required to commission the machine once both the mechanical and electrical systems have be built and installed. Up to this stage the machine should be supplied with 24 VDC power as per the electronics guide.
+
+# Test stages
+  1. Motor - non-control
+    1. Does the motor move?
+    2. Does the motor move the actuator arm smoothly?
+    3. Can the motor move move to both ends of its range of motion?
+  2. Digital scales
+    1. Do the scale output data?
+    2. Does the scale data readout match the displacement at the UTM grips being used?
+    3. 
+  3. Motor - controlled
+    1. -
+
+  4. Load Cell
+    1. -
+ 
+
+# Motor
+
+The linear actuator used in the UTM v1 has internal limit switches. This means that the motor will cut out if the actuator reaches the end of its travel at either end. When setting up the UTM for a mechanical test it is the job of the operator to ensure that the motor has enough travel remaining to complete the test.
+
+
 
 # Load Cells
 
@@ -20,10 +43,6 @@ There are two types of linear scales or DRO scales (Digital Read Out) that are a
 
 
 
-
-# Motor
-
-The linear actuator used in the UTM this guide has been written for has internal limit switches. This means that the motor will cut out if the actuator reaches the end of its travel at either end. When setting up the UTM for a mechanical test it is the job of the operator to ensure that the motor has enough travel remaining to complete the test.
 
 
 # <strike>Video Strain Measurement / DIC</strike> TODO in UTM v2?
