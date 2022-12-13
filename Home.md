@@ -21,6 +21,5 @@ to be written at the end of the project when we have awesome pictures
      2. [[Control software - user guide| Control-System#User Guide]]
      3. [[Graphical User Interface - installation| Graphical User Interface#Installation]]
      4. [[Graphical User Interface - user guide| Graphical User Interface#User Guide]]
-  4. [[Commissioning the UTM| Commissioning]]
-  5. [[Calibrating the UTM| Calibration]]
-  6. [[Verification of the UTM results| Verification]]
+  4. [[Commissioning and calibrating the UTM| Calibration]]
+  5. [[Verification of UTM results| Verification]]
