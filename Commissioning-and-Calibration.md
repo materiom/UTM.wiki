@@ -2,29 +2,41 @@
 
 Detailed on this page is information on the steps required to commission the machine once both the mechanical and electrical systems have be built and installed. Up to this stage the machine should be supplied with 24 VDC power as per the electronics guide.
 
-# Test stages
-  1. Motor - non-control
-    1. Does the motor move?
-    2. Does the motor move the actuator arm smoothly?
-    3. Can the motor move move to both ends of its range of motion?
+# Commissioning Checklist
+  1. Motor
+     1. Does the motor move under manual 24 VDC power?
+     2. Does the motor move the actuator arm smoothly?
+     3. Can the motor move move to both ends of its range of motion?
+     4. 
+
   2. Digital scales
-    1. Do the scale output data?
-    2. Does the scale data readout match the displacement at the UTM grips being used?
-    3. 
-  3. Motor - controlled
-    1. -
+     1. Do the scale output data?
+     2. Does the scale data readout match the displacement at the UTM grips being used?
+     3. 
 
+  
   4. Load Cell
-    1. -
- 
+     1. -
+     2. -
 
-# Motor
+# 1. Motor - non-controlled
 
 The linear actuator used in the UTM v1 has internal limit switches. This means that the motor will cut out if the actuator reaches the end of its travel at either end. When setting up the UTM for a mechanical test it is the job of the operator to ensure that the motor has enough travel remaining to complete the test.
 
 
+# 2. Digital Linear Scale
 
-# Load Cells
+There are two types of linear scales or DRO scales (Digital Read Out) that are available and they either have an absolute or relative scale. Relative scales are more common and much cheaper that those with absolute scales but they will reset their zero point when they loose power i.e. when the UTM is turned off. Therefore before a batch of tests the scale will need to be re-zeroed or 'homed'. Scales with true absolute positioning will not require this but it is prudent to periodically check that the scale zero point has not drifted. Some scales are marketed as 'absolute' but are in fact 'relative. They attempt to maintain their zero calibration by never truly turning off when under battery power. The scales recommended in this guide for the UTM do have 'relative' positioning so this following procedure is required to zero the scales before tests. 
+
+## Zeroing procedure for scales with relative positioning 
+
+
+# 3. Motor - controlled
+
+
+
+
+# 4. Load Cells
 
 ## Zero Offset
 
@@ -34,12 +46,6 @@ The linear actuator used in the UTM v1 has internal limit switches. This means t
 
 
 
-
-# Digital Linear Scale
-
-There are two types of linear scales or DRO scales (Digital Read Out) that are available and they either have an absolute or relative scale. Relative scales are more common and much cheaper that those with absolute scales but they will reset their zero point when they loose power i.e. when the UTM is turned off. Therefore before a batch of tests the scale will need to be re-zeroed or 'homed'. Scales with true absolute positioning will not require this but it is prudent to periodically check that the scale zero point has not drifted. Some scales are marketed as 'absolute' but are in fact 'relative. They attempt to maintain their zero calibration by never truly turning off when under battery power. The scales recommended in this guide for the UTM do have 'relative' positioning so this following procedure is required to zero the scales before tests. 
-
-## Zeroing procedure for scales with relative positioning 
 
 
 
