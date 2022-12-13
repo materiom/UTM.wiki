@@ -1,6 +1,10 @@
 # Overview
 
-Detailed on this page is information on the steps required to commission the machine once both the mechanical and electrical systems have be built and installed. Up to this stage the machine should be supplied with 24 VDC power as per the electronics guide.
+Detailed on this page are the actions required to commission the machine. This should only be done once both the mechanical and electrical systems have be built and installed.
+
+The calibration steps are part of the commissioning process but can also be repeated periodically if you suspect the machine is not behaving as intended or is given erroneous results. It is also suggested that you calibrate the load cell and digital extensometer after you replace tensile grips/ compression platens, loosen/tighten the `Upper Loading Stack` or change the `Loading Pin` location.
+
+Commissioning should only be required when the machine is first build or if it is moved to a new physical location where partial disassembly of the machine is required.
 
 # Commissioning Checklist
 
