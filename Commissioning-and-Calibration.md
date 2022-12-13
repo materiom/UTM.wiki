@@ -26,11 +26,23 @@ Commissioning should only be required when the machine is first build or if it i
   
   4. Load Cell and amplifier(s)
      1. Does the load cell output data? - use `examples/load_cell.py` 
-     2. -
+     2. Zero offset
+     3. Linearity correction
 
-# 1. Motor - non-controlled
 
-The linear actuator used in the UTM v1 has internal limit switches. This means that the motor will cut out if the actuator reaches the end of its travel at either end. When setting up the UTM for a mechanical test it is the job of the operator to ensure that the motor has enough travel remaining to complete the test.
+
+# 1. Motor
+## Commissioning
+
+The recommended linear actuator used in the UTM v1 has internal limit switches, a magnetic tachometer and an electrical current readout. The motor will cut out if the actuator reaches the end of its travel at either end. When setting up the UTM for a mechanical test it is the job of the operator to ensure that the motor has enough travel remaining to complete the test.
+
+## Calibration
+
+
+### PID Tuning
+
+This is a difficult subject to cover!
+
 
 
 # 2. Digital Linear Scale
