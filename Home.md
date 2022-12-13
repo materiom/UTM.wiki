@@ -2,7 +2,25 @@
 
 to be written at the end of the project when we have awesome pictures
 
+# Contents
 
+  1. [[Mechanical Hardware|Mechanical]]
+     1. [[Bill of materials|Mechanical#Bill Of Materials]]
+     2. [[CAD files|Mechanical#CAD]]
+     3. [[Assembly Guide|Mechanical#Assembly Guide]]
+     4. [[Verification Guide|Mechanical#Verification Guide]]
+  2. [[Electronics Hardware|Electronics]]
+     1. [[Bill of materials|Electronics#Bill Of Materials]]
+     2. [[CAD files|Electronics#Schematics]]
+     3. [[Assembly Guide|Electronics#Assembly Guide]]
+     4. [[Verification Guide|Electronics#Verification Guide]]
+  3. [[Control System| Control-System]]
+     1. [[Control software - backend| Control-System#Installation]]
+     2. [[Control software - user guide| Control-System#User Guide]]
+     3. [[Graphical User Interface - installation| Graphical User Interface#Installation]]
+     4. [[Graphical User Interface - user guide| Graphical User Interface#User Guide]]
+  4. [[Commissioning and calibrating the UTM| Calibration]]
+  5. [[Verification of UTM results| Verification]]
 
 # Safety
 
@@ -32,23 +50,3 @@ A future upgrade to the UTM would be interlock switches on guarding doors so tha
 The machine electronics have been designed to effectively radiate away any heat generated during normal operation. However, during long periods of testing under high loads is is possible that certain components, such as the motor driver may become extremely hot. This may result in burns to fingers/hands if these components are touched. It is suggested that the electronics are housed in a suitable enclosure, with a case fan to assist with cooling these components during use. The case will also ensure that people are not tempted to touch any electrical components during operation.  
 
 
-
-# Contents
-
-  1. [[Mechanical Hardware|Mechanical]]
-     1. [[Bill of materials|Mechanical#Bill Of Materials]]
-     2. [[CAD files|Mechanical#CAD]]
-     3. [[Assembly Guide|Mechanical#Assembly Guide]]
-     4. [[Verification Guide|Mechanical#Verification Guide]]
-  2. [[Electronics Hardware|Electronics]]
-     1. [[Bill of materials|Electronics#Bill Of Materials]]
-     2. [[CAD files|Electronics#Schematics]]
-     3. [[Assembly Guide|Electronics#Assembly Guide]]
-     4. [[Verification Guide|Electronics#Verification Guide]]
-  3. [[Control System| Control-System]]
-     1. [[Control software - backend| Control-System#Installation]]
-     2. [[Control software - user guide| Control-System#User Guide]]
-     3. [[Graphical User Interface - installation| Graphical User Interface#Installation]]
-     4. [[Graphical User Interface - user guide| Graphical User Interface#User Guide]]
-  4. [[Commissioning and calibrating the UTM| Calibration]]
-  5. [[Verification of UTM results| Verification]]
