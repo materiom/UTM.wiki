@@ -47,6 +47,8 @@ There are two types of linear scales or DRO scales (Digital Read Out) that are a
 
 # 4. Load Cells
 
+Load cells operate be converting strain in a flexible resistance unit (strain gauge) to a voltage. This voltage is typically very small so it is fed through an amplifier in order to provide a larger voltage signal to the rest of the electronics. UTM v1 has two distinct amplifier boards, which can be fed by one of two load cell `channels` (A or B). Only one channel and one load cell can be used at one time.
+
 ## Zero Offset
 
 
