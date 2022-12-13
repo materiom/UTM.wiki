@@ -1,7 +1,36 @@
 # Overview
 
-
 to be written at the end of the project when we have awesome pictures
+
+
+
+# Safety
+
+BEFORE USING THE UNIVERSAL TESTING MACHINE PLEASE READ AND UNDERSTAND THE FOLLOWING SAFETY GUIDELINES
+
+The Universal Testing machine is designed to test certain mechanical properties of materials. However, it is also capable of causing damage and/or injury to objects or people if not used as intended. The UTM machine is not a commercially available machine and as such does not have the wide range of safety features that such a machine might normally have.
+
+
+Whilst commissioning or operating the machine is is highly recommended that you use protective eye wear (safety glasses). You may also want to install perspex/acrylic sheets or some other suitable transparent as guarding on all sides of the machine to protect from flying debris from samples. This guarding also helps protect inquisitive users' body parts from potential entrapment between sections of the machine in the grips during testing. 
+
+## Dangers
+
+### Electrical shock
+
+All exposed electrical connections are designed to be 24 VDC or lower (ie 3.3 - 5.0VDC). The 24VDC power supply is supplied by mains electricity (110-220V depending on your country), which carries with it the normal associated risks of electrical shock. Before switching on the UTM it is suggested that you inspect the quality of all cables, to ensure that they are all in good condition and do not have any exposed wires from damage to the external insulation. If damage is detected or even suspected, disconnect the machine from its power suppy and replace the affected cable before the machine is used.
+
+### Entrapment / crush injuries
+
+The UTM is capable of providing up to 20 kN of crushing force depending on the location of force application. UTM v1 moves relatively slowly but it is still possible to put hands/feet/clothing or unintended objects in locations that could results in significant damage to either the person or machine. Please install suitable guarding on the UTM that will protect users from unintentional injuries.
+
+The UTM is equipped with an easy-to-reach, red, emergency switch, which when pressed will immediately cut power to the motor/actuator and prevent the machine from moving.
+
+A future upgrade to the UTM would be interlock switches on guarding doors so that the machine is unusable if any of these door are open. 
+
+### Burns 
+
+The machine electronics have been designed to effectively radiate away any heat generated during normal operation. However, during long periods of testing under high loads is is possible that certain components, such as the motor driver may become extremely hot. This may result in burns to fingers/hands if these components are touched. It is suggested that the electronics are housed in a suitable enclosure, with a case fan to assist with cooling these components during use. The case will also ensure that people are not tempted to touch any electrical components during operation.  
+
 
 
 # Contents
