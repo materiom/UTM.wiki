@@ -1,6 +1,6 @@
 # Overview 
 
-The control system is split into two distinct parts, the backend control system (Python) and the frontend graphical user interface (Electron/Nodejs). Both the back and front ends of further split into different modules. This 'separation of concerns' is to enable different sections of the software to be upgraded in the furture without affecting the overaall functionality or requiring the whole code base to be refactored.
+The control system is split into two distinct parts, the backend control system (Python and Arduino) and the frontend graphical user interface (GUI or just UI) (Electron/Nodejs). Both the back and front ends are further split into different modules. This 'separation of concerns' is to enable different sections of the software to be upgraded in the furture without affecting the overall functionality or requiring the whole code base to be refactored.
 
 ## Software Installation
 
@@ -11,14 +11,14 @@ Please refer to these two sections to install all the Python and Node.js librari
   2. [GUI Installation](https://github.com/materiom/UTM/wiki/Graphical-User-Interface#gui-installation)
 
 
-# Control system (v1) - Python
+# Control system (v1) Raspberry Pi - Python
 
-The v1 control system has been designed in Python (v3.9) to make it easy for UTM users to follow and modify the code.
+The v1 control system has been designed in Python (v3.9) to make it easy for UTM users to follow and modify the code. This runs on the Raspberry Pi and controls just about everything on the UTM.
 
 
 ## Control System Installation
 
-
+Instructions on how to install the software
 
 
 ## Infrastructure
