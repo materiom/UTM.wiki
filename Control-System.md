@@ -166,7 +166,11 @@ There are a few common digital protocols for scales but the approach for decodin
      - Arduino - 3.3V compatible (if you use a 5V Arduino be very careful as the scales require driving with either 1.5V or 3.0-3.3V)  
   
   3. Wiring diagram
+     - Diagram
 
+
+  4. Program to decode the data signal
+     - 
 
 
 
