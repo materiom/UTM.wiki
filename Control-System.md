@@ -141,24 +141,35 @@ The load cell on the UTM is connected to the main frame and upper sample grips. 
 
 
 
-## Digital Linear Scales
+## Digital Linear Scales / Digital Extensometer
 
-The digital linear scales installed on the UTM are used to measure the displacement of the lower sample grips during a test. As the linear actuator acts on a lever arm away from the sample, the rate of displacement of the actuator and the sample grips are not constant with each respect to each other. Therefore the linear scales enables a more accurate measure of displacement and displacement rate (speed) during a test.
-
-The digital linear scales used in the v1 UTM were bought from ebay...[MORE INFO]
+The digital scales installed on the UTM are used to measure the displacement of the lower sample grips during a test. As the linear actuator acts on a lever arm away from the sample, the rate of displacement of the actuator and the sample grips are not constant with each respect to each other. Therefore the linear scales enables a more accurate measure of displacement and displacement rate (speed) during a test.
 
 
+The digital linear scales used in the v1 UTM were bought from ebay at the cost of £35 GBP. They are 300mm 'Shahe' Digital Readout (DRO) scales intended for use as addon measuring devices in workshop machining equipment. They have a spatial resolution of 0.01mm (10 microns) and a refresh rate of 10Hz. The scales have a relative position readout, rather than absolute. This means that they return to reading from 0.00mm if they are powered down at any time. This means that the UTM machine is not aware of where the actuator is in real space, only that is has moved a certain distance from the zero point when it was powered up. Other more expensive scales are available that have absolute AND relative position readouts, such as those from Mitutoyo.   
+
+All digital scales that are suitable for the UTM have some form of digital protocol that are read by an associate head/display unit that is typically sold with the scales. However, for the UTM we require that the position values are sent to the Raspberry Pi so that the control system can act on them. 
 
 ### Digital protocol decoding
 
-"Shahe linear scales"
+**See resources below for more help**
+
+There are a few common digital protocols for scales but the approach for decoding each is very similar.
+
+
+
+More resources to assist in identifying and decoding your scales
+
+    [Touch DRO - DIY](https://www.touchdro.com/resources/adapters/diy/)
+    [Yuris Toys - Selecting scales for a DRO](https://www.yuriystoys.com/2013/12/selecting-scales-for-dro.html)
+    [Yuris Toys - Arduino DRO Instructions](https://www.yuriystoys.com/2013/07/arduino-dro-build-instructions.html)
+
 
 2 Wire protocol, (Data, Clock) + VCC + GND wires
 
 Scaled provides its own clock signal 
 
 24bit - 6 x 4bit nibbles
-
 
 
 ## <strike>Optical/Video Strain measurement</strike>
