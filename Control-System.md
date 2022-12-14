@@ -152,22 +152,30 @@ All digital scales that are suitable for the UTM have some form of digital proto
 
 ### Digital protocol decoding
 
-**See resources below for more help**
-
-There are a few common digital protocols for scales but the approach for decoding each is very similar.
+There are a few common digital protocols for scales but the approach for decoding each is very similar. The Shahe scales used for UTM v1 have a 4 pin connection via a mini-USB type B connector. This connector is made specifically to connect the scales to the provided head unit and cannot be used with a standard USB connection. There are 4 wires inside the cable that are terminated at the USB connector. For our purposes we cut off the male USB plug and stripped back each of the 4 internal wires ready to to solder onto our micro controller GPIO pins. When powered up the digital scales provides its own clock pulses. 
 
 
+  1. Identifying wiring
+     - Black = +3.3V
+     - Green = GND
+     - White = Clock
+     - Red = Data
 
-More resources to assist in identifying and decoding your scales
+  2. Microcontroller
+     - Raspberry Pi Pico (2040 chip)
+     - Arduino - 3.3V compatible (if you use a 5V Arduino be very careful as the scales require driving with either 1.5V or 3.0-3.3V)  
+  
+  3. Wiring diagram
 
-    [Touch DRO - DIY](https://www.touchdro.com/resources/adapters/diy/)
-    [Yuris Toys - Selecting scales for a DRO](https://www.yuriystoys.com/2013/12/selecting-scales-for-dro.html)
-    [Yuris Toys - Arduino DRO Instructions](https://www.yuriystoys.com/2013/07/arduino-dro-build-instructions.html)
 
 
-2 Wire protocol, (Data, Clock) + VCC + GND wires
 
-Scaled provides its own clock signal 
+**More resources to assist in identifying and decoding your scales**
+
+  - [Touch DRO - DIY](https://www.touchdro.com/resources/adapters/diy/)
+  - [Yuris Toys - Selecting scales for a DRO](https://www.yuriystoys.com/2013/12/selecting-scales-for-dro.html)
+  - [Yuris Toys - Arduino DRO Instructions](https://www.yuriystoys.com/2013/07/arduino-dro-build-instructions.html)
+
 
 24bit - 6 x 4bit nibbles
 
