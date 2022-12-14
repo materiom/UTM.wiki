@@ -166,7 +166,7 @@ There are a few common digital protocols for scales but the approach for decodin
      - Arduino - 3.3V compatible (if you use a 5V Arduino be very careful as the scales require driving with either 1.5V or 3.0-3.3V)  
   
   3. Wiring diagram
-     - ![](https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/UTM%20Digital%20Scales%20Pico%20Wiring.png)
+     - ![Wiring Diagram for the scales and Pico](https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/UTM%20Digital%20Scales%20Pico%20Wiring.png)
 
   4. Program to decode the data signal
      - Connect the `Clock` and `Data` lines to an oscilloscope and trigger on the rising edge of the clock signal  
@@ -174,7 +174,7 @@ There are a few common digital protocols for scales but the approach for decodin
      - The protocol in the Shahe scales that were used in UTM v1 has 24bits - 6 x 4bit nibbles
      - The first 20 bits are used for position but only the first 16 bits are actually useful on a 300.00mm scale
      - The 21st bit (left to right on the oscilloscope) is to represent a negative sign for negative positions.  
-     - ![](https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/DRO%20Digital%20Protocol%20Readout.png)
+     - ![Examples of the scales clock and data signals and the associated decoded positions](https://github.com/materiom/UTM/blob/main/docs/doc%20images/electronics%20setup/DRO%20Digital%20Protocol%20Readout.png)
 
 
 
