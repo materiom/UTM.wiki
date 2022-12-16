@@ -226,6 +226,105 @@ The videos in this section span both a home and university workshop, and were ta
 
 
 
+The first part to be prepared is the "coupling plate" (8-7). This part needs a number of holes drilling/tapping, as well as other holes counterboring. First, the tapped holes will be produced, as indicated by the etched targets on the plate: four holes at M8 which are located towards the corners of the plate (gas strut attachment points) and a fifth at M5 towards the centre of the plate (linear scale attachment point). 
+
+These five holes need initially centre punching, and preferably, lightly drilling with a hand drill if desired to give a good dimple using which the part may be pulled into alignment to drill the initial holes. The video below using the M8 holes as an example details how to subsequently drill and hand tap these holes using the drill/mill to guide the tap in:
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/dl5rtH5fo8g/hqdefault.jpg)](http://www.youtube.com/watch?v=dl5rtH5fo8g)
+
+Once this has been performed, counterbored holes need to be produced for the 16 holes which mount the linear rail sliding carriages which are visible as four identical rectangular groups of four holes on the plate. Counterboring these holes enables the heads of the hex bolts to be used to be sat below the level of the plate surface:
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/4__XVBZI_BU/hqdefault.jpg)](http://www.youtube.com/watch?v=4__XVBZI_BU)
+
+Once these steps are finished, basic clean-up of the plate is described in this video: 
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/o-b3tjnqOGw/hqdefault.jpg)](http://www.youtube.com/watch?v=o-b3tjnqOGw)
+
+
+
+
+
+
+
+
+Once this component is finished, next is producing the tapped holes in the plate used to mount the linear slide rails - part (8-9).
+
+The holes, shown by the etch marks on this plate, need to be initially drilled and subsequently tapped to a M5 thread to to attach the rails with. During the prototype build, simple punching and drilling of these holes was found to be generally inadequate given the 0.5mm misalignment tolerance offered by the 6mm holes through the linear rails, and as a result the following process is instead recommended:
+
+- Visually align a linear rail to the etch targets and g-clamp in place (some distance from both ends) using suitable soft materials between the g-clamp and the linear rail. The clamps should be positioned to offer enough clearance to get the end holes of the rails onto a drill table or otherwise a block of wood placed on it.
+- Using a 6mm drill bit (i.e. same size as holes in the rails, so it self aligns), "dimple" the start of holes at the very ends of the rails, and optionally one near the centre of the rail if feasible.
+- Leaving the rail clamped in place, change to a 4.2mm drill bit (the tapping size for M5 thread) and successively drill and then tap each of these dimpled holes in turn to a M5 thread.
+
+For the previous part, hand tapping was introduced. For this part however, there is a large number of holes to be tapped and hand tapping would be time consuming. An inexpensive method of power tapping is described in the video below, which may instead be used in place of the hand tap and spring guide previously.
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/X52MUNTvpIQ/hqdefault.jpg)](http://www.youtube.com/watch?v=X52MUNTvpIQ)
+
+- Once these initial holes are tapped, attach the linear rail using suitable temporary M5 screws that are sufficiently short as to not protrude through the bottom of the work piece. Remove the clamps.
+- Repeat the 6mm dimple - 4.2mm drill - M5 tap process to create the remainder of the holes on the linear rail. 
+- Repeat this process for the second linear rail, checking with calipers that when it is initially aligned and clamped into place that a gap of ????? exists between the rails.
+- Once completed, remove and clean the linear rails of swarf and chippings. Debur all holes produced on the plate.
+
+This process will provide excellent alignment of the two sets of holes relative to each other and ensures that the mounting holes are cited in the centre of available rail alignment play from their design locations.
+
+
+
+
+
+
+
+
+
+**** PART REFERENCES TO ADD ********
+
+After this, we now move onto preparing to drill and drilling the 30mm holes in the lever plates and pivot arm. Additional information is included in the latter videos of this set of six, which should be consulted.
+
+Both the pair of plates that constitute the lever arms and the set of three plates that form the pivot arm are bolted together before being drilled through in one operation, producing precisely aligned holes between all the plates. Given the bow in the plates and the mirroring performed in the CAD layouts, there is a preference to the arrangement of the stacks. This is detailed in the video below (taken after completing the lever arms and prior to drilling the pivot arms). The 12mm pivot arm plate is sandwiched between the two 8mm plates.
+
+The bolted together pair of lever arms will be ultimately disassembled, but once drilled, the pivot arm should never be disassembled. It is shown with tempoary bolts in the videos below - later these will be replaced one by one with the final studs used in the instrument design.
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/eBU3dhqw1oU/hqdefault.jpg)](http://www.youtube.com/watch?v=eBU3dhqw1oU)
+
+The video below now details approximate alignment and assembly of the pair of plates for the lever arms, the same process applying for the three plates of the pivot arm.
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/zpzaHgMYmG0/hqdefault.jpg)](http://www.youtube.com/watch?v=zpzaHgMYmG0)
+
+Setup and drilling of one of the 30mm holes in the lever arm plate stack is now recorded in full in the video below:
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/f-8UMz2MLos/hqdefault.jpg)](http://www.youtube.com/watch?v=f-8UMz2MLos)
+
+Deburring and clean up of the lever plates is now detailed in the video below, introducing the use of a "deburring" tool:
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/cJGMK54Cuy4/hqdefault.jpg)](http://www.youtube.com/watch?v=cJGMK54Cuy4)
+
+The following video details minor improvements to the drilling technique, now being applied to drill one of the holes in the pivot arm plate stack:
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/hJ1FYqO0qGc/hqdefault.jpg)](http://www.youtube.com/watch?v=hJ1FYqO0qGc)
+
+This final video details alternative (improved) ways which the 30mm drill bit could be held. Ideally a morse taper drill bit would be used, but as the video describes, the tapers of 30mm morse taper bits do not appear to match typical drill presses. A morse taper drill will however be introduced in a later video, and the change over procedure, as part of creating the M16 tapped holes. This video also suggests/recommends the use of an ER collet in preference to a drill chuck if available.
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/AEEbqDg1JNM/hqdefault.jpg)](http://www.youtube.com/watch?v=AEEbqDg1JNM)
+
+
+
+
+
+
+
+
+
+
+
+
+
+A few smaller tasks are now performed, before major work on preparing the central box tube starts. The first video below details a few minor operations on fittings sourced for the aluminium rail: 
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/xi1NaU19Ua4/hqdefault.jpg)](http://www.youtube.com/watch?v=xi1NaU19Ua4)
+
+And the following two videos detail fitting of the 30mm pin through the coupling block:
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/9DA0cT6YC6U/hqdefault.jpg)](http://www.youtube.com/watch?v=9DA0cT6YC6U)
+
+[![Link to video on Youtube](http://i3.ytimg.com/vi/w64HXTRnMsY/hqdefault.jpg)](http://www.youtube.com/watch?v=w64HXTRnMsY)
 
 
 
