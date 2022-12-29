@@ -249,7 +249,7 @@ Once these steps are finished, basic clean-up of the plate is described in this 
 
 Once this component is finished, the next step is producing the tapped holes in the plate used to mount the linear slide rails - part (8-9).
 
-The holes, shown by the etch marks on this plate, need to be initially drilled and subsequently tapped to a M5 thread to attach the rails with. During the prototype build, simple punching and drilling of these holes was found to be generally inadequate given the 0.5mm misalignment tolerance offered by the 6mm holes through the linear rails, and as a result the following process is instead recommended:
+The holes, shown by the etch marks on this plate, need to be initially drilled and subsequently tapped to a M5 thread to attach the rails with. During the prototype build, simple punching and drilling of these holes was found to be generally inadequate given the 0.5mm misalignment tolerance offered by the 6mm holes through the linear rails, and as a result the following process is instead recommended (a visual summary of an equivalent process is provided in the load cell mounting plate video later):
 
 - Visually align a linear rail to the etch targets and g-clamp in place using suitable soft materials between the g-clamp and the linear rail. The clamps should be positioned to offer enough clearance to get the end holes of the rails onto a drill table and under the drill axis.
 - Using a 6mm drill bit (i.e. same size as holes in the rails), use this to align one of the holes at the end of the rails to the drill and clamp the overall assembly in place on the drill table. "Dimple" this hole with the 6mm drill.
@@ -327,19 +327,23 @@ Finally three additional holes are required in the box tube for the left right f
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/h_KR05LLOwA/hqdefault.jpg)](http://www.youtube.com/watch?v=h_KR05LLOwA)
 
-The video below now provides a summary of operations conducted on the side plates, including additionally describing drilling all the laser cut 13mm holes through with a drill bit and countersinking / tapping specific holes on the plates. The video details 6 etched holes and details a hole that was originally intended to be tapped, but was instead drilled as a conventional nut and bolt is adequate for the diagonal strut it attaches. This has since been revised on the CAD files on this guide to a standard laser cut hole.
+The video below now provides a summary of operations conducted on the side plates, including additionally describing drilling all the laser cut 13mm holes through with a drill bit and countersinking / tapping specific holes on the plates. The video details 6 etched holes for tapping, and how one hole that was originally intended to be tapped was instead drilled as a conventional nut and bolt is adequate for the diagonal strut that it attaches. This has since been revised on the CAD files on this guide to a standard laser cut hole.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/SAIw0fc52og/hqdefault.jpg)](http://www.youtube.com/watch?v=SAIw0fc52og)
 
+Work now proceeds onto smaller components of the instrument. The three videos below first cover preparation of the large load cell mounting plate, the "centre steady" and the "tabbed end plate".
 
-
-
+The first video summarises how the M5 holes to mount the load cell were created (the same process that should be followed for the linear rail mounting plate), and visually shows the subsequent sequence of creating the M16 centre hole, together with tool changeover to a morse taper drill. The second video finishes off the tapping of the M16 hole. The third video adds requires holes and threads on the center steady and tabbed end plate, together with the countersinks of the associated rings used to centre the spacer tubes and an important note about the large load cell mounting plate.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/9S-EmsyDXFE/hqdefault.jpg)](http://www.youtube.com/watch?v=9S-EmsyDXFE)
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/9Wm5EpNzl4E/hqdefault.jpg)](http://www.youtube.com/watch?v=9Wm5EpNzl4E)
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/cS8RyLSZ4_w/hqdefault.jpg)](http://www.youtube.com/watch?v=cS8RyLSZ4_w)
+
+
+
+
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/Jo-w_a8nX4A/hqdefault.jpg)](http://www.youtube.com/watch?v=Jo-w_a8nX4A)
 
