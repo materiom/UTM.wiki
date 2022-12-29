@@ -233,11 +233,11 @@ The videos in this section span both a home and university workshop, and were ta
 
 The first part to be prepared is the "coupling plate" (8-7). This part needs a number of holes drilling/tapping, as well as other holes counterboring. First, the tapped holes will be produced, as indicated by the etched targets on the plate: four holes at M8 which are located towards the corners of the plate (gas strut attachment points) and a fifth at M5 towards the centre of the plate (linear scale attachment point). 
 
-These five holes need initially centre punching, and preferably, lightly drilling with a hand drill if desired to give a good dimple using which the part may be pulled into alignment to drill the initial holes. The video below using the M8 holes as an example details how to subsequently drill and hand tap these holes using the drill/mill to guide the tap in:
+These five holes need initially centre punching, and preferably, lightly drilling with a hand drill to give a good dimple using which the part may be pulled into alignment to drill the initial holes. The video below using the M8 holes as an example details how to subsequently drill and hand tap these holes using a drill/mill to guide the tap in:
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/dl5rtH5fo8g/hqdefault.jpg)](http://www.youtube.com/watch?v=dl5rtH5fo8g)
 
-Once this has been performed, counterbored holes need to be produced for the 16 holes which mount the linear rail sliding carriages which are visible as four identical rectangular groups of four holes on the plate. Counterboring these holes enables the heads of the cap head screws which will be used to be sat below the level of the plate surface.
+Once this has been performed, counterbored holes need to be produced for the 16 holes which mount the linear rail sliding carriages. These are visible as four identical rectangular groups of four holes on the plate. Counterboring these holes enables the heads of the cap head screws which will be used to be sat below the level of the plate surface.
 
 A "end mill" is shown in the video being used to achieve this. A "slot drill" would also work equivalently. The difference between the two is that an end mill cannot cut at the centre of the cutter, and thus cannot plunge into a work piece without a pre-drilled hole.
 
@@ -299,7 +299,7 @@ A few smaller tasks are now performed, before major work on preparing the centra
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/xi1NaU19Ua4/hqdefault.jpg)](http://www.youtube.com/watch?v=xi1NaU19Ua4)
 
-Further to this, a few of the smaller laser cut steel parts used on the frame require operations performing on them. One of the "H brackets" of the frame (4-3) requires two holes countersinking on it (as noted in the video), the mounting tabs for the gas struts (8-12 and 8-13) require their tapped holes to be produced, and the microswitch mounting brackets (8-17) require two holes to be tapped and two holes to be drilled. These are summarised in the photos below.
+Further to this, a few of the smaller laser cut steel parts used on the frame require operations performing on them. One of the "H brackets" of the frame (4-3) requires two holes countersinking on it (as noted in the video), the mounting tabs for the gas struts (8-12 and 8-13) require their tapped holes to be produced, and the microswitch mounting brackets (8-17) require two holes to be tapped and two holes to be drilled. These are summarised in the photos below. In addition to this, any burs on the spacers (8-14 and 12-3) if present should be be filed off.
 
 ***PHOTOS TO ADD***
 
@@ -309,24 +309,22 @@ The following two videos detail fitting of the 30mm pin through the coupling blo
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/w64HXTRnMsY/hqdefault.jpg)](http://www.youtube.com/watch?v=w64HXTRnMsY)
 
-Part preparation now moves onto the main instrument frame including the side plates and box tube.
-
-
-
-
-
-
-
-
-
+Part preparation now moves onto the main instrument frame including the side plates and box tube. First, the video below details drilling the 30mm holes through side plates. As part of this, it shows the setup used to support the long work pieces as well as some familiarisation with the drill presses including table alignment changing speed.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/MMPYUWFrUDc/hqdefault.jpg)](http://www.youtube.com/watch?v=MMPYUWFrUDc)
+
+Following this, the next step is to use the side plates as templates to drill the matching bolt holes for them into the sides of the box tube. Alignment of the plates relative to the box tube / each other is quite challenging and critical thought is needed as to assumptions and potential sources of error. This is explored/detailed in the video below, and drilling is completed in the second video:
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/Us68Ejt9ETo/hqdefault.jpg)](http://www.youtube.com/watch?v=Us68Ejt9ETo)
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/hyOrstDOZvc/hqdefault.jpg)](http://www.youtube.com/watch?v=hyOrstDOZvc)
 
+The next video produces another array of holes required on the box tube - the clearance holes required for mounting the linear rails. The video details that ideally the tapped mounting plate would have been used as a template when all the holes had been drilled out to 4.2mm, but prior to tapping. This is only a passing preference and is not compatible with the dimple-4.2mm-tap on each hole described in this document earlier. Because threaded holes are being used as guides, use care to not damage the already tapped threads with the drill bit it is being used to guide.
+
 [![Link to video on Youtube](http://i3.ytimg.com/vi/HAViLC8nbpE/hqdefault.jpg)](http://www.youtube.com/watch?v=HAViLC8nbpE)
+
+
+
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/h_KR05LLOwA/hqdefault.jpg)](http://www.youtube.com/watch?v=h_KR05LLOwA)
 
