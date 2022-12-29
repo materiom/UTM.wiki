@@ -367,6 +367,14 @@ The last three videos detail the features required on the amplifier box, created
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/tnExhQRo59k/hqdefault.jpg)](http://www.youtube.com/watch?v=tnExhQRo59k)
 
+# Fabrication of bracket for linear scale
+
+In order to mount the linear scale to the instrument, a folded aluminium bracket is required with a number of holes drilled in it. This bracket is made from 2mm aluminium sheet, which can be readily folded with either a dedicated bending machine or judicious use of a bench vice, with support and fold locations indicated in the drawing. Here, the former was available, along with a sheet metal shear (as shown in the photos below) and thus were used to fabricate the bracket. This bracket "slings" between the two side panels of the instrument, running underneath the gas struts and linear scale and thus permitting access to the gas struts. The 8mm holes (oversize) mount the bracket to 6mm holes on the sides of the instrument. The 4mm holes (oversize) mount the linear scale carriage.
+
+A few dimensions may require updating depending on some of your components. The 101mm dimension in the drawing corresponds to the width between the facing edges of the side panels, which may vary slightly depending on the exact size of your box tube (as the prototype box tube was >100mm). The 9x40mm array of 4mm holes is dictated by the hole pattern and size of holes on the bottom of your linear scale carriage purchased, which may vary from scale to scale. 
+
+When assembled, the outside width of this bracket will be 2mm narrower than the gap between the side panels - bending the sides of the bracket out slightly from 90 degrees thus provides a small amount of lateral flex if the scale is not exactly aligned at all points along the scale axis. 29mm is the theoretical height from the upper surface of the coupling plate to the centres of the 6mm holes on the instrument side panels. The 27mm height location of the 8mm holes permits 2mm of clearance for screw heads used to attach the linear scale carriage (3mm countersink screws sawn to length, with 4mm washers).
+
 
 *** reasons for M16 thread system
 Bracket for linear scale
