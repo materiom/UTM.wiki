@@ -242,7 +242,9 @@ These five holes need initially centre punching, and preferably, lightly drillin
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/dl5rtH5fo8g/hqdefault.jpg)](http://www.youtube.com/watch?v=dl5rtH5fo8g)
 
-Once this has been performed, counterbored holes need to be produced for the 16 holes which mount the linear rail sliding carriages which are visible as four identical rectangular groups of four holes on the plate. Counterboring these holes enables the heads of the hex bolts to be used to be sat below the level of the plate surface:
+Once this has been performed, counterbored holes need to be produced for the 16 holes which mount the linear rail sliding carriages which are visible as four identical rectangular groups of four holes on the plate. Counterboring these holes enables the heads of the cap head screws which will be used to be sat below the level of the plate surface.
+
+A "end mill" is shown in the video being used to achieve this. A "slot drill" would also work equivalently. The difference between the two is that an end mill cannot cut at the centre of the centre of the cutter, and thus cannot plunge into a work piece without a pre-drilled hole.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/4__XVBZI_BU/hqdefault.jpg)](http://www.youtube.com/watch?v=4__XVBZI_BU)
 
