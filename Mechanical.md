@@ -341,11 +341,11 @@ The first video summarises how the M5 holes to mount the load cell were created 
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/cS8RyLSZ4_w/hqdefault.jpg)](http://www.youtube.com/watch?v=cS8RyLSZ4_w)
 
-
-
-
+The video below then shows how the adaptors are prepared to convert between thread systems - e.g to enable the use of lower capacity load cells with the M16 threaded bar (the primary mounting system for the instrument) and/or clamps fitted with e.g. the M16 thread.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/Jo-w_a8nX4A/hqdefault.jpg)](http://www.youtube.com/watch?v=Jo-w_a8nX4A)
+
+Work then moves onto preparing parts for the "polymer clamps". The first video details marking out of parts (also useful for the centre steady just completed) and describes how a number of holes have already been created. The issue with the "apex" of the clamp top halves when sat in the vice jaws has been corrected in the CAD files provided here. The second video shows more detail of cutting the slotted holes with the aid of a milling cutter. The issues with apparent hardening may be compounded in the video if the cutter in use was not appreciably sharp. Here, the cutter was mounted in an ER collect, but a drill chuck may suffice providing it was sufficiently tightened up to avoid slippage. The third video details how the clamp roller halves were supported in a vice for drilling/tapping. The fourth video details how the ball bearing conical recesses are created, with the same procedure being used on the clamp top halves as the floating jaws. The modified hole depth detailed in the video relative to the CAD drawings have been updated in the CAD files. The fifth video details methods to apply a flat or patterned surface to the clamp jaw mating faces, as well as noting operations to finish off the floating clamp jaws, with noticeable  hardening issues being experienced again when a initially potentially blunt fly cutter was attempted to be used. The last video shows how the clamp bases were set up for drilling and tapping of the M16 holes, with tapping of the hole proceeding as performed for the load cell mounting plate previously.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/8vYOhp_HqtQ/hqdefault.jpg)](http://www.youtube.com/watch?v=8vYOhp_HqtQ)
 
@@ -359,13 +359,17 @@ The first video summarises how the M5 holes to mount the load cell were created 
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/zdEmkqkpkDc/hqdefault.jpg)](http://www.youtube.com/watch?v=zdEmkqkpkDc)
 
+The last three videos detail the features required on the amplifier box, created with the aid of laser cut perspex templates. The first video drills holes in the bottom of the box and pilot drills the holes for the DIN sockets. The second video describes the use of step drills to drill the holes for the din sockets. The third video details the slots required for the ribbon cable. In addition to the operations described here, notches will also need filing into the holes for the DIN sockets to accommodate the locking tabs on the DIN plugs.
+
 [![Link to video on Youtube](http://i3.ytimg.com/vi/p2BN07DPkNE/hqdefault.jpg)](http://www.youtube.com/watch?v=p2BN07DPkNE)
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/8UN6rfrZKHs/hqdefault.jpg)](http://www.youtube.com/watch?v=8UN6rfrZKHs)
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/tnExhQRo59k/hqdefault.jpg)](http://www.youtube.com/watch?v=tnExhQRo59k)
 
-*** Notches in amplifier boxes for DIN plug clips
+
+*** reasons for M16 thread system
+Bracket for linear scale
 
 To detail via videos uploaded.
 
