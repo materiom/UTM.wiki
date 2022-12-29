@@ -209,6 +209,16 @@ Some tips about the sawing process include:
 
 Rails that require their ends tapping can be performed easily with a simple hand tap, so long as rail with an appropriate central hole size has been purchased. Use of the second tap in a series is sufficient to perform this in one operation. Holes should be tapped to the maximum length of the tap, and as per standard practice a light oil used and the tap flutes periodically cleaned of chips.
 
+# Perspex laser cut parts
+
+For this V1 instrument, a small number of laser cut plastic parts are required. This list would be added to in a new version of instrument, or revised to 3D printing as appropriate, instrument guards and an enclosure for the control electronics / raspberry Pi are designed. Some of these parts are mounting brackets, some are templates to assist with drilling operations.
+
+| Reference number | FreeCAD source file | Number | Purpose |
+| :-:              |:-:                  | :-:    | :-:     |
+TO FILL IN TABLE
+
+
+
 # Drilling and finishing of laser cut steel parts (+ other minor operations)
 
 With the laser cut parts supplied and the box tube optionally trimmed to the design length, a series of manual operations are required. These cover for example:
