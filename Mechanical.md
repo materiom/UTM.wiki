@@ -259,24 +259,27 @@ Once these steps are finished, basic clean-up of the plate is described in this 
 
 
 
-Once this component is finished, next is producing the tapped holes in the plate used to mount the linear slide rails - part (8-9).
+Once this component is finished, the next step is producing the tapped holes in the plate used to mount the linear slide rails - part (8-9).
 
-The holes, shown by the etch marks on this plate, need to be initially drilled and subsequently tapped to a M5 thread to to attach the rails with. During the prototype build, simple punching and drilling of these holes was found to be generally inadequate given the 0.5mm misalignment tolerance offered by the 6mm holes through the linear rails, and as a result the following process is instead recommended:
+The holes, shown by the etch marks on this plate, need to be initially drilled and subsequently tapped to a M5 thread to attach the rails with. During the prototype build, simple punching and drilling of these holes was found to be generally inadequate given the 0.5mm misalignment tolerance offered by the 6mm holes through the linear rails, and as a result the following process is instead recommended:
 
-- Visually align a linear rail to the etch targets and g-clamp in place (some distance from both ends) using suitable soft materials between the g-clamp and the linear rail. The clamps should be positioned to offer enough clearance to get the end holes of the rails onto a drill table or otherwise a block of wood placed on it.
-- Using a 6mm drill bit (i.e. same size as holes in the rails, so it self aligns), "dimple" the start of holes at the very ends of the rails, and optionally one near the centre of the rail if feasible.
-- Leaving the rail clamped in place, change to a 4.2mm drill bit (the tapping size for M5 thread) and successively drill and then tap each of these dimpled holes in turn to a M5 thread.
+- Visually align a linear rail to the etch targets and g-clamp in place using suitable soft materials between the g-clamp and the linear rail. The clamps should be positioned to offer enough clearance to get the end holes of the rails onto a drill table and under the drill axis.
+- Using a 6mm drill bit (i.e. same size as holes in the rails), use this to align one of the holes at the end of the rails to the drill and clamp the overall assembly in place on the drill table. "Dimple" this hole with the 6mm drill.
+- Leaving the rail and the overall assembly clamped in place, change to a 4.2mm drill bit (the tapping size for M5 thread) and successively drill and then tap this hole to a M5 thread.
+- Using suitable temporary M5 screws that are sufficiently short as to not protrude through the bottom of the work piece, bolt the rail in place using the threaded hole just produced.
+- Repeat these steps for a similar hole at the other end of rail, and if possible one in the centre of rail also. Once 2~3 holes are bolted in place, remove the clamps holding the rail to the plate.
 
-For the previous part, hand tapping was introduced. For this part however, there is a large number of holes to be tapped and hand tapping would be time consuming. An inexpensive method of power tapping is described in the video below, which may instead be used in place of the hand tap and spring guide previously.
+
+For the previous part, hand tapping was introduced. For this part however, there is a large number of holes to be tapped and hand tapping would be time consuming. An inexpensive method of power tapping is described in the video below, which may instead be used in place of the hand tap and spring guide previously. Machine taps are also introduced in this video (spiral point / flute): to clarify the video, a spiral point tap pushes chippings in front of the tap, and is best suited for through holes. A spiral flute tap pulls chips/streamers back along the tap, making it best suited for blind holes.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/X52MUNTvpIQ/hqdefault.jpg)](http://www.youtube.com/watch?v=X52MUNTvpIQ)
 
-- Once these initial holes are tapped, attach the linear rail using suitable temporary M5 screws that are sufficiently short as to not protrude through the bottom of the work piece. Remove the clamps.
-- Repeat the 6mm dimple - 4.2mm drill - M5 tap process to create the remainder of the holes on the linear rail. 
+
+- Repeat this process to create the remainder of the holes on the linear rail.
 - Repeat this process for the second linear rail, checking with calipers that when it is initially aligned and clamped into place that a gap of ????? exists between the rails.
 - Once completed, remove and clean the linear rails of swarf and chippings. Debur all holes produced on the plate.
 
-This process will provide excellent alignment of the two sets of holes relative to each other and ensures that the mounting holes are cited in the centre of available rail alignment play from their design locations.
+This process will provide excellent alignment of the two sets of holes relative to each other and ensures that the mounting holes are cited in the centre of available rail alignment play from their design locations. Whilst the sequence above requires a lot of tool changing, it benefits from the improved accuracy of not requiring alignment of each hole onto a drill bit/tap at each stage.
 
 
 
