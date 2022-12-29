@@ -311,7 +311,7 @@ The following video details minor improvements to the drilling technique, now be
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/hJ1FYqO0qGc/hqdefault.jpg)](http://www.youtube.com/watch?v=hJ1FYqO0qGc)
 
-This final video details alternative (improved) ways which the 30mm drill bit could be held. Ideally a morse taper drill bit would be used, but as the video describes, the tapers of 30mm morse taper bits do not appear to match typical drill presses. A morse taper drill will however be introduced in a later video, and the change over procedure, as part of creating the M16 tapped holes. This video also suggests/recommends the use of an ER collet in preference to a drill chuck if available.
+This final video details alternative (improved) ways which the 30mm drill bit could be held. Ideally a morse taper drill bit would be used, but as the video describes, the tapers of 30mm morse taper bits do not appear to match typical drill presses. A morse taper drill will however be introduced in a later video, and the change over procedure described as part of creating the M16 tapped holes. This video also suggests/recommends the use of an ER collet in preference to a drill chuck if available.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/AEEbqDg1JNM/hqdefault.jpg)](http://www.youtube.com/watch?v=AEEbqDg1JNM)
 
@@ -324,13 +324,18 @@ This final video details alternative (improved) ways which the 30mm drill bit co
 
 
 *** Need to note countersinking of H bracket, tapping of microswitch brackets
-*** Notches in amplifier boxes for DIN plug clips
 
 
 
-A few smaller tasks are now performed, before major work on preparing the central box tube starts. The first video below details a few minor operations on fittings sourced for the aluminium rail: 
+
+A few smaller tasks are now performed, before major work on preparing the central box tube starts. The first video below details a few minor operations on fittings sourced for the aluminium rail:
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/xi1NaU19Ua4/hqdefault.jpg)](http://www.youtube.com/watch?v=xi1NaU19Ua4)
+
+Further to this, a few of the smaller laser cut steel parts used on the frame require operations performing on them. One of the "H brackets" of the frame (4-3) requires two holes countersinking on it (as noted in the video), the mounting tabs for the gas struts (8-12 and 8-13) require their tapped holes to be produced, and the microswitch mounting brackets (8-17) require two holes to be tapped and two holes to be drilled. These are summarised in the photos below.
+
+PHOTOS TO ADD
+
 
 And the following two videos detail fitting of the 30mm pin through the coupling block:
 
@@ -396,7 +401,7 @@ And the following two videos detail fitting of the 30mm pin through the coupling
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/tnExhQRo59k/hqdefault.jpg)](http://www.youtube.com/watch?v=tnExhQRo59k)
 
-
+*** Notches in amplifier boxes for DIN plug clips
 
 To detail via videos uploaded.
 
