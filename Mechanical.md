@@ -323,12 +323,17 @@ The next video produces another array of holes required on the box tube - the cl
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/HAViLC8nbpE/hqdefault.jpg)](http://www.youtube.com/watch?v=HAViLC8nbpE)
 
-
-
+Finally three additional holes are required in the box tube for the left right feet plate and for a storage location for long instrument specific tools:
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/h_KR05LLOwA/hqdefault.jpg)](http://www.youtube.com/watch?v=h_KR05LLOwA)
 
+The video below now provides a summary of operations conducted on the side plates, including additionally describing drilling all the laser cut 13mm holes through with a drill bit and countersinking / tapping specific holes on the plates. The video details 6 etched holes and details a hole that was originally intended to be tapped, but was instead drilled as a conventional nut and bolt is adequate for the diagonal strut it attaches. This has since been revised on the CAD files on this guide to a standard laser cut hole.
+
 [![Link to video on Youtube](http://i3.ytimg.com/vi/SAIw0fc52og/hqdefault.jpg)](http://www.youtube.com/watch?v=SAIw0fc52og)
+
+
+
+
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/9S-EmsyDXFE/hqdefault.jpg)](http://www.youtube.com/watch?v=9S-EmsyDXFE)
 
