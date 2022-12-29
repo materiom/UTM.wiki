@@ -287,15 +287,11 @@ This process will provide excellent alignment of the two sets of holes relative 
 
 
 
-
-
-**** PART REFERENCES TO ADD ********
-
-After this, we now move onto preparing to drill and drilling the 30mm holes in the lever plates and pivot arm. Additional information is included in the latter videos of this set of six, which should be consulted.
+After this, we now move onto preparing to drill and drilling the 30mm holes in the lever plates (8-5) and pivot arm (8-6 and 12-7). Additional information is included in the latter videos of this set of six, which should be consulted.
 
 Both the pair of plates that constitute the lever arms and the set of three plates that form the pivot arm are bolted together before being drilled through in one operation, producing precisely aligned holes between all the plates. Given the bow in the plates and the mirroring performed in the CAD layouts, there is a preference to the arrangement of the stacks. This is detailed in the video below (taken after completing the lever arms and prior to drilling the pivot arms). The 12mm pivot arm plate is sandwiched between the two 8mm plates.
 
-The bolted together pair of lever arms will be ultimately disassembled, but once drilled, the pivot arm should never be disassembled. It is shown with tempoary bolts in the videos below - later these will be replaced one by one with the final studs used in the instrument design.
+The bolted together pair of lever arms will be ultimately disassembled, but once drilled, the pivot arm should never be disassembled. It is shown with temporary bolts in the videos below - later these will be replaced one by one with the final studs used in the instrument design.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/eBU3dhqw1oU/hqdefault.jpg)](http://www.youtube.com/watch?v=eBU3dhqw1oU)
 
@@ -303,7 +299,7 @@ The video below now details approximate alignment and assembly of the pair of pl
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/zpzaHgMYmG0/hqdefault.jpg)](http://www.youtube.com/watch?v=zpzaHgMYmG0)
 
-Setup and drilling of one of the 30mm holes in the lever arm plate stack is now recorded in full in the video below:
+Setup and drilling of one of the 30mm holes in the lever arm plate stack is now recorded in full in the video below. Drill presses are used for 30mm holes in a later video.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/f-8UMz2MLos/hqdefault.jpg)](http://www.youtube.com/watch?v=f-8UMz2MLos)
 
@@ -327,7 +323,8 @@ This final video details alternative (improved) ways which the 30mm drill bit co
 
 
 
-
+*** Need to note countersinking of H bracket, tapping of microswitch brackets
+*** Notches in amplifier boxes for DIN plug clips
 
 
 
