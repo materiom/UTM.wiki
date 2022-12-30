@@ -285,7 +285,8 @@ For the previous part, hand tapping was introduced. For this part however, there
 
 - Repeat this process to create the remainder of the holes on the linear rail.
 - Repeat this process for the second linear rail, checking with calipers that when it is initially aligned and clamped into place that a gap of ????? exists between the rails.
-- Once completed, remove and clean the linear rails of swarf and chippings. Debur all holes produced on the plate.
+- Whilst the rails are being worked with / in a non-clean state (it is important the rails are clean when the ball bearing carriages are later fitted), it is strongly recommended to grind a enhanced shallow "lead-in" chamfer on at least one end of each rail to guide the balls onto the contact surfaces. Misalignment when the carriages are slid onto the rail combined with a relatively sharp end as supplied can cause substantial difficulty when fitting them in the build process later. This can be readily performed with a Dremel or similar tool.
+- Once completed, remove and clean the linear rails of swarf and chippings (including inside the mounting holes) and keep them away from detritus. Deburr all holes produced on the plate.
 
 This process will provide excellent alignment of the two sets of holes relative to each other and ensures that the mounting holes are cited in the centre of available rail alignment play from their design locations. Whilst the sequence above requires a lot of tool changing, it benefits from the improved accuracy of not requiring alignment of each hole onto a drill bit/tap at each stage.
 
