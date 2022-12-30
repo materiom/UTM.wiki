@@ -394,7 +394,7 @@ Mechanical – custom designed component files
 Mechanical – additional modelling and assembly files
 
 
-https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/Linear%20scale%20bracket%20tiled.jpg
+Include linear scale and bracket material on BOM
 
 
 
