@@ -9,23 +9,23 @@ NAMES OF PARTS TO UPDATE WITH FINAL PART/FILE NAMING CONVENTIONS USED
 
 # Highest capacity load cell
 
-The highest capacity load cell intended for this instrument is the "DYLF-102" spoke type load cell available from online stores such as EBay. Either the 0-1000kg (as in the bill of materials) or the 1-8t variants can be directly used in this instrument, given the two rings of marked holes on the load cell adaptor plate to which they attach and drilling/tapping of the appropriate set. "Spoke" or diaphragm-like load cells are preferred in the instrument design for improved transverse stability under compressional tests.
+The highest capacity load cell intended for this instrument is the "DYLF-102" spoke type load cell available from online stores such as eBay. Either the 0-1000kg (as in the bill of materials) or the 1-8t variants can be directly used in this instrument, given the two rings of marked holes on the load cell adaptor plate to which they attach and drilling/tapping of the appropriate set. "Spoke" or diaphragm-like load cells are preferred in the instrument design for improved transverse stability under compressional tests.
 
-The price of load cells such as these and also the lower capacity (e.g. 50kg) cell used in this design are significantly higher from professional companies that may have more reliable product stock. However, being the highest capacity load cell of the instrument in particular, the DYLF-102 load cell central mounting thread (M16x1.5, same for either load variant) then dictated the standardised thread system used for mounting clamps, etc. on the instrument, which is then adapted down from for lower load fittings and applications.
+The price of load cells such as these and also the lower capacity (e.g. 50kg) cell used in this design are significantly higher from professional companies that may have more reliable product stock. However, being the highest capacity load cell of the instrument in particular, the DYLF-102 load cell central mounting thread (M16x1.5, same for either load variant) dictated the standardised thread system used for mounting clamps, etc. on the instrument, which is then adapted down from for lower load fittings and applications.
 
 If the locations of the ring of mounting holes differs on a load cell sourced, the etch mark locations on the load cell mounting plate will require updating. If this thread pitch - and in particular diameter - change, this carries through to several other parts in the instrument design:
-- The specification of the M16x1.5 pitched threaded rod on the bill of materials, as well as the accompanying nuts
-- The 16mm hole diameters through the centre steady and tabbed end plates
-- The 16mm hole diameters through the centering rings, as well as the necessary space for the countersunk screw heads against the spacer tubes
+- The specification of the M16x1.5 pitch threaded rod on the bill of materials, as well as the accompanying nuts
+- The associated hole diameters through the centre steady and tabbed end plates
+- The associated hole diameters through the spacer tube centring rings, as well as the necessary space for the countersunk screw heads against the spacer tubes
 - The M16x1.5 threaded hole specified in the coupling block design for outsourcing
 - The M16x1.5 tap on the bill of materials, and accordingly, the threads then produced in the load cell mounting plate, clamps, and low load adaptor shown in the associated videos
 - Possible revision of the threaded rod stud lengths, if nut thickness for the new thread specification are substantially different
 
-Note that threads on the order of 20mm are not particularly recommended. These are especially large compared to the 25mm width of the clamps or any other fixtures designed from 25mm laser cut steel plate, leaving only a modest amount of material to carry load. The nuts are also problematic, as the lever arms will likely fail to clear them in operation.
+Note that threads on the order of 20mm diameter are not particularly recommended. These are especially large compared to the 25mm width of the clamps or any other fixtures designed from 25mm laser cut steel plate, leaving only a modest amount of material to carry load. The nuts are also problematic, as the lever arms will likely fail to clear them in operation.
 
 # Linear slide rails
 
-The linear slide rails used in this instrument are sourced from eBay, however the manufacturer (Hiwin) supplies a large number of outlets, and the HGH20CA and associated rail are readily available from many suppliers.
+The linear slide rails used in this instrument are sourced from eBay, however the manufacturer (Hiwin) supplies a large number of outlets, and the HGH20CA and associated rail are readily available from various suppliers.
 
 The twin rail system with four sliding carriages was adopted since the primary loads expected to be placed on the carriages are not pure lateral loads, but also rotational twisting moments, since the load axis for samples is situated a considerable distance above the rail axis. The latter tend to be more severe, and are abated by providing as large a footprint as possible with the rail system, converting the rotational moments partially into linear forces.
 
@@ -35,26 +35,26 @@ If the rail specifications change, a wide variety of rail lengths can be accommo
 
 For different sliding carriages, mounting arrangements onto the coupling plate may need revision. Attention would need to be paid to:
 - If there remains sufficient gap lateral gap between carriages to fit them
-- Revising the locations of the grease gun holes
-- In particular, the proximity of the location of the cap head mounting screws for the coupling block
+- Revising the locations of the grease gun holes (or omitting them)
+- In particular, the proximity of the location of the cap head mounting screws for the coupling block, and wether the coupling block design needs adjustment
 - Available screw lengths and counterbore requirements to attach the carriages
 
 A more critical specification is the final height of the rail system, from the bottom face of the rail to the top face of the sliding carriage. In this system, this is 30mm. A change in this specification affects a large number of features, including but not limited to:
 - Either the overall height of the coupling block (which can only be changed by a limited amount before gas spring clearance becomes problematic), or the overall operating axis of the instrument which affects a large number of parts, e.g.
-    - The overall "height" of the side panels, the fixed 30mm pin location, and the holes for the tabbed end plate plus the array of stud holes around this area and the tabbed end plate opposing plates.
+    - The overall "height" of the side panels, the fixed 30mm pin location, and the holes for the tabbed end plate plus the array of stud holes around this area and the associated tabbed end plate opposing plate CAD designs.
     - The centre steady hole location / overall height
     - Exterior frame clearance
 - Gas spring hole locations on the side panels
 - Linear scale mounting hole locations on the side panels
 
 # Gas springs
-The gas springs used in this instrument are in general commonly available, however there exists small differences between springs from different suppliers which require consideration. Gas springs tend to be generally specified by their mounting centre - mounting centre distances when fully extended. Here, this corresponds to 450mm. The stroke is separately specified, which is 185mm for the springs purchased (i.e. greater than the 160mm instrument range). Due to revisions in prototype instrument design, rather than purchasing gas springs which are initially fitted with eyelet ends, gas springs with ball joints were originally sourced and these later swapped with screw-on eyelets (rather than a spring that features the eyelet formed into the cylinder, for example). This resulted in a spring "length" that slightly differs from 450mm in the prototype instrument. The "slotted" gas spring mounting adapters accommodate this discrepancy.
+The gas springs used in this instrument are in general commonly available, however there exists small differences between springs from different suppliers which require consideration. Gas springs tend to be generally specified by their mounting centre - mounting centre distances when fully extended. Here, this corresponds to 450mm. The stroke is separately specified, which is 185mm for the springs purchased (i.e. greater than the 160mm instrument range). Due to revisions in prototype instrument design, rather than purchasing gas springs which are initially fitted with eyelet ends, gas springs with ball joints were originally sourced and these later swapped with screw-on eyelets to conserve space (rather than a spring that features the eyelet formed into the cylinder end, for example). This resulted in a spring "length" that slightly differs from 450mm in the prototype instrument. The "slotted" gas spring mounting adapters accommodate this discrepancy.
 
 The gas spring eyelets used on the prototype instrument have a thickness of 8mm, and the positions of the holes on the instrument side panels and coupling plate have been positioned such that when used with the 8mm thick gas spring adapters, the axis of the springs are directly satisfied. If the eyelets differ from this thickness, correction will be required. Some gas struts with integral eyelets appear to have a eyelet thickness of 5mm. The corresponding offset of 1.5mm is then readily attainable with washers.
 
 The outer diameter of the gas spring cylinders is also important. The design distance from the instrument side panel / coupling plate is 8+4mm = 12mm, which provides 3mm of clearance with a 18mm diameter spring cylinder. A spring cylinder any larger than this will cause issues with the ability of the linear scale mounting plate to be slung underneath the cylinder.
 
-300N gas springs have been specified as a approximate compromise. With a pair of springs acting in parallel, this corresponds to only about 80N of pre-load acting on the actuator on the 40mm travel range. On the other hand, this corresponds to about 320N on the 160mm travel range, or around 8% of the actuator rating. 
+300N gas springs have been specified as an approximate compromise. With a pair of springs acting in parallel, this corresponds to only about 80N of pre-load acting on the actuator on the 40mm travel range. On the other hand, this corresponds to about 320N on the 160mm travel range, or around 8% of the actuator rating. 
 
 # Raspberry pi camera height
 The mounting arrangements for the raspberry pi cameras, including laser cut brackets and spacer for the cameras, are designed to place the imaging axis on the instrument centreline. If the distance from the end face of the camera mounting hole to the imaging axis changes, e.g. due to use of a different camera/lens module, alterations to the spacer/mounting bracket thicknesses and the use of spacer washers may be required.
