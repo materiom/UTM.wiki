@@ -1,20 +1,32 @@
-In the mechanical design of this instrument there are a number of commercially sourced parts that do not have industry-standard dimensions or specifications. This is impractical to avoid. As a result, these highly specific parts dictate critical aspects of the mechanical dimensioning and design choices. It is thus necessary to highlight these parts, outline the design choices and provide an overview of at least the main interdependencies.
+In the mechanical design of this instrument there are a number of commercially sourced parts that do not have industry-standard dimensions or specifications. This is impractical to avoid. As a result, these highly specific parts dictate critical aspects of the mechanical dimensioning and design choices. It is thus necessary to highlight these parts, outline the component specifications and design choices, and provide an overview of at least the main interdependencies. If these components change in specification or an alternative is sourced, the design will require modification accordingly.
 
+In cases such as the linear actuator, the electrical specification also influences the electronics design, which is detailed separately.
 
+- The metal box used for the load cell amplifiers (and, to an extent the exact height of the DIN sockets)
+- The linear scale (both back of scale, length, and end mounts)
+- Raspberry pi camera height
+- (2020 rails, microswitches, specialised T bolts, hinges)
 
+# Highest capacity load cell
 
+# Linear slide rails
 
+# Gas struts
 
-Actuator specifications, connections to the lever design, and influences on feature locations
-The linear actuator in this instrument design is RS Components part number 177-4515, chosen for reliable continued and wide availability. The mechanical characteristics, rating, and electrical specifications carry through in specific and nuanced ways to the exact mechanical and electrical design of this instrument, the mechanical aspects affecting the locations of many features in the CAD design. These important aspects are described here and must be understood if a different actuator is desired or is alternatively sourced (e.g. from eBay or similar). Electrical specifications/aspects will be detailed in the electronics section later.
-The first key mechanical specification is the actuator load rating: 6000N (push), 4000N (pull), with a 300mm stroke. This is the primary factor dictating instrument force capacity. In this design, the 20kN instrument design rating on the 40mm stroke range is relatively conservative relative to these specifications. 20kN is also conservative compared to the FEA-informed component design force handling capacity. 20kN was chosen since:
+# Linear actuator
+The linear actuator used in this design (RS Components part number 177-4515) was chosen for reliable continued and wide availability. The mechanical characteristics and rating carry through in a especially complex manner to the exact instrument design, which requires design considerations to be detailed to fully understand. This discussion starts with the listed actuator specifications.
+
+The first key specification is the actuator load rating: 6000N (push), 4000N (pull), with a 300mm stroke. This is the primary factor dictating instrument force capacity. In this design, the 20kN instrument design rating on the 40mm stroke range is relatively conservative relative to these specifications. 20kN is also conservative compared to the FEA-informed component design force handling capacity. 20kN was chosen since:
 •	When pulling (i.e. conducting a compression test on the UTM), this particular model of actuator transfers the entire load though four screws which attach the moving end mounting bracket. These screws are self-tapped into the plastic actuator body as supplied: a weak point of the actuator design.
 •	When pushing (tensile test), maximum load is instead expected towards maximum actuator extension, when buckling stresses on the actuator’s telescoping action would be most significant.
 •	FEA design decisions at this development stage have not been independently verified by a third party or through a “stress-testing” campaign of tester operation at maximum design load.
 •	Low speed control of the instrument whilst under high load is the most challenging operating regime.
 With regards to this specification, actuators with 300mm strokes and similar load ratings appear readily available at the time of writing.
+
 The second key specification is the width of the actuator mounting points/brackets and the hole diameters through them for attachment. These mounts must fit between the lever plates and the actuator adaptor plates used to mount the actuator, which nominally feature a gap of about 28mm (slightly larger for the lever plates). The holes in the lever arm plates and actuator adaptor plates are designed to accommodate 10mm diameter pins to attach to the actuator. The 28mm gap restriction may be accommodated by packing out or conversely filing/cutting down the mounting points of an alternative actuator to the correct width (to a limited extent). Alternatively, there is ability to space out the actuator adaptor plates or lever plates with spacers in appropriate locations, accompanied by revisions to stud/pin lengths through the pivot and lever assembles if required. Shims are used to this effect with the actuator adaptor plates in this instrument design. For the gas struts to function as intended, the entire lever system must be freely fitting, which includes the actuator being freely fitting on the respective mounting points. Variations in mounting hole diameter are elementary to accommodate by revising the associated hole and pin diameters.
+
 Thirdly, the bulk of the motor/drive assembly should be assessed with regards whether it will have clash issues with the rest of the instrument, and more specifically, the impacts on the design of future doors, through which a motor may have to protrude through when closed. Considerable space has been permitted in this design for the former aspect and rotating an actuator through e.g. 180 degrees around the actuator axis, or 90 degrees if actuator fixed end brackets permit, may be advantageous.
+
 Lastly, the most critical and technical specification is the actuator hole centre to centre distances at minimum and maximum separation. This actuator achieves 488mm when fully retracted, 788mm when fully extended. Whilst the 300mm stoke specification is commonplace, these centre to centre distances vary, with significant impacts. Relocating the actuator mounting holes on the actuator adaptor plates to achieve the equivalent lever position on one range at minimum actuator extension would not satisfy this on any other range and result in issues when attempting to move the range setting pin. The options for an actuator with a different specification are:
 •	Alter the position of holes on the actuator to achieve this 488/788mm specification – e.g. trimming or extending the telescoping shaft (the moving bracket is threaded into the shaft on the specified model), and/or modifying the position/size of the fixed bracket.
 •	Update the positions of a significant number of holes on the CAD files, using an understanding of the design process utilised for the actuator specified.
