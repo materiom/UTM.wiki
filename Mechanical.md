@@ -347,7 +347,9 @@ The video below now provides a summary of operations conducted on the side plate
 
 Work now proceeds onto smaller components of the instrument. The three videos below first cover preparation of the large load cell mounting plate, the "centre steady" and the "tabbed end plate".
 
-The first video summarises how the M5 holes to mount the load cell were created (the same process that should be followed for the linear rail mounting plate), and visually shows the subsequent sequence of creating the M16 centre hole, together with tool changeover to a morse taper drill. The second video finishes off the tapping of the M16 hole. The third video adds requires holes and threads on the center steady and tabbed end plate, together with the countersinks of the associated rings used to centre the spacer tubes and an important note about the large load cell mounting plate.
+The first video summarises how the M5 holes to mount the load cell were created (the same process that should be followed for the linear rail mounting plate), and visually shows the subsequent sequence of creating the M16 centre hole, together with tool changeover to a morse taper drill. The second video finishes off the tapping of the M16 hole. The third video adds requires holes and threads on the centre steady and tabbed end plate, together with the countersinks of the associated rings used to centre the spacer tubes and an important note about the large load cell mounting plate.
+
+********** Note that the centre steady and tabbed end plate, along with the associated centring rings, are shown in the video with 16mm holes and ??? diameter countersink screws. These have been revised in the CAD files to be 20mm holes, and the locations/size of the countersink screws adjusted accordingly. This is to allow a small degree of alignment adjustment of the fixed clamp to better match that of the moving clamp, as part of the clamp setup procedure.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/9S-EmsyDXFE/hqdefault.jpg)](http://www.youtube.com/watch?v=9S-EmsyDXFE)
 
