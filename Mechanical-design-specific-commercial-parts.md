@@ -9,26 +9,43 @@ In cases such as the linear actuator, the electrical specification also influenc
 
 # Highest capacity load cell
 
-The highest capacity load cell intended for this instrument is the "DYLF-102" spoke type load cell available from online stores such as EBay. Either the 0-1000kg (as in the bill of materials) or the 1-8t variants can be directly used in this instrument, given the two rings of marked holes on the load cell adaptor plate to which they attach. "Spoke" or diaphragm-like load cells are preferred in the instrument design for improved transverse stability under compressional tests.
+The highest capacity load cell intended for this instrument is the "DYLF-102" spoke type load cell available from online stores such as EBay. Either the 0-1000kg (as in the bill of materials) or the 1-8t variants can be directly used in this instrument, given the two rings of marked holes on the load cell adaptor plate to which they attach and drilling/tapping of the appropriate set. "Spoke" or diaphragm-like load cells are preferred in the instrument design for improved transverse stability under compressional tests.
 
 The price of load cells such as these and also the lower capacity (e.g. 50kg) cell used in this design are significantly higher from professional companies that may have more reliable product stock. However, being the highest capacity load cell of the instrument in particular, the DYLF-102 load cell central mounting thread (M16x1.5, same for either load variant) then dictated the standardised thread system used for mounting clamps, etc. on the instrument, which is then adapted down from for lower load fittings and applications.
 
-If the locations of the ring of mounting holes differs on a load cell sourced, the etch mark locations on the load cell mounting plate will require updating. If this thread pitch and in particular diameter change, this carries through to several other parts in the instrument design:
-- The specification of the M16x1.5 pitched threaded rod on the bill of materials
-- The 16mm hole diameters through the center steady and tabbed end plates
+If the locations of the ring of mounting holes differs on a load cell sourced, the etch mark locations on the load cell mounting plate will require updating. If this thread pitch - and in particular diameter - change, this carries through to several other parts in the instrument design:
+- The specification of the M16x1.5 pitched threaded rod on the bill of materials, as well as the accompanying nuts
+- The 16mm hole diameters through the centre steady and tabbed end plates
 - The 16mm hole diameters through the centering rings, as well as the necessary space for the countersunk screw heads against the spacer tubes
 - The M16x1.5 threaded hole specified in the coupling block design for outsourcing
 - The M16x1.5 tap on the bill of materials, and accordingly, the threads then produced in the load cell mounting plate, clamps, and low load adaptor shown in the associated videos
-- Possible revision of the threaded rod stud lengths, if nuts thickness for the new thread specification are substantially different
+- Possible revision of the threaded rod stud lengths, if nut thickness for the new thread specification are substantially different
 
-
-
-
-
-
- 
+Note that threads on the order of 20mm are not particularly recommended. These are especially large compared to the 25mm width of the clamps or any other fixtures designed from 25mm laser cut steel plate, leaving only a modest amount of material to carry load. The nuts are also problematic, as the lever arms will likely fail to clear them in operation.
 
 # Linear slide rails
+
+The linear slide rails used in this instrument are sourced from eBay, however the manufacturer (Hiwin) supplies a large number of outlets, and the HGH20CA and associated rail are readily available from many suppliers.
+
+The twin rail system with 4 sliding carriages was adopted since the primary loads expected to be placed on the carriages are not pure lateral loads, but also rotational twisting moments, since the load axis for samples is situated a considerable distance above the rail axis. The latter tend to be more severe, and are abated by providing as large a footprint as possible with the rail system, converting the rotational moments partially into linear forces.
+
+Estimates of maximum allowable misalignment/loading conditions can be made by consulting the linear rail sliding carriage load ratings.
+
+If the rail specifications change, a wide variety of rail lengths can be accommodated in this instrument, either by adding or removing additional rail mounting holes on the box tube / tapped mounting plate, or by physically shortening a rail section: indeed the 800mm rail used here is longer than required to accommodate the full range of instrument motion (517.5mm), but was readily available. Rail mounting hole locations may need updating also on the tapped mounting plate.
+
+For different sliding carriages, mounting arrangements onto the coupling plate may need revision. Attention would need to be paid to:
+- Wether there remains sufficient gap lateral gap between carriages
+- Revising the locations of the grease gun holes
+- The proximity of the location of the cap head mounting screws for the coupling block
+- Available screw lengths and counterbore requirements for to attach the carriages
+
+A more critical specification is the final height of the rail system, from the bottom face of the rail to the top face of the sliding carriage. In this system, this is 30mm. A change in this specification affects a large number of features, including but not limited to:
+- either the overall height of the coupling block (which can only be changed by a limited amount before gas strut clearance becomes problematic), or the overall operating axis of the instrument which affects a large number of parts, e.g.
+    - the overall "height" of the side panels, the fixed 30mm pin location, and the holes for the tabbed end plate plus the array of stud holes around this area and the tabbed end plate opposing plates.
+    - the centre steady hole location / overall height
+    - exterior frame clearance
+- gas strut hole locations on the side panels
+- linear scale mounting hole locations on the side panels
 
 # Gas struts
 
