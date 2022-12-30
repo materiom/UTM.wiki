@@ -1,11 +1,11 @@
-In the mechanical design of this instrument there are a number of commercially sourced parts that do not have industry-standard dimensions or specifications. This is impractical to avoid. As a result, these highly specific parts dictate critical aspects of the mechanical dimensioning and design choices. It is thus necessary to highlight these parts, outline the component specifications and design choices, and provide an overview of at least the main interdependencies. If these components change in specification or an alternative is sourced, the design will require modification accordingly.
+In the mechanical design of this instrument there are a number of commercially sourced parts that do not have industry-standard dimensions or specifications. This is impractical to avoid. As a result, these highly specific parts dictate critical aspects of the mechanical dimensioning and design choices, and here, strongly influence the CAD designs of other parts. It is thus necessary to highlight these parts, outline the component specifications and design choices, and provide an overview of at least the main interdependencies. If these components change in specification or an alternative is sourced, the CAD designs will require modification accordingly.
 
 In cases such as the linear actuator, the electrical specification also influences the electronics design, which is detailed separately.
 
-- The metal box used for the load cell amplifiers (and, to an extent the exact height of the DIN sockets)
-- The linear scale (both back of scale, length, and end mounts)
-- Raspberry pi camera height
-- (2020 rails, microswitches, specialised T bolts, hinges)
+Accommodating variations in the mechanical design of the linear scale is built into the assembly guide as it does not directly affect CAD-designed parts.
+
+OTHER ASPECTS TO POTENTIALLY DETAIL: 2020 rails, microswitches, specialised T bolts, hinges
+NAMES OF PARTS TO UPDATE WITH FINAL PART/FILE NAMING CONVENTIONS USED
 
 # Highest capacity load cell
 
@@ -48,6 +48,14 @@ A more critical specification is the final height of the rail system, from the b
 - linear scale mounting hole locations on the side panels
 
 # Gas struts
+
+# Raspberry pi camera height
+
+# Metal box used for load cell amplifiers and socket hole locations
+
+
+
+
 
 # Linear actuator
 
