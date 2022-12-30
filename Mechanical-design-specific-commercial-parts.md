@@ -41,8 +41,8 @@ In the top case, many lines precisely overlay, but as in the lower case, the ins
 - The location of the fixed end of the actuator is defined, located perpendicularly 100mm from the frame pin and the line formed between this pin and the range pin. This roughly chosen distance permits clearance for the actuator motor body.
 - The actuator minimum and maximum hole centre distances, 488mm and 788mm.
 - The distance between moving actuator end pin and the coupling block pin, referred to as the “lever baseline”: 450mm. This distance was chosen based on:
--- A compromise of instrument size against minimising the angles formed at minimum and maximum instrument displacement.
--- Allowing sufficient space to accommodate the coupling block and pivot arm (given stress analysis considerations and standardised use of 30mm pins) when operating on the 40mm displacement range.
+    - A compromise of instrument size against minimising the angles formed at minimum and maximum instrument displacement.
+    - Allowing sufficient space to accommodate the coupling block and pivot arm (given stress analysis considerations and standardised use of 30mm pins) when operating on the 40mm displacement range.
 - The 40mm displacement distance desired on this range
 - A 20mm dimension, an arbitrary dimension required to define one side of angle-locking constraint triangles
 
