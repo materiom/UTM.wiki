@@ -34,7 +34,7 @@ Estimates of maximum allowable misalignment/loading conditions can be made by co
 If the rail specifications change, a wide variety of rail lengths can be accommodated in this instrument, either by adding or removing additional rail mounting holes on the box tube / tapped mounting plate, or by physically shortening a rail section: indeed the 800mm rail used here is longer than required to accommodate the full range of instrument motion (517.5mm, 15mm unused rail at both ends), but was readily available. Rail mounting hole locations may also need updating on the tapped mounting plate and/or revisions to the bolts on the bill of material/tapped thread sizes if the rail mounting hole specifications change.
 
 For different sliding carriages, mounting arrangements onto the coupling plate may need revision. Attention would need to be paid to:
-- Wether there remains sufficient gap lateral gap between carriages to fit them
+- If there remains sufficient gap lateral gap between carriages to fit them
 - Revising the locations of the grease gun holes
 - In particular, the proximity of the location of the cap head mounting screws for the coupling block
 - Available screw lengths and counterbore requirements to attach the carriages
@@ -60,10 +60,11 @@ The outer diameter of the gas spring cylinders is also important. The design dis
 The mounting arrangements for the raspberry pi cameras, including laser cut brackets and spacer for the cameras, are designed to place the imaging axis on the instrument centreline. If the distance from the end face of the camera mounting hole to the imaging axis changes, e.g. due to use of a different camera/lens module, alterations to the spacer/mounting bracket thicknesses and the use of spacer washers may be required.
 
 # Metal box used for load cell amplifiers and socket hole locations
+The metal box used for the load cell amplifiers is sourced from Farnell components, and whilst a recognised supplier of electronic components, the box dimensions are unavoidably specific. The amplifier PCB has been designed to fit into the box specified, and the Perspex hole drilling templates designed around it. Of course, a larger box can be used without requiring modification to the PCB, but the hole templates should be modified to suit.
 
+If there are appreciable changes in the box size, the Perspex bracket that isolates the grounded amplifier box from the rest of the instrument frame may benefit from revision to match the box footprint used.
 
-
-
+If any changes occur to the DIN socket profiles used, box wall thickness, or the length of the spacers sourced to support the amplifier PCB, the pilot hole locations for the DIN sockets on the associated template will need moving.
 
 # Linear actuator
 
