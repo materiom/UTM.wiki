@@ -199,13 +199,13 @@ Sawing of these items can be performed by hand, but if you have access to a powe
 
 Some tips about the sawing process include:
 - Ensure that, in the case of a saw like the one shown, that both the front and rear vice jaws are set perpendicular to the saw blade, and similarly that they uniformly grip a workpiece. They may have been moved/realigned by a previous user.
-- Ensure that when holding long workpieces such as the aluminium rail and threaded bar that they are set flat in the bottom of the vice jaws. Separate supports may be available, however the floor may be uneven and without packing/adjustment (as visible in the top and bottom left photos) a non-square cut may result.
+- Ensure that when holding long workpieces such as the aluminium rail and threaded bar that they are set flat in the bottom of the vice jaws. Separate supports may be available, however the floor may be uneven and without packing/adjustment (as visible in photo A and C) a non-square cut may result.
 - Test cuts to check squareness are strongly recommended. Squareness of the ends of the box tube is not especially critical, however squareness does make alignment of the side plates to it later on easier. It may be necessary, in addition to adjusting the jaws to be perpendicular to the saw blade, to tilt the tube to attain a square cut in both directions.
 - Vice jaws should be kept clean in between interchanging workpieces
-- End stops are useful for repeated cut lengths (top right photo). For pieces longer than the settable end stop range, one specific previously cut piece can be used to set the cut length of successive pieces, being careful to avoid burrs that would change the length (as used to set up the top left photo).
-- It may be deemed reasonable to carefully hold the end of the threaded bar in the top right photo whilst cutting to mitigate vibration / chatter.
-- The box tube will have a seam down one face (bottom right photo). This will be positioned to the rear of the instrument during build, and should be placed upwards in the saw vice to minimise rocking of the workpiece. The left-right symmetry of the box tube, which helps most with the build process, is illustrated by the set square.
-- Be aware that cutting fluid will run down the length of the box tube (if used) and a bucket should be placed at the far end during cutting (bottom left photo).
+- End stops are useful for repeated cut lengths (photo B). For pieces longer than the settable end stop range, one specific previously cut piece can be used to set the cut length of successive pieces, being careful to avoid burrs that would change the length (as used to set up the case in photo A).
+- It may be deemed reasonable to carefully hold the end of the threaded bar in photo B whilst cutting to mitigate vibration / chatter.
+- The box tube will have a seam down one face (photo D). This will be positioned to the rear of the instrument during build, and should be placed upwards in the saw vice to minimise rocking of the workpiece. The left-right symmetry of the box tube, which helps most with the build process, is illustrated by the set square.
+- Be aware that cutting fluid will run down the length of the box tube (if used) and a bucket should be placed at the far end during cutting (photo C).
 
 Rails that require their ends tapping can be performed easily with a simple hand tap, so long as rail with an appropriate central hole size has been purchased. Use of the second tap in a series is sufficient to perform this in one operation. Holes should be tapped to the maximum length of the tap, and as per standard practice a light oil used and the tap flutes periodically cleaned of chips.
 
@@ -371,6 +371,10 @@ The last three videos detail the features required on the amplifier box, created
 
 In order to mount the linear scale to the instrument, a folded aluminium bracket is required with a number of holes drilled in it. This bracket is made from 2mm aluminium sheet, which can be readily folded with either a dedicated bending machine (photo A below) or judicious use of a bench vice, with support and fold locations indicated in the drawing. Here, the former was available, along with a sheet metal shear (photo B) and thus were used to fabricate the bracket. This bracket "slings" between the two side panels of the instrument, running underneath the gas struts and linear scale and thus permitting access to the gas struts (photo F). The 8mm holes (oversize) mount the bracket to 6mm holes on the sides of the instrument. The 4mm holes (oversize) mount the linear scale carriage.
 
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/Linear%20scale%20bracket%20tiled.jpg" alt="Photos detailing linear scale support bracket fabrication" max-height="700px"/>
+</p>
+
 A few dimensions may require updating depending on some of your components. The 101mm dimension in the drawing corresponds to the width between the facing edges of the side panels, which may vary slightly depending on the exact size of your box tube (as the prototype box tube was >100mm). The 9x40mm array of 4mm holes is dictated by the hole pattern and size of holes on the bottom of your linear scale carriage purchased, which may vary from scale to scale. 
 
 Fabrication of this bracket is best performed by:
@@ -390,7 +394,7 @@ Mechanical – custom designed component files
 Mechanical – additional modelling and assembly files
 
 
-
+https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/Linear%20scale%20bracket%20tiled.jpg
 
 
 
