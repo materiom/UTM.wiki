@@ -19,10 +19,10 @@ The linear actuator used in this design (RS Components part number 177-4515) was
 First, we highlight the listed specifications. The actuator load rating is  6000N (push), 4000N (pull), with a 300mm stroke. This is the primary factor dictating instrument force capacity. In this design, the 20kN instrument design rating on the 40mm stroke range is thus relatively conservative. 20kN is also conservative compared to the FEA-informed component design force handling capacity. 
 
 20kN was chosen since:
-•	When pulling (i.e. conducting a compression test on the UTM), this particular model of actuator transfers the entire load though four screws which attach the moving end mounting bracket. These screws are self-tapped into the plastic actuator body as supplied: a weak point of the actuator design.
-•	When pushing (tensile test), maximum load is instead expected towards maximum actuator extension, when buckling stresses on the actuator’s telescoping action would be most significant.
-•	FEA design decisions at this development stage have not been independently verified by a third party or through a “stress-testing” campaign of tester operation at maximum design load.
-•	Low speed control of the instrument whilst under high load is the most challenging operating regime.
+- When pulling (i.e. conducting a compression test on the UTM), this particular model of actuator transfers the entire load though four screws which attach the moving end mounting bracket. These screws are self-tapped into the plastic actuator body as supplied: a weak point of the actuator design.
+- When pushing (tensile test), maximum load is instead expected towards maximum actuator extension, when buckling stresses on the actuator’s telescoping action would be most significant.
+- FEA design decisions at this development stage have not been independently verified by a third party or through a “stress-testing” campaign of tester operation at maximum design load.
+- Low speed control of the instrument whilst under high load is the most challenging operating regime.
 
 With regards to this specification, actuators with 300mm strokes and similar load ratings appear readily available at the time of writing.
 
