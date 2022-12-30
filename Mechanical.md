@@ -14,16 +14,7 @@ Include linear scale and bracket material on BOM
 
 # Effects of part specifications on instrument design
 
-Before proceeding with instrument construction, consult the separate section on the effects of part specifications on the overall instrument design. There are a number of commercial components that are dimensionally coupled to the rest of the design, feature dimensions that are not industry standardised and their continued future availability cannot be guaranteed. These include:
-- The linear actuator
-- The highest load capacity load cell
-- The linear slide rails
-- The metal box used for the load cell amplifiers (and, to an extent the exact height of the DIN sockets)
-- The linear scale (both back of scale, length, and end mounts)
-- Gas struts
-- Raspberry pi camera height
-- (2020 rails, microswitches, specialised T bolts, hinges)
-
+Before proceeding with instrument construction, consult the separate section on the effects of part specifications on the overall instrument design. There are a number of commercial components that are dimensionally coupled to the rest of the design, feature dimensions that are not industry standardised and their continued future availability cannot be guaranteed. The most significant include the linear actuator, the highest capacity load cell, and the linear slide rails.
 
 # Ordering of laser cut steel parts
 
