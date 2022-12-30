@@ -14,6 +14,11 @@ In cases such as the linear actuator, the electrical specification also influenc
 # Gas struts
 
 # Linear actuator
+
+*** NOTE THAT HOLES SHOULD NOW BE RENDERED AT THEIR FULL SIZE IN THE CAD FILES
+*** FILE NAMING / REFERENCES NEED UPDATING
+*** GENERAL INTRO SECTION ON MECHANICAL DESIGN MUST BE INCLUDED ELSEWEHRE IN DOCUMENTATION
+
 The linear actuator used in this design (RS Components part number 177-4515) was chosen for reliable continued and wide availability. The mechanical characteristics and rating carry through in a especially complex manner to the exact instrument design, which requires design considerations to be detailed to fully understand.
 
 First, we highlight the listed specifications. The actuator load rating is  6000N (push), 4000N (pull), with a 300mm stroke. This is the primary factor dictating instrument force capacity. In this design, the 20kN instrument design rating on the 40mm stroke range is thus relatively conservative. 20kN is also conservative compared to the FEA-informed component design force handling capacity. 
@@ -57,8 +62,6 @@ From this sketch, by feeding in any revised dimensions from the previous file an
 If these hole locations in the lever and pivot are modified to accommodate an actuator with a minimum – maximum stroke differing from 488mm / 788mm, this affects many other aspects than just the lever and pivot pin hole locations.
 
 Firstly, the pivot and lever plate exterior profiles, along with bolt stud locations through them, are heavily constrained. The exterior profile of the lever plate has been designed, in particular, as to approach and terminate parallel and slightly displaced from the location of a possible divider screen slotted down the centre of the aluminium rails situated just forward of it, on whichever combination of range/displacement positions that causes the closest approach. The end of the pivot lever which accepts the range pin has also been carefully profiled as to approach the top of the coupling block with minimal clearance, permitting maximum stress-carrying material in the thin sections of both the pivot arm and coupling block in this region. The locations of bolt studs joining the lever plates together (together with their “spacer” ring stacks) are similarly constrained and coupled with the shape and location of the indent cut into/profile of the pivot arm. They must always clear (on all range and displacement combinations) the pivot arm, coupling block (top, sides and corners), any aspects of the moving clamp assembly (notably the threaded stud, at a minimum), end of the actuator telescopic arm/mount bracket, and any aspects of a prospective mounted linear digital scale (e.g. ability to mount it immediately behind the coupling block) and gas struts (especially if the lever plates are spaced out, as suggested previously). The bolt studs through the pivot arm closest to the coupling block pin can also fall close to the lever edges. Movement of particular bolt studs on the lever may also make updating the pin retainer plates for the actuator and the pair for the range pin desirable. Of course as part of this, if very significant changes are made to e.g. the end of the pivot arm profile and thinning of materials sections resulted in, re-run of FEA may also be advisable. 
-
-*** NOTE THAT HOLES SHOULD NOW BE RENDERED AT THEIR FULL SIZE IN THE CAD FILES
 
 If FEA simulations are performed, note that holes against which loads may be applied are split into two halves such that the force condition can be applied to only one side of the hole against which a pin presses. Arranging forces to balance (i.e. so the additional mandatory fixed constraint when applied to an infinitesimal edge showed minimal stresses) was straightforward for elements such as the pivot arm with two loaded holes, but proved more challenging/problematic in practice for the lever plates with three loaded holes, despite force balances.
 
