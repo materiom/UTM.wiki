@@ -3,6 +3,28 @@
 This list details off the shelf mechanical components and fasteners required. It also lists additional tooling that was bought to enable construction of the prototype instrument. Studying the rest of this section is strongly recommend, as access to a certain amount of tooling is assumed, especially in the "Drilling and finishing of laser cut steel parts (+ other minor operations)" section.
 
 
+
+Include linear scale and bracket material on BOM
+.
+.
+.
+.
+.
+
+
+# Effects of part specifications on instrument design
+
+Before proceeding with instrument construction, consult the separate section on the effects of part specifications on the overall instrument design. There are a number of commercial components that are dimensionally coupled to the rest of the design, feature dimensions that are not industry standardised and their continued future availability cannot be guaranteed. These include:
+- The linear actuator
+- The highest load capacity load cell
+- The linear slide rails
+- The metal box used for the load cell amplifiers (and, to an extent the exact height of the DIN sockets)
+- The linear scale (both back of scale, length, and end mounts)
+- Gas struts
+- Raspberry pi camera height
+- (2020 rails, microswitches, specialised T bolts, hinges)
+
+
 # Ordering of laser cut steel parts
 
 The UTM is predominantly build around a set of laser cut steel parts from 4 thicknesses of mild steel plate: 4mm, 8mm 12mm and 25mm. The parts will need to be ordered from a suitable local laser cutting company. The design of the load carrying parts assume a grade of steel equal to or better than "S275" - i.e. a yield strength of 275MPa. A higher strength grade of steel can of course be used.
@@ -394,7 +416,7 @@ Mechanical – custom designed component files
 Mechanical – additional modelling and assembly files
 
 
-Include linear scale and bracket material on BOM
+
 
 
 
