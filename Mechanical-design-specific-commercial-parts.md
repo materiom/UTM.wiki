@@ -54,8 +54,7 @@ The gas spring eyelets used on the prototype instrument have a thickness of 8mm,
 
 The outer diameter of the gas spring cylinders is also important. The design distance from the instrument side panel / coupling plate is 8+4mm = 12mm, which provides 3mm of clearance with a 18mm diameter spring cylinder. A spring cylinder any larger than this will cause issues with the ability of the linear scale mounting plate to be slung underneath the cylinder.
 
-300N gas springs have been specified, since with a pair of springs acting in parallel, this corresponds to 
-
+300N gas springs have been specified as a approximate compromise. With a pair of springs acting in parallel, this corresponds to only about 80N of pre-load acting on the actuator on the 40mm travel range. On the other hand, this corresponds to about 320N on the 160mm travel range, or around 8% of the actuator rating. 
 
 # Raspberry pi camera height
 The mounting arrangements for the raspberry pi cameras, including laser cut brackets and spacer for the cameras, are designed to place the imaging axis on the instrument centreline. If the distance from the end face of the camera mounting hole to the imaging axis changes, e.g. due to use of a different camera/lens module, alterations to the spacer/mounting bracket thicknesses and the use of spacer washers may be required.
