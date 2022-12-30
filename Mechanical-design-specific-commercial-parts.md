@@ -9,6 +9,25 @@ In cases such as the linear actuator, the electrical specification also influenc
 
 # Highest capacity load cell
 
+The highest capacity load cell intended for this instrument is the "DYLF-102" spoke type load cell available from online stores such as EBay. Either the 0-1000kg (as in the bill of materials) or the 1-8t variants can be directly used in this instrument, given the two rings of marked holes on the load cell adaptor plate to which they attach. "Spoke" or diaphragm-like load cells are preferred in the instrument design for improved transverse stability under compressional tests.
+
+The price of load cells such as these and also the lower capacity (e.g. 50kg) cell used in this design are significantly higher from professional companies that may have more reliable product stock. However, being the highest capacity load cell of the instrument in particular, the DYLF-102 load cell central mounting thread (M16x1.5, same for either load variant) then dictated the standardised thread system used for mounting clamps, etc. on the instrument, which is then adapted down from for lower load fittings and applications.
+
+If the locations of the ring of mounting holes differs on a load cell sourced, the etch mark locations on the load cell mounting plate will require updating. If this thread pitch and in particular diameter change, this carries through to several other parts in the instrument design:
+- The specification of the M16x1.5 pitched threaded rod on the bill of materials
+- The 16mm hole diameters through the center steady and tabbed end plates
+- The 16mm hole diameters through the centering rings, as well as the necessary space for the countersunk screw heads against the spacer tubes
+- The M16x1.5 threaded hole specified in the coupling block design for outsourcing
+- The M16x1.5 tap on the bill of materials, and accordingly, the threads then produced in the load cell mounting plate, clamps, and low load adaptor shown in the associated videos
+- Possible revision of the threaded rod stud lengths, if nuts thickness for the new thread specification are substantially different
+
+
+
+
+
+
+ 
+
 # Linear slide rails
 
 # Gas struts
@@ -19,7 +38,7 @@ In cases such as the linear actuator, the electrical specification also influenc
 *** FILE NAMING / REFERENCES NEED UPDATING
 *** GENERAL INTRO SECTION ON MECHANICAL DESIGN MUST BE INCLUDED ELSEWEHRE IN DOCUMENTATION
 
-The linear actuator used in this design (RS Components part number 177-4515) was chosen for reliable continued and wide availability. The mechanical characteristics and rating carry through in a especially complex manner to the exact instrument design, which requires design considerations to be detailed to fully understand.
+The linear actuator used in this design (RS Components part number 177-4515) was chosen for reliable continued and wide availability, whilst also being at a very acceptable price point. The mechanical characteristics and rating carry through in a especially complex manner to the exact instrument design, which requires design considerations to be detailed to fully understand.
 
 First, we highlight the listed specifications. The actuator load rating is  6000N (push), 4000N (pull), with a 300mm stroke. This is the primary factor dictating instrument force capacity. In this design, the 20kN instrument design rating on the 40mm stroke range is thus relatively conservative. 20kN is also conservative compared to the FEA-informed component design force handling capacity. 
 
