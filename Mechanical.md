@@ -351,6 +351,8 @@ The first video summarises how the M5 holes to mount the load cell were created 
 
 ********** Note that the centre steady and tabbed end plate, along with the associated centring rings, are shown in the video with 16mm holes and ??? diameter countersink screws. These have been revised in the CAD files to be 20mm holes, and the locations/size of the countersink screws adjusted accordingly. This is to allow a small degree of alignment adjustment of the fixed clamp to better match that of the moving clamp, as part of the clamp setup procedure.
 
+Furthermore, the compression platterns included in the 25mm cutting file have been added since the prototype instrument was built. The process for threading and tapping these should follow that used for the load cell mounting place, except a blind hole should be drilled/threaded, rather than a through hole.
+
 [![Link to video on Youtube](http://i3.ytimg.com/vi/9S-EmsyDXFE/hqdefault.jpg)](http://www.youtube.com/watch?v=9S-EmsyDXFE)
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/9Wm5EpNzl4E/hqdefault.jpg)](http://www.youtube.com/watch?v=9Wm5EpNzl4E)
