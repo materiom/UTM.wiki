@@ -427,18 +427,15 @@ The following are notes on the FEA simulations:
     - Unfortunately, for an undetermined reason at the time of writing, stresses on the simulated lever plate did not appear to be fully balanced, and thus force constraints were applied to the pivot/coupling block pin holes and a fixed constraint applied to the actuator pin hole (stresses being likely inconsequential here)
     - Ignoring the stresses at the actuator pin hole, stresses near the two loaded 30mm pin holes were around 100MPa. Whilst these stresses will change depending on the lever angle, these values suggested these plates are easily suitable for the intended loads.
 - Tabbed end plate FEA
+    - Applying a excessive 30kN on a area concentrated at the centre of the plate and opposing forces from the instrument frames produced peak stresses around 195MPa, showing that this part is suitable for loads required.
 - Actuator mounting bracket FEA
+    - Applying half the actuator force of 4000N at a typical angle to this bracket and applying fixed constraints to the stud bolt holes suggested no issues with stresses in this part (max ~ 80MPa)
 - Stack pivot arm FEA
+    - Applying 8500N to the two 30mm pin holes at each end of the arm (i.e. a total pivot arm loading of ~30kN) suggested peak stresses around 180MPa. The high loading case compared to the forces expected from the force balance previously and stress levels produced provides appreciable margin for the highly concentrated forces around the range pin hole of the pivot arm.
 
 
 
-Force balances worked on the pivot with two loaded holes and a fixed edge to check for zero reaction force. Difficulty was encountered getting the force balance to work for the lever plates however, and as a alternative measure a fixed boundary was applied to the actuator hole where stresses in operation are expected to be inconsequential, and force conditions applied to the pivot and coupling block pin holes.
-
-Note that the pivot arm is under appreciably more loading than just the sample. When forces towards the limit of the actuator specification are considered with regards what can be applied to a sample, together with the pivot arm carrying forces from both the sample and actuator, the pivot arm design loading was performed closer to 30kN. The highly restrained end geometry of the pivot make over engineering the pivot pragmatic too.
-
-Ideally finer / locally refined meshes would be used
-
-Comsol used for overall basic simulation of instrument structure and design of mountings for the tabbed end plate
+***** Comsol used for overall basic simulation of instrument structure and design of mountings for the tabbed end plate
 
 
 
