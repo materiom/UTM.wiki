@@ -414,8 +414,24 @@ Mechanical – additional modelling and assembly files
 # Painting of parts
 
 # FEA Notes
+FEA Simulations were performed on the key parts of this instrument during design using a combination of FreeCAD's in-built FEA tool (with Gmsh plugin) for simple parts and exporting assembled structures to Comsol for more complex problems. The former are contained within the CAD files.
 
-Split hole circles
+The FEA conducted during design was performed to give reasonable estimates of stress loading and indications of problem areas, and is not perfect in terms of mesh refinement/density or, occasionally, boundary conditions. Where practical, simulations were set up with balanced forces applied across faces on a part, and a fixed edge defined at a suitable location that in theory is unloaded, since otherwise using a fixed edge which also carries significant force would distort the elastic deformation and thus stress distributions in that region of the part. Where force is transferred to a hole through a pin, the holes are split into two semicircular halves, orientated relative to the loading direction under analysis, such that a contact force can be applied to the relevant half of the hole. Similarly, faces of pins are split in into two semicircular halves. Where bolted together plates were simulated (the side mounting plates, tabbed end plate and tabbed end plate opposing plate in Comsol), small gaps were added between the parts except for an arbitrary region around the clamping bolts in an attempt to better represent the transfer and sharing of stress from one part to another.
+
+The following are notes on the FEA simulations:
+- Long reach spanner FEA
+    - Crude fixed constraint used to anchor one end of the spanner. 
+    - Application of 100N along the ~1m spanner length ( > maximum recommended torque for the 12mm 8.8 grade bolts used) suggests stresses around 165MPa and that the slender spanner profile is thus suitable.
+- Lever arm FEA
+    - A X/Y force balance was set up with the lever in mid travel position shown in the CAD sketch, using the 40mm range pin location and half of the actuator force of 4000N being applied to this plate. Balancing the Y forces from the actuator and pivot suggested a pivot hole loading of 13376.8N (i.e. total pivot load of 26.7kN) and a coupling block pin hole loading of 11596.5N (i.e. total sample load of 23.2kN). 
+    - Unfortunately, for an undetermined reason at the time of writing, stresses on the simulated lever plate did not appear to be fully balanced, and thus force constraints were applied to the pivot/coupling block pin holes and a fixed constraint applied to the actuator pin hole (stresses being likely inconsequential here)
+    - Ignoring the stresses at the actuator pin hole, stresses near the two loaded 30mm pin holes were around 100MPa. Whilst these stresses will change depending on the lever angle, these values suggested these plates are easily suitable for the intended loads.
+- Tabbed end plate FEA
+- Actuator mounting bracket FEA
+- Stack pivot arm FEA
+
+
+
 Force balances worked on the pivot with two loaded holes and a fixed edge to check for zero reaction force. Difficulty was encountered getting the force balance to work for the lever plates however, and as a alternative measure a fixed boundary was applied to the actuator hole where stresses in operation are expected to be inconsequential, and force conditions applied to the pivot and coupling block pin holes.
 
 Note that the pivot arm is under appreciably more loading than just the sample. When forces towards the limit of the actuator specification are considered with regards what can be applied to a sample, together with the pivot arm carrying forces from both the sample and actuator, the pivot arm design loading was performed closer to 30kN. The highly restrained end geometry of the pivot make over engineering the pivot pragmatic too.
