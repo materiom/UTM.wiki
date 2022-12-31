@@ -411,6 +411,18 @@ To detail via videos uploaded.
 Mechanical – custom designed component files
 Mechanical – additional modelling and assembly files
 
+# Painting of parts
+
+# FEA Notes
+
+Split hole circles
+Force balances worked on the pivot with two loaded holes and a fixed edge to check for zero reaction force. Difficulty was encountered getting the force balance to work for the lever plates however, and as a alternative measure a fixed boundary was applied to the actuator hole where stresses in operation are expected to be inconsequential, and force conditions applied to the pivot and coupling block pin holes.
+
+Note that the pivot arm is under appreciably more loading than just the sample. When forces towards the limit of the actuator specification are considered with regards what can be applied to a sample, together with the pivot arm carrying forces from both the sample and actuator, the pivot arm design loading was performed closer to 30kN. The highly restrained end geometry of the pivot make over engineering the pivot pragmatic too.
+
+Ideally finer / locally refined meshes would be used
+
+Comsol used for overall basic simulation of instrument structure and design of mountings for the tabbed end plate
 
 
 
