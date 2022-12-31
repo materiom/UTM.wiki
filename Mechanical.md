@@ -431,7 +431,7 @@ The following are notes on the FEA simulations:
 - Actuator mounting bracket FEA
     - Applying half the actuator force of 4000N at a typical angle to this bracket and applying fixed constraints to the stud bolt holes suggested no issues with stresses in this part (max ~ 80MPa)
 - Stack pivot arm FEA
-    - Applying 8500N to the two 30mm pin holes at each end of the arm (i.e. a total pivot arm loading of ~30kN) suggested peak stresses around 180MPa. The high loading case compared to the forces expected from the force balance previously and stress levels produced provides appreciable margin for the highly concentrated forces around the range pin hole of the pivot arm.
+    - Applying 8571N to the two 30mm pin holes at each end of the arm (i.e. a total pivot arm loading of 30kN) suggested peak stresses around 185MPa. The high loading case compared to the forces expected from the force balance previously and stress levels produced provides appreciable margin for the highly concentrated forces around the range pin hole of the pivot arm.
 
 
 
