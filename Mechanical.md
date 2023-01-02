@@ -177,10 +177,10 @@ Assuming extruded aluminium rail was ordered in 2m lengths and threaded bar in 1
 | :-:                  | :-:                 | :-:                | :-:                                                      |
 | Rail 1               | 3x 610mm            | None               | Vertical strut                                           | 
 |                      | 1x 116mm            | None               | Long "retainer" for slotted in enclosure panels          |
-|                      | Remaining < 54mm    | One end            | Mounting stubs for left/right rubber feet                |
+|                      | Remaining < 54mm    | One end            | Mounting stubs for left/right rubber feet (~50mm)        |
 | Rail 2               | 3x 610mm            | None               | Vertical strut                                           |
 |                      | 1x 116mm            | None               | Long "retainer" for slotted in panels                    |
-|                      | Remaining < 54mm    | One end            | Mounting stubs for left/right rubber feet                |
+|                      | Remaining < 54mm    | One end            | Mounting stubs for left/right rubber feet (~50mm)        |
 | Rail 3               | 2x 610mm            | None               | Vertical struts                                          |
 |                      | 1x 612mm            | None               | Camera rail onto which cameras mount                     |
 |                      | 1x 116mm            | None               | Long "retainer" for slotted in enclosure panels          |
