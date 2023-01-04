@@ -1,3 +1,5 @@
+Note: Assembly of parts for CAD models has been conducted using the "A2plus" workbench in FreeCAD. If you wish to modify, inspect or animate the CAD models, this package is not installed by default and will need adding. 
+
 # Assembly of feet for instrument
 
 Fasteners required for this step:
