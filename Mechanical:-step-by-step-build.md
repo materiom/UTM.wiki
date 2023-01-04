@@ -1,5 +1,12 @@
 # Assembly of feet for instrument
 
+Fasteners required for this step:
+- 4x M5x25mm cap head screw
+- 6x M6x25mm cap head screw
+- 4x M5 washer
+- 2x M6 washer
+- 4x M5 ball spring rail nut
+
 ## Step 1
 Saw 4x M5x25mm cap head screw to a threaded portion length of about 18mm. Using one of these along with a M5 washer and a M5 ball spring rail nut, attach a F1615-PE4 rubber foot to a 116mm long aluminium rail section which has had M6 threads tapped in both ends. Positioning the foot in the middle of the rail. Repeat this to produce two rails with attached feet.
 
@@ -41,6 +48,8 @@ The front/back feet section and left/right feet section interlock in use, as sho
 </p>
 
 # Assembly of aluminium rail frame
+
+Fasteners required for this step:
 
 ## Step 1
 
