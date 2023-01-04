@@ -322,7 +322,9 @@ A few smaller operations are now useful to perform. Firstly, with regards the M5
 
 Further to this, a few of the smaller laser cut steel parts used on the frame require operations performing on them. One of the "H brackets" of the frame (4-3) requires two holes countersinking on it (as noted in the video), the mounting tabs for the gas struts (8-12 and 8-13) require their tapped holes to be produced, and the microswitch mounting brackets (8-17) require two holes to be tapped and two holes to be drilled on each bracket. These are summarised in the photos below. Two microswitch brackets of the four cut are shown. If in the future a top and bottom door is used on one side of the instrument with fixed panels on the opposite side, two brackets will be needed. If top and bottom doors are used on both sides of the instrument, four brackets will be needed. In addition to this, any burs on the spacers (8-14 and 12-3) if present should be be filed off.
 
-***PHOTOS TO ADD***
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/Small%20operations.jpg" alt="Operations on small parts" max-height="700px"/>
+</p>
 
 The following two videos detail fitting of the 30mm pin through the coupling block. This was done with a hammer, a hydraulic press if available would be a better approach.
 
