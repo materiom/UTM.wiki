@@ -1,4 +1,4 @@
-Note for elsewhere in manual: ball spring rail nuts are used throughout in this instrument and are herein referred to as "rail nuts"... other version can be used etc.
+Note for elsewhere in manual: ball spring rail nuts are used throughout in this instrument and are herein referred to as "rail nuts". They have two advantages over basic rail nuts: the sprung ball bearings prevent them falling down a inclined rail slot, and they can be "rolled in" to a slot, rather than necessitating sliding into the slot from a rail end. On the other hand, basic nuts are slightly cheaper and more robust and can certainly be used in place of ball spring nuts. However, the required times to add them to a rail section will need to be identified, and they are not suitable for vertical rails on the fully-assembled instrument where features may be detached and reattached (e.g. guard panels, etc).
 
 Note: Assembly of parts for CAD models has been conducted using the "A2plus" workbench in FreeCAD. If you wish to modify, inspect or animate the CAD models, this package is not installed by default and will need adding. 
 
@@ -6,9 +6,9 @@ Note: Assembly of parts for CAD models has been conducted using the "A2plus" wor
 
 Fasteners required for this stage:
 - 4x M5x25mm cap head screw
-- 6x M6x25mm cap head screw
+- 8x M6x25mm cap head screw
 - 4x M5 washer
-- 2x M6 washer
+- 6x M6 washer
 - 4x M5 rail nut
 
 ## Step 1
@@ -51,6 +51,12 @@ Note that the front/back feet section and left/right feet section interlock in u
 # Assembly of aluminium rail frame for instrument
 
 Fasteners required for this stage:
+- 69x M5x10mm cap head screw
+- 71x M5 rail nuts
+- 2x M5x10mm countersunk head hex socket screws
+- 4x M6x25mm cap head screw
+- 2x T "drop in" M5 25mm bolt
+- 2x M5 wing nut with lobes reduced in size
 
 Note that the aluminium rail frame should be initially assembled with fasteners loosely tightened up, before fully seating and aligning parts once fully assembled and tightening all fasteners.
 
@@ -83,7 +89,7 @@ Using 8x M5x10mm cap head screws and 8x M5 rail nuts, attach two 610mm aluminium
 </p>
 
 ## Step 5
-Using 2x M5x10mm cap head screws, 2x M5x10mm countersunk head screws and 4x M5 rail nuts, attach two 610mm aluminium rails onto the "U bracket without cable notch" (part xxx) as shown below.
+Using 2x M5x10mm cap head screws, 2x M5x10mm countersunk head hex socket screws and 4x M5 rail nuts, attach two 610mm aluminium rails onto the "U bracket without cable notch" (part xxx) as shown below.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%205.png" alt="Aluminium rail frame assembly step 5" max-height="700px"/>
