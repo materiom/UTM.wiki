@@ -90,7 +90,8 @@ Using 2x M5x10mm cap head screws, 2x M5x10mm countersunk head screws and 4x M5 r
 </p>
 
 ## Step 6
-Using 4x M5x10mm cap head screws and 4x M5 rail nuts, attach two 610mm aluminium rails onto the "U bracket with cable notch" (part xxx) as shown below. Then, using a further 4x M5x10mm cap head screws and 4x M5 rail nuts, attach the two "2040" right angle aluminium brackets to the opposite side of the rails.
+Using 4x M5x10mm cap head screws and 4x M5 rail nuts, attach two 610mm aluminium rails onto the "U bracket with cable notch" (part xxx) as shown below. 
+As described earlier in the guide, all four of the "2040" right angle brackets should have had their holes drilled out to 5mm.  Using a further 4x M5x10mm cap head screws and 4x M5 rail nuts, attach the two "2040" right angle aluminium brackets that have not had notches cut in their webs to the opposite side of the rails.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%206.png" alt="Aluminium rail frame assembly step 6" max-height="700px"/>
@@ -125,9 +126,7 @@ Using 4x M5x10mm cap screws and 4x M5 rail nuts, attach the assembly from step 6
 </p>
 
 ## Step 11
-Take the 2x hidden right angle brackets previously modified in the part preparation videos, which had sawn off sections of M5x25mm screws glued into them. Take 2x M5 wing nuts, and if the wings have a width greater than 19mm, file/saw them to this limit (required such that the nuts can be rotated with future enclosure panels against the 20mm wide aluminium rails). This same size reduction can be performed on other wing nuts at this point, as all but four of the wing nuts will require this.
-
-Slide the brackets into the ends of the 612mm aluminium rail, and lightly secure the grub screws to stop them falling out.
+Fit the two remaining "2040" right angle brackets that have had notches cut in their webs to either end of the 612mm aluminium rail as shown below, using 4x M5x10mm cap screws and 4x M5 rail nuts. Where the notches on the brackets have been made, fit a "drop in" M5 25mm bolt and a M5 wing nut with the lobes shortened (also as previously described).
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%2011.png" alt="Aluminium rail frame assembly step 11" max-height="700px"/>
@@ -135,21 +134,15 @@ Slide the brackets into the ends of the 612mm aluminium rail, and lightly secure
 
 ## Step 12
 
-Attach the assembly from step 11 to the assembly from step 10, slotting the hidden right angle brackets into the two upright 610mm sections. This rail carries the imaging camera(s). A decision should be made at this point whether this rail will be on the right of the instrument as shown, with samples most readily accessed from the left side of the instrument or vice versa, with this rail instead located on the left side of the instrument. 
+Attach the assembly from step 11 to the assembly from step 10. If the right angle brackets are affixed loosely onto the 612mm rail and the wing nuts loose / drop in T bolts aligned with the vertical rail slots, the brackets can be slid slightly inwards on the rail to overcome any alignment pegs and the entire assembly "dropped in" between the 610mm vertical rails, before moving the right angle brackets to the rail end positions and tightening the 4x M5 cap screws. The T bolts can then be rotated by a quarter turn, to make the wing nuts functional.
 
-These "hidden" brackets were the most direct way to allow a wing nut to be used on this rail for tool-free rail height (camera distance) adjustment, but if this rail needs to be flipped to the opposite side of the instrument, it can only be extracted by slotting off the bottom of the rails in the same way it was just attached, which will require a number of screws to be loosened and the frame "lifted up" in the future.
+This rail ultimately carries the imaging camera(s), and the wing nuts allow tool-free rail height (camera distance) adjustment. The rail is shown attached to the right side of the instrument as shown below, however it may be transferred by the "drop in" method above to be located on the opposite side of the instrument. The cameras will also feature limited length and delicate interconnect cables to the as of yet undetermined final location of the raspberry pi controller, and should be situated on the side opposite to which sample access will be typically performed via and/or the side of the instrument equipped with fixed enclosure panels, if only one set of instrument doors are used.
 
-Not only will this rail with cameras be present, but the cameras will be attached by somewhat delicate and limited length flexible cables with an as-yet undeterimined run path to the raspberry pi which are best avoided by users. Furthermore, 
-
-
-
-
-
-
-##### Revision of brackets used to hold camera rail in place
-##### May need more microswitch brackets if doors on both sides.
-
+Note that this has been revised from "hidden" brackets which were used in the prototype build which permitted ready clearance for wing nuts but in hindsight would have not been easily removeable once the aluminium rail frame was attached to the instrument superstructure. 
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%2012.png" alt="Aluminium rail frame assembly step 12" max-height="700px"/>
 </p>
+
+
+##### May need more microswitch brackets if doors on both sides.
