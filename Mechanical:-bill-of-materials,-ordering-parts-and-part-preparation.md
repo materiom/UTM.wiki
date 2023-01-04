@@ -309,7 +309,7 @@ This final video details alternative (improved) ways which the 30mm drill bit co
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/AEEbqDg1JNM/hqdefault.jpg)](http://www.youtube.com/watch?v=AEEbqDg1JNM)
 
-A few smaller tasks are now performed, before major work on preparing the central box tube starts. The first video below details a few minor operations on fittings sourced for the aluminium rail:
+A few smaller tasks are now performed, before major work on preparing the central box tube starts. The first video below details a few minor operations on fittings sourced for the aluminium rail. As shown in step 11 of the aluminium frame assembly later, these threaded holes will be used with threaded studs fitted. Saw threaded sections from e.g. 2x M5x25mm cap screws of lengths of about 15mm, clean the tapped holes just produced with solvent, and glue these studs in place with e.g. superglue. Leave to set.
 
 [![Link to video on Youtube](http://i3.ytimg.com/vi/xi1NaU19Ua4/hqdefault.jpg)](http://www.youtube.com/watch?v=xi1NaU19Ua4)
 
