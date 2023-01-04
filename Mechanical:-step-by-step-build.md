@@ -1,30 +1,31 @@
+Note for elsewhere in manual: ball spring rail nuts are used throughout in this instrument and are herein referred to as "rail nuts"... other version can be used etc.
+
 Note: Assembly of parts for CAD models has been conducted using the "A2plus" workbench in FreeCAD. If you wish to modify, inspect or animate the CAD models, this package is not installed by default and will need adding. 
 
 # Assembly of feet for instrument
 
-Fasteners required for this step:
+Fasteners required for this stage:
 - 4x M5x25mm cap head screw
 - 6x M6x25mm cap head screw
 - 4x M5 washer
 - 2x M6 washer
-- 4x M5 ball spring rail nut
+- 4x M5 rail nut
 
 ## Step 1
-Saw 4x M5x25mm cap head screw to a threaded portion length of about 18mm. Using one of these along with a M5 washer and a M5 ball spring rail nut, attach a F1615-PE4 rubber foot to a 116mm long aluminium rail section which has had M6 threads tapped in both ends. Positioning the foot in the middle of the rail. Repeat this to produce two rails with attached feet.
+Saw 4x M5x25mm cap head screws to a threaded portion length of about 18mm. Using one of these along with a M5 washer and a M5 rail nut, attach a F1615-PE4 rubber foot to a 116mm long aluminium rail section which has had M6 threads tapped in both ends. Positioning the foot in the middle of the rail. Repeat this to produce two rails with attached feet.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/feet%20-%20supporting%20models/Assembly%20step%201.png" alt="Feet assembly step 1" max-height="700px"/>
 </p>
 
 ## Step 2
-Perform the same operation as step one to produce two further rails with attached feet, except using the ~50mm long aluminium rail sections that feature a M6 tapped thread in one end only.
+Using the two remaining sawn screws, perform the same operation as step one to produce two further rails with attached feet, except using the ~50mm long aluminium rail sections that feature a M6 tapped thread in one end only.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/feet%20-%20supporting%20models/Assembly%20step%202.png" alt="Feet assembly step 2" max-height="700px"/>
 </p>
 
 ## Step 3
-
 Attach the pair of "front back feet plates" together (part ????) using a further 116mm aluminium rail featuring M6 tapped ends and 2x M6x25mm cap screws. 
 
 <p align="center">
@@ -32,7 +33,6 @@ Attach the pair of "front back feet plates" together (part ????) using a further
 </p>
 
 ## Step 4
-
 Attach the two 116mm rails just assembled with feet to the front and rear slotted holes, using 4x M6x25mm cap screws with M6 washers under the cap head faces.
 
 <p align="center">
@@ -40,41 +40,57 @@ Attach the two 116mm rails just assembled with feet to the front and rear slotte
 </p>
 
 ## Step 5
+Attach the two 50mm rails just assembled with feet to the left and right side slotted holes of the "left right feet plate" as shown below, again using M6x25mm cap screws with M6 washers.
 
-Attach the two 50mm rails just assembled with feet to the left and right side slotted holes of the "left right feet plate", again using M6x25mm cap screws with M6 washers.
-
-The front/back feet section and left/right feet section interlock in use, as shown in the image.
+Note that the front/back feet section and left/right feet section interlock in use, as shown in the image. When the feet are in use on the instrument, the instrument weight is supported by four steel feet, with the rubber feet being adjusted using their respective slots to counter any wobble from floor unevenness and ensure instrument stability. If the instrument is moved, they should be adjusted up off the floor before doing so.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/feet%20-%20supporting%20models/Assembly%20step%205.png" alt="Feet assembly step 5" max-height="700px"/>
 </p>
 
-# Assembly of aluminium rail frame
+# Assembly of aluminium rail frame for instrument
 
-Fasteners required for this step:
+Fasteners required for this stage:
+
+Note that the aluminium rail frame should be initially assembled with fasteners loosely tightened up, before fully seating and aligning parts once fully assembled and tightening all fasteners.
 
 ## Step 1
-
+Using 2x M5x10mm cap head screws and 2x M5 rail nuts, attach a 116mm aluminium rail onto each of the 2x "U brackets without rail end holes" (part xxx) as shown below.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%201.png" alt="Aluminium rail frame assembly step 1" max-height="700px"/>
 </p>
 
+## Step 2
+Perform a similar operation with the "middle H bracket" (part xxx) as shown below. The three 116mm rails just installed, and a fourth one to be installed in the instrument superstructure later, serve to solely provide additional recessed slots for "slotted in" guard panels. 
+
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%202.png" alt="Aluminium rail frame assembly step 2" max-height="700px"/>
 </p>
+
+## Step 3
+Assemble the three assemblies just prepared onto 2x 1550mm aluminium rail sections as shown below, using a further 14x M5x10mm cap head screws and 14x M5 rail nuts. The location of the central "H" section will be set later.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%203.png" alt="Aluminium rail frame assembly step 3" max-height="700px"/>
 </p>
 
+## Step 4
+Using 8x M5x10mm cap head screws and 8x M5 rail nuts, attach two 610mm aluminium rails onto each of the 2x "U brackets with rail end holes" (part xxx) as shown below. The rail offsets can be adjusted later before tightening.
+
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%204.png" alt="Aluminium rail frame assembly step 4" max-height="700px"/>
 </p>
 
+## Step 5
+Using 2x M5x10mm cap head screws, 2x M5x10mm countersunk head screws and 4x M5 rail nuts, attach two 610mm aluminium rails onto the "U bracket without cable notch" (part xxx) as shown below.
+
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%205.png" alt="Aluminium rail frame assembly step 5" max-height="700px"/>
 </p>
+
+## Step 6
+Using 4x M5x10mm cap head screws and 4x M5 rail nuts, attach two 610mm aluminium rails onto the "U bracket with cable notch" (part xxx) as shown below. Then, using a further 4x M5x10mm cap head screws and 4x M5 rail nuts, attach the two "2040" right angle aluminium brackets to the opposite side of the rails.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%206.png" alt="Aluminium rail frame assembly step 6" max-height="700px"/>
