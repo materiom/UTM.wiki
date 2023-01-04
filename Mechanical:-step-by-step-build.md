@@ -113,24 +113,42 @@ Using 16x M5x10mm cap screws and 16x M5 rail nuts, attach the four "right angle 
 ## Step 9
 Using the two "T brackets" (part xxx), 8x M5x10mm cap screws and 8x M5 rail nuts, use these to attach the assembly from step 5 to the assembly from the last step. Note the orientation of the two currently unoccupied holes on the T brackets relative to the assembly from step 5, with the U bracket being situated towards these holes.
 
-## Step 10
-Using 4x M5x10mm cap screws and 4x M5 rail nuts, attach the assembly from step 6 onto the assembly from the previous step as shown below.
-
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%209.png" alt="Aluminium rail frame assembly step 9" max-height="700px"/>
 </p>
 
-## Step 11
-
-
+## Step 10
+Using 4x M5x10mm cap screws and 4x M5 rail nuts, attach the assembly from step 6 onto the assembly from the previous step as shown below.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%2010.png" alt="Aluminium rail frame assembly step 10" max-height="700px"/>
 </p>
 
+## Step 11
+Take the 2x hidden right angle brackets previously modified in the part preparation videos, which had sawn off sections of M5x25mm screws glued into them. Take 2x M5 wing nuts, and if the wings have a width greater than 19mm, file/saw them to this limit (required such that the nuts can be rotated with future enclosure panels against the 20mm wide aluminium rails). This same size reduction can be performed on other wing nuts at this point, as all but four of the wing nuts will require this.
+
+Slide the brackets into the ends of the 612mm aluminium rail, and lightly secure the grub screws to stop them falling out.
+
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%2011.png" alt="Aluminium rail frame assembly step 11" max-height="700px"/>
 </p>
+
+## Step 12
+
+Attach the assembly from step 11 to the assembly from step 10, slotting the hidden right angle brackets into the two upright 610mm sections. This rail carries the imaging camera(s). A decision should be made at this point whether this rail will be on the right of the instrument as shown, with samples most readily accessed from the left side of the instrument or vice versa, with this rail instead located on the left side of the instrument. 
+
+These "hidden" brackets were the most direct way to allow a wing nut to be used on this rail for tool-free rail height (camera distance) adjustment, but if this rail needs to be flipped to the opposite side of the instrument, it can only be extracted by slotting off the bottom of the rails in the same way it was just attached, which will require a number of screws to be loosened and the frame "lifted up" in the future.
+
+Not only will this rail with cameras be present, but the cameras will be attached by somewhat delicate and limited length flexible cables with an as-yet undeterimined run path to the raspberry pi which are best avoided by users. Furthermore, 
+
+
+
+
+
+
+##### Revision of brackets used to hold camera rail in place
+##### May need more microswitch brackets if doors on both sides.
+
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%2012.png" alt="Aluminium rail frame assembly step 12" max-height="700px"/>
