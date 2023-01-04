@@ -96,17 +96,33 @@ Using 4x M5x10mm cap head screws and 4x M5 rail nuts, attach two 610mm aluminium
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%206.png" alt="Aluminium rail frame assembly step 6" max-height="700px"/>
 </p>
 
+## Step 7
+Attach the two assemblies from step 4 onto the ends of the assembly from step 3 as shown below, using 4x M6x25mm screws screwed into the tapped ends of the 1550mm aluminium rails and 2x M5x10mm cap screws and 2x M5 rail nuts to connect to the 116mm rails now embedded in the corners.
+
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%207.png" alt="Aluminium rail frame assembly step 7" max-height="700px"/>
 </p>
+
+## Step 8
+Using 16x M5x10mm cap screws and 16x M5 rail nuts, attach the four "right angle brackets" (part xxx) to the four corners of the frame (one corner being shown below. The brackets are symmetric with no specific rotational/mirrored orientation.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%208.png" alt="Aluminium rail frame assembly step 8" max-height="700px"/>
 </p>
 
+## Step 9
+Using the two "T brackets" (part xxx), 8x M5x10mm cap screws and 8x M5 rail nuts, use these to attach the assembly from step 5 to the assembly from the last step. Note the orientation of the two currently unoccupied holes on the T brackets relative to the assembly from step 5, with the U bracket being situated towards these holes.
+
+## Step 10
+Using 4x M5x10mm cap screws and 4x M5 rail nuts, attach the assembly from step 6 onto the assembly from the previous step as shown below.
+
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%209.png" alt="Aluminium rail frame assembly step 9" max-height="700px"/>
 </p>
+
+## Step 11
+
+
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%2010.png" alt="Aluminium rail frame assembly step 10" max-height="700px"/>
