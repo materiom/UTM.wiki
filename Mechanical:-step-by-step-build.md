@@ -55,3 +55,51 @@ Fasteners required for this step:
 
 ## Step 1
 
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%201.png" alt="Aluminium rail frame assembly step 1" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%202.png" alt="Aluminium rail frame assembly step 2" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%203.png" alt="Aluminium rail frame assembly step 3" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%204.png" alt="Aluminium rail frame assembly step 4" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%205.png" alt="Aluminium rail frame assembly step 5" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%206.png" alt="Aluminium rail frame assembly step 6" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%207.png" alt="Aluminium rail frame assembly step 7" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%208.png" alt="Aluminium rail frame assembly step 8" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%209.png" alt="Aluminium rail frame assembly step 9" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%2010.png" alt="Aluminium rail frame assembly step 10" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%2011.png" alt="Aluminium rail frame assembly step 11" max-height="700px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%2012.png" alt="Aluminium rail frame assembly step 12" max-height="700px"/>
+</p>
