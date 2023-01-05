@@ -144,11 +144,15 @@ Attach the assembly from step 11 to the assembly from step 10. If the right angl
 
 This rail ultimately carries the imaging camera(s), and the wing nuts allow tool-free rail height (camera distance) adjustment. The rail is shown attached to the right side of the instrument as shown below, however it may be transferred by the "drop in" method above to be located on the opposite side of the instrument. The cameras will also feature limited length and delicate interconnect cables to the as of yet undetermined final location of the raspberry pi controller, and should be situated on the side opposite to which sample access will be typically performed via and/or the side of the instrument equipped with fixed enclosure panels, if only one set of instrument doors are used.
 
-Note that this has been revised from "hidden" brackets which were used in the prototype build which permitted ready clearance for wing nuts but in hindsight would have not been easily removeable once the aluminium rail frame was attached to the instrument superstructure. 
+Note that this has been revised from "hidden" brackets which were used in the prototype build which permitted ready clearance for wing nuts but in hindsight would have not been easily removeable once the aluminium rail frame was attached to the instrument superstructure.
+
+As shown, this rail serves to space the upright sections to which it attaches from the end upright rails by 612mm. There is no such rail for the other centrally located upright section - this should be located at ??? as shown from the opposite end upright rails.
 
 <p align="center">
 <img src="https://github.com/materiom/UTM/blob/main/cad/mechanical/aluminium%20rail%20frame%20-%20supporting%20models/Assembly%20step%2012.png" alt="Aluminium rail frame assembly step 12" max-height="700px"/>
 </p>
 
+## Step 13
+All rails and joints should now be adjusted to mate/seat properly and fasteners tightened accordingly.
 
 ##### May need more microswitch brackets if doors on both sides.
