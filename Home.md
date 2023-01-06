@@ -4,7 +4,7 @@ to be written at the end of the project when we have awesome pictures
 
 # Contents
 
-  1. [[Mechanical Hardware|Mechanical]]
+  1. [[1.1. Mechanical: concept overview|1.1. Mechanical: concept overview]]
      1. [[Bill of materials|Mechanical#Bill Of Materials]]
      2. [[CAD files|Mechanical#CAD]]
      3. [[Assembly Guide|Mechanical#Assembly Guide]]
