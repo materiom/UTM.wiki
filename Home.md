@@ -10,9 +10,9 @@ to be written at the end of the project when we have awesome pictures
 
 [[1.3. Mechanical: advanced part preparation (including videos)|1.3. Mechanical: advanced part preparation (including videos)]]
 
-[[1.4a. Mechanical: step by step build instrument feet and aluminium frame|1.4a. Mechanical: step by step build instrument feet and aluminium frame]]
+[[1.4a. Mechanical: step by step build of instrument feet and aluminium frame|1.4a. Mechanical: step by step build of instrument feet and aluminium frame]]
 
-[[1.4b. Mechanical: step by step build instrument superstructure|1.4b. Mechanical: step by step build instrument superstructure]]
+[[1.4b. Mechanical: step by step build of instrument superstructure|1.4b. Mechanical: step by step build of instrument superstructure]]
 
 [[1.5. Mechanical: design specific commercial parts and interdependencies|1.5. Mechanical: design specific commercial parts and interdependencies]]
 
