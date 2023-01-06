@@ -4,11 +4,17 @@ to be written at the end of the project when we have awesome pictures
 
 # Contents
 
-  1. [[1.1. Mechanical: concept overview|1.1. Mechanical: concept overview]]
-     1. [[Bill of materials|Mechanical#Bill Of Materials]]
-     2. [[CAD files|Mechanical#CAD]]
-     3. [[Assembly Guide|Mechanical#Assembly Guide]]
-     4. [[Verification Guide|Mechanical#Verification Guide]]
+[[1.1. Mechanical: concept overview|1.1. Mechanical: concept overview]]
+[[1.2. Mechanical: bill of materials, ordering parts and basic part preparation|1.2. Mechanical: bill of materials, ordering parts and basic part preparation]]
+[[1.3. Mechanical: advanced part preparation (including videos)|1.3. Mechanical: advanced part preparation (including videos)]]
+[[1.4a. Mechanical: step by step build instrument feet and aluminium frame|1.4a. Mechanical: step by step build instrument feet and aluminium frame]]
+[[1.4b. Mechanical: step by step build instrument superstructure|1.4b. Mechanical: step by step build instrument superstructure]]
+[[1.5. Mechanical: design specific commercial parts and interdependencies|1.5. Mechanical: design specific commercial parts and interdependencies]]
+[[1.6. Mechanical: FEA analysis notes|1.6. Mechanical: FEA analysis notes]]
+[[1.7. Mechanical: work in progress notes on changeover between compression and tensile testing|1.7. Mechanical: work in progress notes on changeover between compression and tensile testing]]
+
+
+
   2. [[Electronics Hardware|Electronics]]
      1. [[Bill of materials|Electronics#Bill Of Materials]]
      2. [[CAD files|Electronics#Schematics]]
