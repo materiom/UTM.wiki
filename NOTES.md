@@ -35,3 +35,15 @@ Need:
 Photos of dial test indicator, photos of parallels set. Grease nipple dimensions. Photo of linear scale fitted. 
 
 Interlock cables and actuator cable to do. tidy up clamps
+
+
+
+
+gas strut proximity - hole shift on frame/couping plate for v2, washers/loctite/bracket twist for materiom
+Tweak coupling plate length due to top end compression hole proximity
+Protocol to always loosen gas struts on range pin change, use of hammer/drift
+
+Hole drill out - 30mm long coach bolts
+
+Bens arduino code has some differences
+I2C bytes recieved not making much sense at the moment
