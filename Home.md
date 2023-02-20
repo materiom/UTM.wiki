@@ -1,6 +1,12 @@
-# Overview
+<h1 align="center">Materiom - Universal Testing Machine</h1>
+<div align="center">
+<div>
+<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/mechanical%20part%20prep/UTM_Overview_Photo.JPG" width="300" />
+</div>
+<p style="color:#888">V1 of the Materiom Universal Testing Machine (needs a nicer photo for launch)</p>
+</div>
 
-to be written at the end of the project when we have awesome pictures
+# UTM
 
 # Contents
 
