@@ -1,6 +1,6 @@
 # Overview 
 
-The control system is split into two distinct parts, the backend control system (Python and Arduino) and the frontend graphical user interface (GUI or just UI) (Electron/Nodejs). Both the back and front ends are further split into different modules. This 'separation of concerns' is to enable different sections of the software to be upgraded in the furture without affecting the overall functionality or requiring the whole code base to be refactored.
+The control system is split into two distinct parts, the backend control system (Python and Arduino) and the frontend graphical user interface (GUI or just UI) (Electron/Nodejs). Both the back and front ends are further split into different modules. This 'separation of concerns' is to enable different sections of the software to be upgraded in the future without affecting core machine functionality or requiring the whole code base to be refactored.
 
 ## Software Installation
 
