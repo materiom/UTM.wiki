@@ -5,10 +5,17 @@ The control system is split into two distinct parts, the backend control system 
 ## Software Installation
 
 Please refer to these two sections to install all the Python and Node.js libraries required for the UTM
-  1. [UTM Infrastructure - Database](https://github.com/materiom/UTM/wiki/Control-System/#control-system-v1---db)
+  1. [UTM Infrastructure - Database](https://github.com/materiom/UTM/wiki/Control-System/#utm-infrastructure---database)
   2. [Control System - Python](https://github.com/materiom/UTM/wiki/Control-System/#control-system-v1---python)
   3. [Control System - Arduino](https://github.com/materiom/UTM/wiki/Control-System/#control-system-v1---arduino)
   4. [GUI Installation](https://github.com/materiom/UTM/wiki/Graphical-User-Interface#gui-installation)
+
+
+# UTM Infrastructure - Database
+## MongoDB as the UTM database
+## Installing MongoDB on Raspberry Pi 4B - 64 bit
+
+After lots of time spent upgrading the UTM front and backend software to support a proper NoSQL database it was discovered that MongoDB doesn't officially support RPi4 running Raspbian. However, some nice people have managed to cross-compile binaries of MongoDB v6 and host them on [here](https://andyfelong.com/2021/08/mongodb-4-4-under-raspberry-pi-os-64-bit-raspbian64/)
 
 
 # Control system (v1) Raspberry Pi - Python
