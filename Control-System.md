@@ -15,7 +15,9 @@ Please refer to these two sections to install all the Python and Node.js librari
 ## MongoDB as the UTM database
 ## Installing MongoDB on Raspberry Pi 4B - 64 bit
 
-After lots of time spent upgrading the UTM front and backend software to support a proper NoSQL database it was discovered that MongoDB doesn't officially support RPi4 running Raspbian. However, some nice people have managed to cross-compile binaries of MongoDB v6 and host them on [here](https://andyfelong.com/2021/08/mongodb-4-4-under-raspberry-pi-os-64-bit-raspbian64/)
+After lots of time spent upgrading the UTM front and backend software to support a proper NoSQL database it was discovered that MongoDB doesn't officially support RPi4 running Raspbian. However, some nice people have managed to cross-compile binaries of MongoDB v4.4 and v5.0 and host them on [here](https://andyfelong.com/2021/08/mongodb-4-4-under-raspberry-pi-os-64-bit-raspbian64/).
+
+The Materiom UTM uses MongoDB v5.0.5 - the binaries and installation instructions can be found [here](https://andyfelong.com/2021/08/mongodb-4-4-under-raspberry-pi-os-64-bit-raspbian64/).
 
 
 # Control system (v1) Raspberry Pi - Python
