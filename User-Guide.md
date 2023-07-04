@@ -6,25 +6,27 @@ The UTM installation files comes with a basic configuration file loaded into the
 
 
 ### Controller
-  - Script `controller.py`
+  - Script `./src/python/controller.py`
   - Config `config.controller`
 
 
 ### Load Cell
-  - Script `load_cell.py`
+  - Script `./src/python/load_cell.py`
   - Config `config.load_cell`
 
 
 ### Digital Extensometer
-  - Script `digital_extensometer.py`
+  - Script `./src/python/digital_extensometer.py`
   - Config `config.digital_extensometer`
 
 
-### Video Extensometer (optional)
-
+### Video Extensometer (optional and experimental)
+  - Script `./src/python/camera.py`
+  - Config - not defined
 
 ### Data Logger
-
+  - Script `./src/python/data_logger.py`
+  - Config `config.logger`
 
 
 
