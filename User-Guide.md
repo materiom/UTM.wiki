@@ -1,18 +1,23 @@
 # UTM configuration
 
-The UTM installation files comes with a basic configuration file to get started with the UTM. This is found in `/config/default.db`. If the configuration is altered in the GUI, a new `user.db` configuration will be created. The UTM will prefer the `user.db` configuration at all times over the `default.db`
-
+The UTM installation files comes with a basic configuration file loaded into the database. The configuration is edited via the `Settings` tab on the front panel. The configuration JSON data is also stored in the `configs` collection of the `utm` database of MongoDB and can be edited freely using the `mongo` command line tool. If any changes are not automatically picked up by the UTM software it should be closed and opened again to ensure that both the Node.js and Python subsystems are reading the correct configuration.
 
 ## Modules
 
 
 ### Controller
+  - Script `controller.py`
+  - Config `config.controller`
 
 
 ### Load Cell
+  - Script `load_cell.py`
+  - Config `config.load_cell`
 
 
 ### Digital Extensometer
+  - Script `digital_extensometer.py`
+  - Config `config.digital_extensometer`
 
 
 ### Video Extensometer (optional)
