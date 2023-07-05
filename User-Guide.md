@@ -36,9 +36,21 @@ There are 3 key requirements that need to be fulfilled before a test can be cond
   - Define a `Sample` ID
     - This is a human-readable identification for the physical sample that you are testing.
     - It helps to write detailed information about the sample in this ID rather than using _Sample-01_, _Sample-02_ etc.. However, the `Method` and `Material` are both linked to the `Test` and `Sample` so it is not necessary to be overly complex i.e. _butyl_rubber_tensile_004_10mms_30mm_
-
-  - Measure the `Sample` geometry and enter the required measurements in the correct input boxes
-  - Once the required `Sample` information is correct the box will glow green and you can continue 
+    - The `Sample` ID is a searchable field in the `Results` page once the `Test` has been completed.
+  - Define the `Material`
+     - Please see the next section on [Materials](#materials) to learn how to use the materials database to define a material and add it to the `Sample`. Once a material has been entered into the materials database it is easy to link it to each `Sample` for future tests. 
+  - `Sample` gauge `Cross Section` and measurements.
+    - `Rectangular`
+      - A simple, flat gauge length with a rectangular cross-section. Define the gauge length, width (side-to-side) and thickness (front-to-back) as shown in the front panel helper image.
+      - You should measure each of the width and thickness at three different locations along its length and take the average of the measurements.
+      - Once all the measurements are entered the cross sectional area will be automatically calculated
+    - `Circular`
+      - A constant circular cross section along the entire length of the sample. Define the gauge length and diameter.
+      - You should measure each of the diameter at three different locations and rotations along its length and take the average of the measurements.
+      - Once all the measurements are entered the cross sectional area will be automatically calculated
+    - `Complex`
+      - If your sample has a non-uniform cross-section then it is possible to manually enter the cross sectional area instead of individual measurements. 
+  - Once the required `Sample` information is correct the surrounding border will change to green and you can continue to the next step 
 
 ## Materials
   The UTM has its own materials database, which can be accessed via the `Materials` tab at the top of the front panel 
