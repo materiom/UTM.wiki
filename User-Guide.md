@@ -1,26 +1,27 @@
 # Mechanical Testing on the UTM
 There are 3 key requirements that need to be fulfilled before a test can be conducted
-  1. Define a test `Method`
+  1. Define and load a test `Method`
   2. Create a `Sample` to be tested
   3. Define the `Material` that the sample is made from 
   
-
   - SCREENSHOT OF THE FRONT PANEL WITH AREAS LABELLED 
 
 
 ## Define a test `Method`
 
 ### Creating a new `Method`
-  - The UTM GUI allows a user to define a brand new `Method` from scratch
+  - The UTM `Front Panel` allows a user to define a brand new `Method` from scratch
     - New `Method` SCREENSHOT
     
-  - Once a new `Method` has been defined in the front panel it can be saved to the database for reuse in other tests
+  - Once a new `Method` has been defined in the front panel it can be saved to the `Method Library` for reuse in other tests
 
-### Importing an existing `Method` into the database from a file
-  - Import a UTM Method file into the database so that it can be used for a test on a different machine
-    - Import a `Method` file into the `Method Loader`
+### Importing an existing `Method` into the `Method Library` from a `Method` file
 
-
+  - Open the `Method Library` modal window by clicking on the `Load From Library` button in the `Method` box - SCREENSHOT required
+  - Click on the `Import` button in the `Method Library` window.   
+  - Find the open the UTM `Method` file that you wish to import using the file dialog that opened.
+  - The file will be then be read into the `Method Library` so that it can used in a `Test`
+   
 ### Exported a UTM `Method` file
   - Methods installed on the UTM can be exported to a JSON file so that it can be used with other UTM machines. By doing this you can share test recipes to replicate functionality and communicate exact test methods with other UTM users around the world. 
  
