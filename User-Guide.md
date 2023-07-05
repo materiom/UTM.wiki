@@ -53,7 +53,12 @@ The instructions in this section assume that the UTM has already been setup corr
 
 Once the test `Method`, `Sample` and `Material` are all properly defined and loaded into the front panel all the boxes on the left hand side of the screen will be bordered with a green outline and a green tick will show in each box title. The `Start Test` button at the top of the front panel will be also be enabled. Pressing the `Start Test` button will enable the machine motor and start the test procedure according to the test `Method`. There is a short delay of 1-2 seconds before the motor will begin to move and the test will commence. This this stage the `Start Test` button will change to a red `Stop Test` button. If the `Stop Test` button is pressed the test will be immediately stopped and the machine disabled. The test method and sample information will remain loaded so that the test can be repeated if necessary. Please take note of whether the sample grips have moved and whether this initial displacement may affect your test results. It it possible to slowly move the grips back to the starting position by using the `JOG` functionality in the [manual controls](#machine-manual-control)  
 
-During the test, live data for force vs displacement and stress vs strain will be plotted in the plot window of the front panel. 
+
+### During the `Test`
+
+During the test, live data for force vs displacement and stress vs strain will be plotted in the plot window of the front panel. These plots can be toggled using the tabs at the top of the plots.
+
+It is also possible to change some basic plot settings.
 
 ### End test
 
@@ -91,6 +96,7 @@ The UTM installation files comes with a basic configuration file loaded into the
 ### Load Cell
   - Script `./src/python/load_cell.py`
   - Config `config.load_cell`
+  - Calibration process
 
 
 ### Digital Extensometer
@@ -113,15 +119,13 @@ The UTM installation files comes with a basic configuration file loaded into the
 
 
   - Enable/disable the machine
-  - Move the actuator/grips
-  - Move the actuator to a known position
+  - Move the actuator/grips - `JOG` function
+  - Change `JOG` speed
+  - <strike>Move the actuator to a known position</strike>
   - Turn the LED Panels on/off and change brightness
 
 
 
+## Logs and Alarms
 
-
-
-
-
-# Logs and Alarms
+When the UTM is booted up, numerous Python scripts that control subsystems all generate log data. If any function creates and error then it will also be logged. Logs and alarm messages can be viewed directly in the front panel of the UTM by clicking on the `Logs` tab at the top of the window. 
