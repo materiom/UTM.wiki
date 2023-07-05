@@ -8,25 +8,35 @@ There are 3 key requirements that need to be fulfilled before a test can be cond
   - SCREENSHOT OF THE FRONT PANEL WITH AREAS LABELLED 
 
 
-## Define a test Method
+## Define a test `Method`
 
-### Creating a new method
-  - The UTM GUI allows a user to define a brand new `Method` from scratch.
+### Creating a new `Method`
+  - The UTM GUI allows a user to define a brand new `Method` from scratch
+    - New `Method` SCREENSHOT
+    
   - Once a new `Method` has been defined in the front panel it can be saved to the database for reuse in other tests
 
 ### Importing an existing `Method` into the database from a file
   - Import a UTM Method file into the database so that it can be used for a test on a different machine
+    - Import a `Method` file into the `Method Loader`
+
 
 ### Exported a UTM `Method` file
+  - Methods installed on the UTM can be exported to a JSON file so that it can be used with other UTM machines. By doing this you can share test recipes to replicate functionality and communicate exact test methods with other UTM users around the world. 
  
 
 ## Load the `Method` into the current UTM test program
-
-
+  - Open the `Method Loader` modal window
+  - Find the `Method` you want to use
+  - Click on the `Load` button on the left hand side of the chosen `Method` in the table
+  - Return to the `Front Panel` to check that the `Method` has been loaded.
 
 
 ## Samples
-  - Define a `Sample` type
+  - Define a `Sample` ID
+    - This is a human-readable identification for the physical sample that you are testing.
+    - It helps to write detailed information about the sample in this ID rather than using _Sample-01_, _Sample-02_ etc.. However, the `Method` and `Material` are both linked to the `Test` and `Sample` so it is not necessary to be overly complex i.e. _butyl_rubber_tensile_004_10mms_30mm_
+
   - Measure the `Sample` geometry and enter the required measurements in the correct input boxes
   - Once the required `Sample` information is correct the box will glow green and you can continue 
 
