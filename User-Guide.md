@@ -22,10 +22,9 @@ There are 3 key requirements that need to be fulfilled before a test can be cond
   - Find the open the UTM `Method` file that you wish to import using the file dialog that opened.
   - The file will be then be read into the `Method Library` so that it can used in a `Test`
    
-### Exported a UTM `Method` file
+### Exporting a UTM `Method` file
   - Methods installed on the UTM can be exported to a JSON file so that it can be used with other UTM machines. By doing this you can share test recipes to replicate functionality and communicate exact test methods with other UTM users around the world. 
  
-
 ## Load the `Method` into the current UTM test program
   - Open the `Method Loader` modal window
   - Find the `Method` you want to use
@@ -35,7 +34,7 @@ There are 3 key requirements that need to be fulfilled before a test can be cond
 
 ## Samples
   - Define a `Sample` ID
-    - This is a human-readable identification for the physical sample that you are testing.
+    - This is a human-readable identification for the physical sample that you are testing. A unique ID is generated for each `Test` just before it is run but a sample ID helps users visually identify tests when viewing the results. You may have already designated each `Sample` with an ID when they were made.
     - It helps to write detailed information about the sample in this ID rather than using _Sample-01_, _Sample-02_ etc.. However, the `Method` and `Material` are both linked to the `Test` and `Sample` so it is not necessary to be overly complex i.e. _butyl_rubber_tensile_004_10mms_30mm_
     - The `Sample` ID is a searchable field in the `Results` page once the `Test` has been completed.
   - Define the `Material`
