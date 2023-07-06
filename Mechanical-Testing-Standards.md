@@ -3,10 +3,9 @@
 
   - [ASTM E8/E8M](https://www.astm.org/e0008_e0008m-22.html): Standard Test Methods for Tension Testing of Metallic Materials
   - [Zwick Roell - ASTM E8/E8M Webpage](https://www.zwickroell.com/industries/metals/metals-standards/metals-tensile-test-astm-e8/#:~:text=The%20ASTM%20E8%20%2F%20ASTM%20E8M,break%20and%20reduction%20of%20area.)
-  - [ISO 6892-1:2019](https://www.iso.org/contents/data/standard/07/83/78322.html)
-Metallic materials — Tensile testing — Part 1: Method of test at room temperature
+  - [ISO 6892-1:2019 - Metallic materials — Tensile testing — Part 1: Method of test at room temperature](https://www.iso.org/contents/data/standard/07/83/78322.html)
   - [ISO 20032:2013 Method for evaluation of tensile properties of metallic superplastic materials](https://www.iso.org/en/contents/data/standard/06/29/62976.html)
-Metallic materials — Tensile testing — Part 1: Method of test at room temperature](https://www.iso.org/obp/ui/#iso:std:iso:6892:-1:ed-3:v1:en)
+  - [Metallic materials — Tensile testing — Part 1: Method of test at room temperature](https://www.iso.org/obp/ui/#iso:std:iso:6892:-1:ed-3:v1:en)
   - [ASTM D628 - Standard Test Method for Tensile Properties of Plastics (thickness up to 14 mm)](https://www.astm.org/d0638-14.html)
   - [ISO 527-1:2019 Plastics — Determination of tensile properties — Part 1: General principles](https://www.iso.org/en/contents/data/standard/07/58/75824.html)
   - [ISO 527-2:2012 Plastics — Determination of tensile properties — Part 2: Test conditions for moulding and extrusion plastics](https://www.iso.org/en/contents/data/standard/05/60/56046.html)
