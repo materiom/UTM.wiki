@@ -96,11 +96,14 @@ It is also possible to change some basic plot settings.
   - By default the test will end when the stop condition defined in the `Method` has been reached.
   - It is also possible to manually stop the test before the stop condition is triggered by pressing the `Stop Test` button at the top of the front panel on the `Test` tab.
 
+[:warning: SAFETY NOTE :warning:]
+
+At the end of a test the grip positions will remain in the location where they stopped. If the sample has not failed during the test there may be a considerable amount of residual stress pulling on the grips. Check the `Load Rel.` value at the bottom of the front panel to see if the grips are currently under load. If the `Load Rel.` value is not close to 0.00 N then it is suggested that the grips are moved manually back to a position where the `Load Rel.` is reduced as close as possible to 0.00 N. Failure to do this may result in the sample springing out of the grips if they were to be prematurely opened whilst the grips and sample were under load. This is especially true of very elastic samples or specific sample geometries such as springs.
 
 ## Repeating multiple tests per session
   - Once a `Method`, `Sample` and `Material` has been loaded into a test procedure they will remain loaded after the test has finished. Therefore the same `Sample` ID will be applied to the next test if the user does not change it. This is intended to help a user test multiple samples quickly without having to reload all the information for each test
   - Make sure to check the `Sample` ID before conducted a test to make sure that it the correct ID is loaded with the physical sample.
-  - [:warning: SAFETY NOTE :warning:] At the end of a test the grip positions will remain in the location where they stopped. If the sample has not failed during the test there may be a considerable amount of residual stress pulling on the grips. Check the `Load Rel.` value at the bottom of the front panel to see if the grips are currently under load. If the `Load Rel.` value is not close to 0.00 N then it is suggested that the grips are moved manually back to a position where the `Load Rel.` is reduced as close as possible to 0.00 N. Failure to do this may result in the sample springing out of the grips if they were to be prematurely opened whilst the grips and sample were under load. This is especially true of very elastic samples or specific sample geometries such as springs.
+
 
 
 
