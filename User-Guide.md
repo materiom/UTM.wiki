@@ -102,6 +102,10 @@ It is also possible to change some basic plot settings.
 
 ## Export test results to CSV format
 
+  - To export the data from each test, click on the `Export` icon at the right hand side of the selected test in the `Results` table.
+  - By default each exported CSV file is given a default name of `{SampleID}_{TestID}.csv` so that it can be traced back to the original test data. When exporting you can choose a new filename if you wish as the test and sample data are included in the header lines at the top of the exported CSV file.
+  - Each test must be exported manually as there is not currently a batch export option (as of software version V1.0.0)
+  - You can import the test data into a spreadsheet program of your choice (Microsoft Excel, Apple Numbers, Libre Office Calc etc.) in order to view and analyse the raw test data. 
 
 # UTM configuration
 
