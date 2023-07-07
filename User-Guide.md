@@ -1,13 +1,13 @@
 # Mechanical Testing on the UTM
 There are 3 key requirements that need to be fulfilled before a test can be conducted
   1. Define and load a test `Method`
-  2. Create a `Sample` to be tested
-  3. Define the `Material` that the sample is made from 
+  2. Define the `Material` that the sample is made from 
+  3. Create a `Sample` to be tested and link the material to it.
   
   - SCREENSHOT OF THE FRONT PANEL WITH AREAS LABELLED 
 
 
-## Define a test `Method`
+## 1. Defining a test `Method`
 
 ### Creating a new `Method`
   - The UTM `Front Panel` allows a user to define a brand new `Method` from scratch
@@ -32,7 +32,19 @@ There are 3 key requirements that need to be fulfilled before a test can be cond
   - Return to the `Front Panel` to check that the `Method` has been loaded.
 
 
-## Samples
+## 2. Materials
+  The UTM has its own materials library, which can be accessed via the `Materials` tab at the top of the front panel.
+
+  - Choose from the list of existing materials or create a new one.
+  - You can search my material name, group or subgroup or just manually filter by group or subgroup. 
+  - If the sample to be tested is made from a material on `Materiom Commons`, enter the Materiom material ID in the `materiom_id` box. This will enable it to be linked to the `Materiom Commons` if you upload your test data later. If a `materiom_id` is detected on the material a small Materiom Icon will appear next to it in the material library table. 
+  - Load the material into the current test sample by clicking on the `Load` arrow in the materials table beside the material you want to use   
+
+
+
+
+
+## 3. Samples
   - Define a `Sample` ID
     - This is a human-readable identification for the physical sample that you are testing. A unique ID is generated for each `Test` just before it is run but a sample ID helps users visually identify tests when viewing the results. You may have already designated each `Sample` with an ID when they were made.
     - It helps to write detailed information about the sample in this ID rather than using _Sample-01_, _Sample-02_ etc.. However, the `Method` and `Material` are both linked to the `Test` and `Sample` so it is not necessary to be overly complex i.e. _butyl_rubber_tensile_004_10mms_30mm_
@@ -51,9 +63,6 @@ There are 3 key requirements that need to be fulfilled before a test can be cond
     - `Complex`
       - If your sample has a non-uniform cross-section then it is possible to manually enter the cross sectional area instead of individual measurements. 
   - Once the required `Sample` information is correct the surrounding border will change to green and you can continue to the next step 
-
-## Materials
-  The UTM has its own materials database, which can be accessed via the `Materials` tab at the top of the front panel 
 
 
 ## Loading a physical sample into the machine
@@ -82,22 +91,37 @@ During the test, live data for force vs displacement and stress vs strain will b
 
 It is also possible to change some basic plot settings.
 
-### End test
+### End of test
 
-#### Automatic ending a test using a method
+  - By default the test will end when the stop condition defined in the `Method` has been reached.
+  - It is also possible to manually stop the test before the stop condition is triggered by pressing the `Stop Test` button at the top of the front panel on the `Test` tab.
 
 
-#### Manually ending a test
+## Repeating multiple tests per session
+  - Once a `Method`, `Sample` and `Material` has been loaded into a test procedure they will remain loaded after the test has finished. Therefore the same `Sample` ID will be applied to the next test if the user does not change it. This is intended to help a user test multiple samples quickly without having to reload all the information for each test
+  - Make sure to check the `Sample` ID before conducted a test to make sure that it the correct ID is loaded with the physical sample.
+  - [SAFETY NOTE] At the end of a test the grip positions will remain in the location where they stopped. If the sample has not failed during the test there may be a considerable amount of residual stress pulling on the grips. Check the `Load Rel.` value at the bottom of the front panel to see if the grips are currently under load. If the `Load Rel.` value is not close to 0.00 N then it is suggested that the grips are moved manually back to a position where the `Load Rel.` is reduced as close as possible to 0.00 N. Failure to do this may result in the sample springing out of the grips if they were to be prematurely opened whilst the grips and sample were under load. This is especially true of very elastic samples or specific sample geometries such as springs.
+
 
 
 
 ## Test Results
 
-
 ## View test results
+  - Once a test has been completed all of it's data is updated and reloaded into the `Results` page.
+  - You can search, filter and sort the test data and change the number of tests that are visible in the table by using the tools above the table view.
+  - To view a test's results, click on the table row and the results will be loaded into the right hand side of the window.
+  - The test summary will be display as well as a few plots of the test's raw data
+  - You can compare multiple tests of data my clicking on multiple tests in the table.
+  - All tests that are currently selected will be highlighted in the table
+  - To remove a test from the comparison, you can either it's table row again or you can click on the cross next to the sample name show in the tabs at the top-right of the `Results` page. This will deselect the test and remove its data from the graph plots. 
 
 
-## Explore test results
+## Analyse test results
+ To do - not available in the UTM software v0.2.0 but might be added for v1.0.0
+
+Use external software to analyse the test results
+
 
 
 ## Export test results to CSV format
@@ -106,6 +130,8 @@ It is also possible to change some basic plot settings.
   - By default each exported CSV file is given a default name of `{SampleID}_{TestID}.csv` so that it can be traced back to the original test data. When exporting you can choose a new filename if you wish as the test and sample data are included in the header lines at the top of the exported CSV file.
   - Each test must be exported manually as there is not currently a batch export option (as of software version V1.0.0)
   - You can import the test data into a spreadsheet program of your choice (Microsoft Excel, Apple Numbers, Libre Office Calc etc.) in order to view and analyse the raw test data. 
+
+
 
 # UTM configuration
 
