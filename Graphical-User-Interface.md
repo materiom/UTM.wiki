@@ -7,8 +7,15 @@
   - Select the SD card [SCREENSHOT] and begin to flash the SD card. This process can take up to an hour but is typically completed within 10 minutes on modern laptops/desktops.
   - Once the SD card is flashed, insert it into the Raspberry Pi, connect the Pi to a monitor, mouse and keyboard, then power up the Pi.
   - The Pi should boot to the desktop after a few minutes. Subsequent boots will be much faster as the operating system conducted some house-keeping during the initial boot.
-  - It is also possible to use other operating systems such as Debian Buster or Ubuntu MATE but it is left to the user to install the software on these. Node.js/Electron and Python 3.X are all supported out of the box on other Raspberry Pi operating systems.
-  - It is suggested that the UTM software is installed on a fresh operating system to prevent conflicts with any existing software. If the user already has a suitable 64 bit OS running on a Raspberry Pi 4B then it is left to the user to decide if they want to install the UTM software on top of this or whether to reflash the SD card with a new OS and start fresh.
+  - Once the Pi has booted the operating system will guide you through a setup process.
+  - Enter a username and password for the machine. Make a note of each as you will need to enter them during the software installation and in order to perform any software updates at a later date.
+  - If you have a Wifi network within range, select and connect to it when prompted to. This will enable you to download the UTM software and all associated packages rather than having to transfer files on a USB drive. You can also use a wired ethernet connection if available and preferred.
+  - If you have connected to a network the operating system will now check for any available updates, download and apply them for you.
+ 
+
+It is also possible to use other operating systems such as Debian Buster or Ubuntu MATE but it is left to the user to install the software on these. Node.js/Electron and Python 3.X are all supported out of the box on other Raspberry Pi operating systems.
+
+NOTE: We suggest that the UTM software is installed on a fresh operating system to prevent conflicts with any existing software. If the user already has a suitable 64 bit OS running on a Raspberry Pi 4B then it is left to the user to decide if they want to install the UTM software on top of this or whether to reflash the SD card with a new OS and start fresh.
 
 ## Software Installation
   - Before you start the installation, make sure the Raspberry Pi is completely up-to-date by running the following commands in Terminal
