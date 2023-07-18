@@ -18,12 +18,22 @@ It is also possible to use other operating systems such as Debian Buster or Ubun
 NOTE: We suggest that the UTM software is installed on a fresh operating system to prevent conflicts with any existing software. If the user already has a suitable 64 bit OS running on a Raspberry Pi 4B then it is left to the user to decide if they want to install the UTM software on top of this or whether to reflash the SD card with a new OS and start fresh.
 
 ## Software Installation
-  - Before you start the installation, make sure the Raspberry Pi is completely up-to-date by running the following commands in Terminal
+
+  - Before you start the installation, make sure the Raspberry Pi is completely up-to-date by running the following commands in Terminal. This is not necessary if you have just installed a new operating system and it has updated itself during the first boot process.
 
 ```
 sudo apt update
 sudo apt upgrade
 ```
+
+### Git and Github
+  - All of the source code for the UTM is hosted on Github and you can use the 'git' command to download it all to your Raspberry Pi.
+  - Open the Terminal application, which can be found in the top toolbar on the Raspbian OS desktop, or in the Start Menu -> Accesories.
+  - Enter the following into terminal. This will download all of the UTM source code into a folder called 'UTM' in your home directory.
+```
+git clone https://github.com/materiom/UTM.git
+```
+  - 
 
 ### Node.js and Electron.js (App framework)
 
