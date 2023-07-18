@@ -1,4 +1,18 @@
-## GUI Installation
+# Raspberry Pi 4B setup
+
+## Install the operating system
+     - Use a class 10 SD card (minimum 32GB, preferably > 64GB depending on how heavily used the UTM machine will be)
+     - Use [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to select an operating system and flash the SD card [SCREENSHOT]
+     - Select "Raspberry Pi OS (other)" and choose Raspbian Bullseye 64 bit (not Lite as it doesn't include the main desktop environment needed to display the UTM software) (Jessie, Buster or any newer OS versions have not been tested). 32 bit OS has not been tested [SCREENSHOT]
+     - Select the SD card [SCREENSHOT] and begin to flash the SD card. This process can take up to an hour but is typically completed within 10 minutes on modern laptops/desktops.
+     - Once the SD card is flashed, insert it into the Raspberry Pi, connect the Pi to a monitor, mouse and keyboard, then power up the Pi.
+     - The Pi should boot to the desktop after a few minutes. Subsequent boots will be much faster as the operating system conducted some house-keeping during the initial boot.
+
+  2) Install   
+
+
+
+## Software Installation
 
 For Raspberry Pi 4B (4/8GB models) - Running Debian Bullseye
 
