@@ -1,6 +1,20 @@
-# Raspberry Pi 4B setup - 4/8GB RAM models
+# Installation steps
 
-## Install the operating system
+  1. Install an operating system on the Raspberry Pi
+  2. Configure the Raspberry Pi
+  3. Install a database on the Raspberry Pi
+  4. Install the Python control subsystem
+  5. Install the Node.js GUI subsystem
+  6. Install and run the Arduino microcontroller code
+  7. Troubleshooting.
+
+
+# Installation requirements
+
+  1. Raspberry Pi 4B setup - 4/8GB RAM models
+
+
+## 1. Install the operating system
   - Use a class 10 SD card (minimum 32GB, preferably > 64GB depending on how heavily used the UTM machine will be)
   - Use Raspberry Pi Imager ([download here](https://www.raspberrypi.com/software/)) to select an operating system and flash the SD card
   - Click on "Choose OS"
@@ -26,7 +40,7 @@ It is also possible to use other operating systems such as Debian Buster or Ubun
 NOTE: We suggest that the UTM software is installed on a fresh operating system to prevent conflicts with any existing software. If the user already has a suitable 64 bit OS running on a Raspberry Pi 4B then it is left to the user to decide if they want to install the UTM software on top of this or whether to reflash the SD card with a new OS and start fresh.
 
 
-## Raspberry Pi Config
+## 2. Raspberry Pi Config
 
 The UTM software makes use of features on the Raspberry Pi that are not activated by default. The Raspi-config
 Use the official guidance [here](https://www.raspberrypi.com/documentation/computers/configuration.html) from Raspberry Pi to activate the following features on your Pi.
@@ -36,10 +50,10 @@ Use the official guidance [here](https://www.raspberrypi.com/documentation/compu
   - Serial
   - Pi Camera (optional but required if you are attaching a camera via the Pi CSI-2 ribbon cable interface. NOTE: USB webcams have not been tested with the UTM yet and will not work in the UTM software.
 
-## MongoDB - UTM database
+## 3. Install MongoDB - UTM database
 ### Installing MongoDB on Raspberry Pi 4B - 64 bit
 
-After lots of time spent upgrading the UTM front and backend software to support a proper NoSQL database it was discovered that MongoDB doesn't officially support RPi4 running Raspbian. However, some nice people have managed to cross-compile binaries of MongoDB v4.4 and v5.0 and host them on [here](https://andyfelong.com/2021/08/mongodb-4-4-under-raspberry-pi-os-64-bit-raspbian64/).
+After a lot of time spent upgrading the UTM front and backend software to support a proper NoSQL database it was discovered that MongoDB doesn't officially support RPi4 running Raspbian. However, some nice people have managed to cross-compile binaries of MongoDB v4.4 and v5.0 and host them on [here](https://andyfelong.com/2021/08/mongodb-4-4-under-raspberry-pi-os-64-bit-raspbian64/).
 
 The Materiom UTM uses MongoDB v5.0.5 - the binaries and installation instructions can be found [here](https://andyfelong.com/2021/08/mongodb-4-4-under-raspberry-pi-os-64-bit-raspbian64/).
 
