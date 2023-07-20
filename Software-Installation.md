@@ -3,15 +3,19 @@
   1. Install an operating system on the Raspberry Pi
   2. Configure the Raspberry Pi
   3. Install a database on the Raspberry Pi
-  4. Install the Python control subsystem
-  5. Install the Node.js GUI subsystem
-  6. Install and run the Arduino microcontroller code
-  7. Troubleshooting.
+  4. Download the UTM source code form Github
+  5. Install the Python control subsystem
+  6. Install the Node.js GUI subsystem
+  7. Install and run the Arduino microcontroller code
+  8. Troubleshooting and FAQ
 
 
 # Installation requirements
 
-  1. Raspberry Pi 4B setup - 4/8GB RAM models
+  - Raspberry Pi 4B - 4/8GB RAM models
+  - Micro-SD Card (Class 10) 32-64GB
+  - Wired or Wireless Network connection
+  
 
 
 ## 1. Install the operating system
