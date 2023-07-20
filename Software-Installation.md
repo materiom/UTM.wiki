@@ -3,6 +3,7 @@
 ## Install the operating system
   - Use a class 10 SD card (minimum 32GB, preferably > 64GB depending on how heavily used the UTM machine will be)
   - Use Raspberry Pi Imager ([download here](https://www.raspberrypi.com/software/)) to select an operating system and flash the SD card
+  - Click on "Choose OS"
 
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/pi_imager_window.png?raw=true" style="max-width:500;margin:auto">
 
@@ -10,8 +11,9 @@
 
 <img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/pi_imager_os_select.png?raw=true" style="max-width:500;margin:auto">
 
-  - Select the SD card [SCREENSHOT] and begin to flash the SD card. This process can take up to an hour but is typically completed within 10 minutes on modern laptops/desktops.
-  - Once the SD card is flashed, insert it into the Raspberry Pi, connect the Pi to a monitor, mouse and keyboard, then power up the Pi.
+  - Put the SD card into the computer that you are running Raspberry Pi Imager on, select it and begin to flash the SD card. This process can take up to an hour but is typically completed within 10 minutes on modern laptops/desktops.
+  - Once the flashing process has finished, eject the SD card and insert it into the Raspberry Pi.
+  - Connect a monitor, mouse and keyboard to the Pi then power it up.
   - The Pi should boot to the desktop after a few minutes. Subsequent boots will be much faster as the operating system conducted some house-keeping during the initial boot.
   - Once the Pi has booted the operating system will guide you through a setup process.
   - Enter a username and password for the machine. Make a note of each as you will need to enter them during the software installation and in order to perform any software updates at a later date.
@@ -23,6 +25,14 @@ It is also possible to use other operating systems such as Debian Buster or Ubun
 
 NOTE: We suggest that the UTM software is installed on a fresh operating system to prevent conflicts with any existing software. If the user already has a suitable 64 bit OS running on a Raspberry Pi 4B then it is left to the user to decide if they want to install the UTM software on top of this or whether to reflash the SD card with a new OS and start fresh.
 
+
+## Raspberry Pi Config
+
+The UTM software makes use of features on the Raspberry Pi that are not activated by default. The Raspi-config
+Use the official guidance [here](https://www.raspberrypi.com/documentation/computers/configuration.html) from Raspberry Pi to activate the following features on your Pi.
+
+  - Pi Camera
+  - I<sup>2</sup>C
 
 
 ## MongoDB - UTM database
