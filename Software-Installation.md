@@ -1,4 +1,4 @@
-# Installation steps
+# Installation steps
 
   1. Install an operating system on the Raspberry Pi
   2. Configure the Raspberry Pi
