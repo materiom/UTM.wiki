@@ -17,7 +17,23 @@ It is also possible to use other operating systems such as Debian Buster or Ubun
 
 NOTE: We suggest that the UTM software is installed on a fresh operating system to prevent conflicts with any existing software. If the user already has a suitable 64 bit OS running on a Raspberry Pi 4B then it is left to the user to decide if they want to install the UTM software on top of this or whether to reflash the SD card with a new OS and start fresh.
 
-## Software Installation
+
+
+## MongoDB - UTM database
+### Installing MongoDB on Raspberry Pi 4B - 64 bit
+
+After lots of time spent upgrading the UTM front and backend software to support a proper NoSQL database it was discovered that MongoDB doesn't officially support RPi4 running Raspbian. However, some nice people have managed to cross-compile binaries of MongoDB v4.4 and v5.0 and host them on [here](https://andyfelong.com/2021/08/mongodb-4-4-under-raspberry-pi-os-64-bit-raspbian64/).
+
+The Materiom UTM uses MongoDB v5.0.5 - the binaries and installation instructions can be found [here](https://andyfelong.com/2021/08/mongodb-4-4-under-raspberry-pi-os-64-bit-raspbian64/).
+
+## Database management
+
+If there is ever any issues that require manual manipulation of the UTM database it is helpful to use to use a GUI application rather than the <code>mongo</code> command line interface.
+
+  - [Mongotron - Electron.js application for MongoDB management](https://github.com/officert/mongotron)
+
+
+## UTM Control Software Installation
 
   - Before you start the installation, make sure the Raspberry Pi is completely up-to-date by running the following commands in Terminal. This is not necessary if you have just installed a new operating system and it has updated itself during the first boot process.
 
