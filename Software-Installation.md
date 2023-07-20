@@ -31,9 +31,10 @@ NOTE: We suggest that the UTM software is installed on a fresh operating system 
 The UTM software makes use of features on the Raspberry Pi that are not activated by default. The Raspi-config
 Use the official guidance [here](https://www.raspberrypi.com/documentation/computers/configuration.html) from Raspberry Pi to activate the following features on your Pi.
 
-  - Pi Camera
+  - SPI
   - I<sup>2</sup>C
-
+  - Serial
+  - Pi Camera (optional but required if you are attaching a camera via the Pi CSI-2 ribbon cable interface. NOTE: USB webcams have not been tested with the UTM yet and will not work in the UTM software.
 
 ## MongoDB - UTM database
 ### Installing MongoDB on Raspberry Pi 4B - 64 bit
