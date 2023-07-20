@@ -1,4 +1,4 @@
-# Installation steps
+# Installation Steps
 
   1. Install an operating system on the Raspberry Pi
   2. Configure the Raspberry Pi
@@ -9,14 +9,14 @@
   7. Install and run the Arduino microcontroller code
   8. Troubleshooting and FAQ
 
-
-# Installation requirements
+# Requirements
 
   - Raspberry Pi 4B - 4/8GB RAM models
   - Micro-SD Card (Class 10) 32-64GB
   - Wired or Wireless Network connection
+  - Laptop or Desktop PC running Windows 10/11 or Mac OS. If you only have access to a linux system all of these steps should still work but will not be supported by this guide.
+  - Micro SD Card reader or card reader USB dongle.
   
-
 
 ## 1. Install the operating system
   - Use a class 10 SD card (minimum 32GB, preferably > 64GB depending on how heavily used the UTM machine will be)
