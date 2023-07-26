@@ -136,6 +136,16 @@ Use external software to analyse the test results
 
 
 
+## Upload test data to Materiom Commons
+
+  - Export test data from the Results page of the UTM
+  - Navigate to the relevant material on the Materiom Commons website. This can be done on the UTM if it is connected to the internet or the csv files can be taken to another device via a USB stick.
+  - Find the ‘Upload UTM Data’ button and click it to choose a csv file to upload.
+  - Select the csv file and the data will be automatically read, parsed and uploaded to the Materiom Commons and linked to the material.
+  - If your test data has not been analysed, the website will show you an error and tell you which values need to be added to the csv file.
+
+THE KEY ANALYSED VALUES ARE: ENTER NAMES HERE
+
 # UTM configuration
 
 The UTM installation files comes with a basic configuration file loaded into the database. The configuration is edited via the `Settings` tab on the front panel. The configuration JSON data is also stored in the `configs` collection of the `utm` database of MongoDB and can be edited freely using the `mongo` command line tool. If any changes are not automatically picked up by the UTM software it should be closed and opened again to ensure that both the Node.js and Python subsystems are reading the correct configuration.
