@@ -33,3 +33,24 @@ I2C bytes recieved not making much sense at the moment
 Ring buffer for arduino recieved comms?
 
 NOTE REQUIRED RE COMPENSATING FOR GAS STRUT POSITIONS IF FRAME WIDER / NARROWER
+
+
+
+
+CORRECTION TO PCB REQUIRED: On the three crowbar set pots, cut the track joining pins 1-2 and in the case of the LED outputs, reroute trace as shown in photos.
+
+Static discharge precautions – c.f. lab stools
+
+LEDs are constant current controlled: thus, max current may be different for the large COB panels vs LED strips
+Note: software needs pre-defined current limits on different LED types, perhaps?)
+      
+Note; if only Hx711 fitted, bridge the avdd – red pad of the nau7802 with a wire link to provide full 5v?
+
+
+24V 3A rating
+
+Connector and pinout
+
+Tacho signal: pulses per rev, voltage, what if no tacho present? How to disable in code? How to implement alternative low level control loops?
+
+Don’t think gas strut hole moves presents a problem
