@@ -54,3 +54,10 @@ Connector and pinout
 Tacho signal: pulses per rev, voltage, what if no tacho present? How to disable in code? How to implement alternative low level control loops?
 
 Don’t think gas strut hole moves presents a problem
+
+
+
+
+-   Incorporation of parallel linear rails ensures precise linear motion of moving grip under tensile or compression tests
+Details of nuanced assembly stages, a refresher of basic soldering practice and initial setup/checks of the electronics are included. :warning:
+-   Load cell amplifiers are situated in an independent, screened enclosure (as recommended practice) and may be interchanged or upgraded depending on future measurement requirements: enhanced precision, extra ports for strain gauges, etc.
