@@ -1,7 +1,7 @@
 # Mechanical Testing on the UTM
 
 In order to conduct a test the following procedure must be followed:
-  1. Define and load a test `Method` into the software
+  [1. Define and load a test `Method` into the software](#define-and-load-a-test-method) 
   2. Define a `Material` for your sample 
   3. Measure and input the `Sample` information into the software
   4. Prepare the machine for the test
