@@ -10,12 +10,12 @@ In order to conduct a test the following procedure must be followed:
   7. [Review, analyse and export test results](#7-reviewing-analysing-and-exporting-results)
 
 
-Appendix 1 [UTM Configuration](#utm-configuration)
+  - Appendix 1 - [UTM Configuration](#utm-configuration)
 
 
 Note these instructions assume you have fully commissioned the UTM and calibrated the load cell that is installed.
 
-  - SCREENSHOT OF THE FRONT PANEL WITH AREAS LABELLED 
+[SCREENSHOT OF THE FRONT PANEL WITH AREAS LABELLED]
 
 
 ## 1. Define and load a test `Method`
@@ -78,10 +78,25 @@ Note these instructions assume you have fully commissioned the UTM and calibrate
 ## 4. Prepare the UTM machine for the test
 
 ### Tensile test
-    - VIDEO LINK
+  - [VIDEO LINK]
+    - Install the correct tensile grips in the UTM, checking that everything in the load stack is tightened to remove any slack
+    - Unload the gas struts by moving them to the `Unloading` position for the current test setup (Current = tensile => move grips together, Current = compression => Move grips fully apart)
+    - If gas struts are in the wrong orientation, remove, flip over to the correct direction and reattach to the UTM
+    - Move grips fully apart. Stop before any clashes occur.
+    - Check that the grips are positioned appropriately for the expected extension in your sample during testing.
+    - Preload the gas struts by moving the grips apart a couple of millimetres.
+    - You are now ready to insert a sample into the machine grips
 
 ### Compression test
-     - VIDEO LINK
+  - [VIDEO LINK]
+    - Install the correct compression plates in the UTM, checking that everything in the load stack is tightened to remove any slack
+    - Unload the gas struts by moving them to the `Unloading` position for the current test setup (Current = tensile => move grips together, Current = compression => Move grips fully apart)
+    - If gas struts are in the wrong orientation, remove, flip over to the correct direction and reattach to the UTM.
+    - Move grips fully apart. Stop before any clashes occur.
+    - Check that the grips are positioned appropriately for the expected displacement in your sample during testing.
+    - Preload the gas struts by moving the grips together a couple of millimetres.
+    - You are now ready to insert a sample into the machine.
+
 
 
 ## 5. Loading a physical sample into the machine
