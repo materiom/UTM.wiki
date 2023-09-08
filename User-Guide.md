@@ -7,7 +7,7 @@ In order to conduct a test the following procedure must be followed:
   4. [Prepare the machine for the test](#4-prepare-the-utm-machine-for-the-test)
   5. [Load a sample into the UTM machine](#5-loading-a-physical-sample-into-the-machine)
   6. [Conduct the test](#6-conducting-the-test)
-  7. [Review, analyse and export test tesults](#7-define-and-load-a-test-method)
+  7. [Review, analyse and export test results](#7-reviewing-analysing-and-exporting-results)
 
 Note these instructions assume you have fully commissioned the UTM and calibrated the load cell that is installed.
 
