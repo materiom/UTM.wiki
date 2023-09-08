@@ -2,8 +2,8 @@
 
 In order to conduct a test the following procedure must be followed:
   1. [Define and load a test `Method` into the software](#1-define-and-load-a-test-method) 
-  2. [Define a `Material` for your sample](#2-materials)
-  3. [Measure and input the `Sample` information into the software](#3-define-and-load-a-test-method)
+  2. [Define a `Material` for your sample](#2-defining-and-loading-materials)
+  3. [Measure and input the `Sample` information into the software](#3-defining-and-loading-samples)
   4. [Prepare the machine for the test](#4-define-and-load-a-test-method)
   5. [Load your sample into the UTM grips](#5-define-and-load-a-test-method)
   6. [Conduct the test](#6-define-and-load-a-test-method)
@@ -71,8 +71,10 @@ Note these instructions assume you have fully commissioned the UTM and calibrate
       - If your sample has a non-uniform cross-section then it is possible to manually enter the cross sectional area instead of individual measurements. 
   - Once the required `Sample` information is correct the surrounding border will change to green and you can continue to the next step 
 
+## 4. Prepare the UTM machine for the test
 
-## Loading a physical sample into the machine
+
+## 5. Loading a physical sample into the machine
 The instructions in this section assume that the UTM has already been setup correctly for the type of test. If not, then you should follow the relevant sections of this manual in order to swap toolsets, realign the entire tool chain and re-zero the load cell. To load a sample into the machine, follow the videos below for the relevant test type. There may be some variations to the instructions if you have odd-shaped samples.
   
   - Tensile test
@@ -81,11 +83,12 @@ The instructions in this section assume that the UTM has already been setup corr
      - VIDEO LINK
 
 
-## Pre-test safety checks
-  - Ensure nothing will foul on any moving parts of the UTM during a test.
-  - If you suspect your sample is brittle use some form of guard screen to prevent any broken pieces of sample from potentially causing yourself or any bystanders injury. Safety glasses are recommended as an absolute minimum for anyone operating or in the local vicinity of a UTM during an active test.
+## [:warning: PRE- TEST SAFETY CHECKS :warning:]
+  - Ensure nothing will foul on any moving parts of the UTM during a test. Particularly pay attention to the lower grips clashing with the actuation mechanism or upper grips at the extreme ranges of the test.
+  - If you suspect your sample is brittle use some form of guard screen to prevent any broken pieces of sample from potentially causing yourself or any bystanders injury.
+  - Safety glasses are recommended as an absolute minimum for anyone operating or in the local vicinity of a UTM during an active test, even if you do have a safety screen/guard in place.
 
-## Conducting the `Test`
+## 6. Conducting the `Test`
 
 ### Starting the `Test`
 
