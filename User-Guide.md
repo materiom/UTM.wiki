@@ -4,10 +4,10 @@ In order to conduct a test the following procedure must be followed:
   1. [Define and load a test `Method` into the software](#1-define-and-load-a-test-method) 
   2. [Define a `Material` for your sample](#2-defining-and-loading-materials)
   3. [Measure and input the `Sample` information into the software](#3-defining-and-loading-samples)
-  4. [Prepare the machine for the test](#4-define-and-load-a-test-method)
-  5. [Load your sample into the UTM grips](#5-define-and-load-a-test-method)
-  6. [Conduct the test](#6-define-and-load-a-test-method)
-  7. [Review/export the test results](#7-define-and-load-a-test-method)
+  4. [Prepare the machine for the test](#4-prepare-the-utm-machine-for-the-test)
+  5. [Load a sample into the UTM machine](#5-loading-a-physical-sample-into-the-machine)
+  6. [Conduct the test](#6-conducting-the-test)
+  7. [Review, analyse and export test tesults](#7-define-and-load-a-test-method)
 
 Note these instructions assume you have fully commissioned the UTM and calibrated the load cell that is installed.
 
@@ -73,58 +73,64 @@ Note these instructions assume you have fully commissioned the UTM and calibrate
 
 ## 4. Prepare the UTM machine for the test
 
+### Tensile test
+    - VIDEO LINK
+
+### Compression test
+     - VIDEO LINK
+
 
 ## 5. Loading a physical sample into the machine
 The instructions in this section assume that the UTM has already been setup correctly for the type of test. If not, then you should follow the relevant sections of this manual in order to swap toolsets, realign the entire tool chain and re-zero the load cell. To load a sample into the machine, follow the videos below for the relevant test type. There may be some variations to the instructions if you have odd-shaped samples.
   
-  - Tensile test
+### Tensile test
     - VIDEO LINK
-  - Compression test
+
+### Compression test
      - VIDEO LINK
 
 
-## [:warning: PRE- TEST SAFETY CHECKS :warning:]
+## :warning: PRE- TEST SAFETY CHECKS :warning:
   - Ensure nothing will foul on any moving parts of the UTM during a test. Particularly pay attention to the lower grips clashing with the actuation mechanism or upper grips at the extreme ranges of the test.
   - If you suspect your sample is brittle use some form of guard screen to prevent any broken pieces of sample from potentially causing yourself or any bystanders injury.
   - Safety glasses are recommended as an absolute minimum for anyone operating or in the local vicinity of a UTM during an active test, even if you do have a safety screen/guard in place.
 
 ## 6. Conducting the `Test`
 
-### Starting the `Test`
+### 6.1 Starting the `Test`
 
 Once the test `Method`, `Sample` and `Material` are all properly defined and loaded into the front panel all the boxes on the left hand side of the screen will be bordered with a green outline and a green tick will show in each box title. The `Start Test` button at the top of the front panel will be also be enabled. Pressing the `Start Test` button will enable the machine motor and start the test procedure according to the test `Method`. There is a short delay of 1-2 seconds before the motor will begin to move and the test will commence. This this stage the `Start Test` button will change to a red `Stop Test` button. If the `Stop Test` button is pressed the test will be immediately stopped and the machine disabled. The test method and sample information will remain loaded so that the test can be repeated if necessary. Please take note of whether the sample grips have moved and whether this initial displacement may affect your test results. It it possible to slowly move the grips back to the starting position by using the `JOG` functionality in the [manual controls](#machine-manual-control)  
 
 
-### During the `Test`
+### 6.2 During the `Test`
 
 During the test, live data for force vs displacement and stress vs strain will be plotted in the plot window of the front panel. These plots can be toggled using the tabs at the top of the plots.
 
 It is also possible to change some basic plot settings.
 
-### End of test
+### 6.3 End of test
 
   - By default the test will end when the stop condition defined in the `Method` has been reached.
   - It is also possible to manually stop the test before the stop condition is triggered by pressing the `Stop Test` button at the top of the front panel on the `Test` tab.
 
-[:warning: SAFETY NOTE :warning:]
+:warning: SAFETY NOTE :warning:
 
 At the end of a test the grip positions will remain in the location where they stopped. If the sample has not failed during the test there may be a considerable amount of residual stress pulling on the grips. Check the `Load Rel.` value at the bottom of the front panel to see if the grips are currently under load. If the `Load Rel.` value is not close to 0.00 N then it is suggested that the grips are moved manually back to a position where the `Load Rel.` is reduced as close as possible to 0.00 N. Failure to do this may result in the sample springing out of the grips if they were to be prematurely opened whilst the grips and sample were under load. This is especially true of very elastic samples or specific sample geometries such as springs.
 
-## Repeating multiple tests per session
+## 6.4 Repeating multiple tests per session
   - Once a `Method`, `Sample` and `Material` has been loaded into a test procedure they will remain loaded after the test has finished. Therefore the same `Sample` ID will be applied to the next test if the user does not change it. This is intended to help a user test multiple samples quickly without having to reload all the information for each test
   - Make sure to check the `Sample` ID before conducted a test to make sure that it the correct ID is loaded with the physical sample.
+  - Make sure to remeasure the sample dimensions and update these in the software before conducting another test.
 
 
 
+## 7. Reviewing, Analysing and Exporting Results
 
-
-## Test Results
-
-## View test results
-  - Once a test has been completed all of it's data is updated and reloaded into the `Results` page.
+### 7.1 View test results
+  - Once a test has been completed all of its data is updated and reloaded in the `Results` page.
   - You can search, filter and sort the test data and change the number of tests that are visible in the table by using the tools above the table view.
-  - To view a test's results, click on the table row and the results will be loaded into the right hand side of the window.
-  - The test summary will be display as well as a few plots of the test's raw data
+  - To view a test's results, click on the table row and the results will be loaded into the right hand side of the window. You may need to scroll down the screen to view the graphs depending on your screen resolution/size.
+  - The test summary will be displayed as well as a few charts of the raw data.
   - You can compare multiple tests of data my clicking on multiple tests in the table.
   - All tests that are currently selected will be highlighted in the table
   - To remove a test from the comparison, you can either it's table row again or you can click on the cross next to the sample name show in the tabs at the top-right of the `Results` page. This will deselect the test and remove its data from the graph plots. 
