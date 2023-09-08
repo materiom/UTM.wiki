@@ -1,13 +1,20 @@
 # Mechanical Testing on the UTM
-There are 3 key requirements that need to be fulfilled before a test can be conducted
-  1. Define and load a test `Method`
-  2. Define the `Material` that the sample is made from 
-  3. Create a `Sample` to be tested and link the material to it.
-  
+
+In order to conduct a test the following procedure must be followed:
+  1. Define and load a test `Method` into the software
+  2. Define a `Material` for your sample 
+  3. Measure and input the `Sample` information into the software
+  4. Prepare the machine for the test
+  5. Load your sample into the UTM grips
+  6. Conduct the test
+  7. Review/export the test results
+
+Note these instructions assume you have fully commissioned the UTM and calibrated the load cell that is installed.
+
   - SCREENSHOT OF THE FRONT PANEL WITH AREAS LABELLED 
 
 
-## 1. Defining a test `Method`
+## 1. Define and load a test `Method`
 
 ### Creating a new `Method`
   - The UTM `Front Panel` allows a user to define a brand new `Method` from scratch
