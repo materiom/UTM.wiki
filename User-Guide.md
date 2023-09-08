@@ -22,13 +22,13 @@ Note these instructions assume you have fully commissioned the UTM and calibrate
 
 ### Creating a new `Method`
   - The UTM `Front Panel` allows a user to define a brand new `Method` from scratch
-    - New `Method` SCREENSHOT
+    - New `Method` [SCREENSHOT]
     
   - Once a new `Method` has been defined in the front panel it can be saved to the `Method Library` for reuse in other tests
 
 ### Importing an existing `Method` into the `Method Library` from a `Method` file
 
-  - Open the `Method Library` modal window by clicking on the `Load From Library` button in the `Method` box - SCREENSHOT required
+  - Open the `Method Library` modal window by clicking on the `Load From Library` button in the `Method` box - [SCREENSHOT]
   - Click on the `Import` button in the `Method Library` window.   
   - Find the open the UTM `Method` file that you wish to import using the file dialog that opened.
   - The file will be then be read into the `Method Library` so that it can used in a `Test`
@@ -47,7 +47,7 @@ Note these instructions assume you have fully commissioned the UTM and calibrate
   The UTM has its own materials library, which can be accessed via the `Materials` tab at the top of the front panel.
 
   - Choose from the list of existing materials or create a new one.
-  - You can search my material name, group or subgroup or just manually filter by group or subgroup. 
+  - You can search my material name, group or subgroup or just manually filter by group or sub-group. 
   - If the sample to be tested is made from a material on `Materiom Commons`, enter the Materiom material ID in the `materiom_id` box. This will enable it to be linked to the `Materiom Commons` if you upload your test data later. If a `materiom_id` is detected on the material a small Materiom Icon will appear next to it in the material library table. 
   - Load the material into the current test sample by clicking on the `Load` arrow in the materials table beside the material you want to use   
 
@@ -78,6 +78,7 @@ Note these instructions assume you have fully commissioned the UTM and calibrate
 ## 4. Prepare the UTM machine for the test
 
 ### Tensile test
+
   - [VIDEO LINK]
     - Install the correct tensile grips in the UTM, checking that everything in the load stack is tightened to remove any slack
     - Unload the gas struts by moving them to the `Unloading` position for the current test setup (Current = tensile => move grips together, Current = compression => Move grips fully apart)
@@ -100,18 +101,18 @@ Note these instructions assume you have fully commissioned the UTM and calibrate
 
 
 ## 5. Loading a physical sample into the machine
-The instructions in this section assume that the UTM has already been setup correctly for the type of test. If not, then you should follow the relevant sections of this manual in order to swap toolsets, realign the entire tool chain and re-zero the load cell. To load a sample into the machine, follow the videos below for the relevant test type. There may be some variations to the instructions if you have odd-shaped samples.
+The instructions in this section assume that the UTM has already been setup correctly for the type of test. If not, then you should follow the relevant sections of this manual in order to swap toolsets, realign the entire tool chain and re-zero the load cell. To load a sample into the machine, follow the videos below for the relevant test type. There may be some variations to the instructions if you have odd-shaped samples. Test methods that require grips/plates that are not defined in this guide are not supported yet (ie, 3-4 point bend tests)
   
 ### Tensile test
-    - VIDEO LINK
+  - [VIDEO LINK]
 
 ### Compression test
-     - VIDEO LINK
+  - [VIDEO LINK]
 
 
 ## :warning: PRE- TEST SAFETY CHECKS :warning:
   - Ensure nothing will foul on any moving parts of the UTM during a test. Particularly pay attention to the lower grips clashing with the actuation mechanism or upper grips at the extreme ranges of the test.
-  - If you suspect your sample is brittle use some form of guard screen to prevent any broken pieces of sample from potentially causing yourself or any bystanders injury.
+  - If you suspect your sample is brittle use some form of guard screen to prevent any broken pieces of sample from potentially causing yourself or any bystanders injury. This can happen even with innocuous materials so it is advisable to use a guard at all times anyway. 
   - Safety glasses are recommended as an absolute minimum for anyone operating or in the local vicinity of a UTM during an active test, even if you do have a safety screen/guard in place.
 
 ## 6. Conducting the `Test`
