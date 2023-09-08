@@ -9,7 +9,9 @@ In order to conduct a test the following procedure must be followed:
   6. [Conduct the test](#6-conducting-the-test)
   7. [Review, analyse and export test results](#7-reviewing-analysing-and-exporting-results)
 
+
 Appendix 1 [UTM Configuration](#utm-configuration)
+
 
 Note these instructions assume you have fully commissioned the UTM and calibrated the load cell that is installed.
 
