@@ -1,13 +1,13 @@
 # Mechanical Testing on the UTM
 
 In order to conduct a test the following procedure must be followed:
-  [1. Define and load a test `Method` into the software](#define-and-load-a-test-method) 
-  2. Define a `Material` for your sample 
-  3. Measure and input the `Sample` information into the software
-  4. Prepare the machine for the test
-  5. Load your sample into the UTM grips
-  6. Conduct the test
-  7. Review/export the test results
+  1. [Define and load a test `Method` into the software](#1-define-and-load-a-test-method) 
+  2. [Define a `Material` for your sample](#2-materials)
+  3. [Measure and input the `Sample` information into the software](#3-define-and-load-a-test-method)
+  4. [Prepare the machine for the test](#4-define-and-load-a-test-method)
+  5. [Load your sample into the UTM grips](#5-define-and-load-a-test-method)
+  6. [Conduct the test](#6-define-and-load-a-test-method)
+  7. [Review/export the test results](#7-define-and-load-a-test-method)
 
 Note these instructions assume you have fully commissioned the UTM and calibrated the load cell that is installed.
 
@@ -39,7 +39,7 @@ Note these instructions assume you have fully commissioned the UTM and calibrate
   - Return to the `Front Panel` to check that the `Method` has been loaded.
 
 
-## 2. Materials
+## 2. Defining and loading Materials
   The UTM has its own materials library, which can be accessed via the `Materials` tab at the top of the front panel.
 
   - Choose from the list of existing materials or create a new one.
@@ -51,7 +51,7 @@ Note these instructions assume you have fully commissioned the UTM and calibrate
 
 
 
-## 3. Samples
+## 3. Defining and loading Samples
   - Define a `Sample` ID
     - This is a human-readable identification for the physical sample that you are testing. A unique ID is generated for each `Test` just before it is run but a sample ID helps users visually identify tests when viewing the results. You may have already designated each `Sample` with an ID when they were made.
     - It helps to write detailed information about the sample in this ID rather than using _Sample-01_, _Sample-02_ etc.. However, the `Method` and `Material` are both linked to the `Test` and `Sample` so it is not necessary to be overly complex i.e. _butyl_rubber_tensile_004_10mms_30mm_
