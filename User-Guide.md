@@ -99,14 +99,19 @@ The instructions in this section assume that the UTM has already been setup corr
 
 ### 6.1 Starting the `Test`
 
-Once the test `Method`, `Sample` and `Material` are all properly defined and loaded into the front panel all the boxes on the left hand side of the screen will be bordered with a green outline and a green tick will show in each box title. The `Start Test` button at the top of the front panel will be also be enabled. Pressing the `Start Test` button will enable the machine motor and start the test procedure according to the test `Method`. There is a short delay of 1-2 seconds before the motor will begin to move and the test will commence. This this stage the `Start Test` button will change to a red `Stop Test` button. If the `Stop Test` button is pressed the test will be immediately stopped and the machine disabled. The test method and sample information will remain loaded so that the test can be repeated if necessary. Please take note of whether the sample grips have moved and whether this initial displacement may affect your test results. It it possible to slowly move the grips back to the starting position by using the `JOG` functionality in the [manual controls](#machine-manual-control)  
+  - Once the test `Method`, `Sample` and `Material` are all properly defined and loaded into the front panel all the boxes on the left hand side of the screen will be bordered with a green outline and a green tick will show in each box title. The `Start Test` button at the top of the front panel will be also be enabled.
+  - Pressing the `Start Test` button will enable the machine motor and start the test procedure according to the test `Method`. There is a short delay of 1-2 seconds before the motor will begin to move and the test will commence.
+  - At this stage the `Start Test` button will change to a red `Stop Test` button.
+  - If the `Stop Test` button is pressed the test will be immediately stopped and the machine motor disabled.
+  - The test method and sample information will remain loaded so that the test can be repeated if necessary.
+  - Please take note of whether the sample grips have moved and whether this initial displacement may affect your test results. It it possible to slowly move the grips back to the starting position by using the `JOG` functionality in the [manual controls](#machine-manual-control)  
 
 
 ### 6.2 During the `Test`
 
 During the test, live data for force vs displacement and stress vs strain will be plotted in the plot window of the front panel. These plots can be toggled using the tabs at the top of the plots.
 
-It is also possible to change some basic plot settings.
+It is also possible to change some basic plot settings during the test.
 
 ### 6.3 End of test
 
@@ -136,14 +141,26 @@ At the end of a test the grip positions will remain in the location where they s
   - To remove a test from the comparison, you can either it's table row again or you can click on the cross next to the sample name show in the tabs at the top-right of the `Results` page. This will deselect the test and remove its data from the graph plots. 
 
 
-## Analyse test results
- To do - not available in the UTM software v0.2.0 but might be added for v1.0.0
+## 7.2 Analysing test results
+There are two methods for analysing the test results.
+  1. Exporting the raw test data and analysing in external software such as Microsoft Excel, Python, Matlab etc. Analysing the test data externally is not supported by this guide at the as of 03/09/2023 but this may be added by the community at a later date
+  2. Using the inbuilt UTM analysis capabilities to analyse the test data.
 
-Use external software to analyse the test results
+### 7.2.1 Using UTM test analysis
+
+  - In the `Results` window, select the test that you want to analyse [SCREENSHOT]
+  - If you have selected multiple tests to compare, make sure that the test you want to analyse is also selected in the tabs on the right hand side of the `Results` window. [SCREENSHOT]
+  - Click on the `Analyse Test` button within the relevant tests result tab [SCREENSHOT]
+  - There are two categories of analysis that can either be conducted on the load/displacement or stress/strain data.
+  - Select either the `Load vs Displacement` or `Stress vs Strain` graph 
+  - A dropdown selection box will appear allowing you to select the relevant category of result to analyse based on which graph you have selected [SCREENSHOT]
+  - Click on a data point on the graph to feed the values into the results [VIDEO]
+  - Automatic analysis of the results has not been provided as it is notoriously unreliable. This method of analysis forces a user to look at the raw data and ensure that the analysis is conducted properly  
 
 
 
-## Export test results to CSV format
+
+## 7.3 Exporting test results to a CSV file
 
   - To export the data from each test, click on the `Export` icon at the right hand side of the selected test in the `Results` table.
   - By default each exported CSV file is given a default name of `{SampleID}_{TestID}.csv` so that it can be traced back to the original test data. When exporting you can choose a new filename if you wish as the test and sample data are included in the header lines at the top of the exported CSV file.
