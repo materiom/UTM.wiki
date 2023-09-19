@@ -1,7 +1,7 @@
 <h1 align="center">Materiom - Universal Testing Machine</h1>
 <div align="center">
 <div>
-<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/general%20-%20miscellaneous/Front%20page%20image.jpg" width="300" />
+<img src="https://github.com/materiom/UTM/blob/main/Docs/Doc%20images/General%20-%20miscellaneous/Front%20page%20image.jpg" width="300" />
 </div>
 <p style="color:#888">V1 of the Materiom Universal Testing Machine (needs a nicer photo for launch)</p>
 </div>
