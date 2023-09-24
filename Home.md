@@ -18,7 +18,7 @@
 
 [[2. 3. Mechanical: bill of materials and ordering parts|2. 3. Mechanical: bill of materials and ordering parts]]
 
-[[2. 4. Mechanical: basic part preparation cutting lists|2. 4. Mechanical: basic part preparation cutting lists]]
+[[2. 4. Mechanical: basic part preparation and cutting lists|2. 4. Mechanical: basic part preparation and cutting lists]]
 
 [[2. 5. Mechanical: advanced part preparation (including videos)|2. 5. Mechanical: advanced part preparation (including videos)]]
 
