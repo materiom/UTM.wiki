@@ -10,30 +10,49 @@
 
 # Contents
 
-[[1.1. Mechanical: concept overview|1.1. Mechanical: concept overview]]
+[[1. 1. Overview: instrument features and design rationale|1. 1. Overview: instrument features and design rationale]]
 
-[[1.2. Mechanical: bill of materials, ordering parts and basic part preparation|1.2. Mechanical: bill of materials, ordering parts and basic part preparation]]
+[[2. 1. Mechanical: instrument layout overview (and high level design notes)|2. 1. Mechanical: instrument layout overview (and high level design notes)]]
 
-[[1.3. Mechanical: advanced part preparation (including videos)|1.3. Mechanical: advanced part preparation (including videos)]]
+[[2. 2. Mechanical: online CAD file organisation|2. 2. Mechanical: online CAD file organisation]]
 
-[[1.4a. Mechanical: step by step build of instrument feet and aluminium frame|1.4a. Mechanical: step by step build of instrument feet and aluminium frame]]
+[[2. 3. Mechanical: bill of materials and ordering parts|2. 3. Mechanical: bill of materials and ordering parts]]
 
-[[1.4b. Mechanical: step by step build of instrument superstructure|1.4b. Mechanical: step by step build of instrument superstructure]]
+[[2. 4. Mechanical: basic part preparation cutting lists|2. 4. Mechanical: basic part preparation cutting lists]]
 
-[[1.5. Mechanical: design specific commercial parts and interdependencies|1.5. Mechanical: design specific commercial parts and interdependencies]]
+[[2. 5. Mechanical: advanced part preparation (including videos)|2. 5. Mechanical: advanced part preparation (including videos)]]
 
-[[1.6. Mechanical: FEA analysis notes|1.6. Mechanical: FEA analysis notes]]
+[[2. 6. Mechanical: step by step build of instrument feet and aluminium frame|2. 6. Mechanical: step by step build of instrument feet and aluminium frame]]
 
-[[1.7. Mechanical: work in progress notes on changeover between compression and tensile testing|1.7. Mechanical: work in progress notes on changeover between compression and tensile testing]]
+[[2. 7. Mechanical: step by step build of instrument superstructure|2. 7. Mechanical: step by step build of instrument superstructure]]
+
+[[2. 8. Mechanical: step by step build of instrument moving parts|2. 8. Mechanical: step by step build of instrument moving parts]]
+
+[[2. 9. Mechanical: step by step build attachment of aluminium frame and feet, assembly of clamps and load cell components|2. 9. Mechanical: step by step build attachment of aluminium frame and feet, assembly of clamps and load cell components]]
+
+[[2.10. Mechanical: light source and camera mounts|2.10. Mechanical: light source and camera mounts]]
+
+[[2.11. Mechanical: instrument door cover design notes and related parts|2.11. Mechanical: instrument door cover design notes and related parts]]
+
+[[2.12. Mechanical: electronics mounting notes and related prototype parts|2.12. Mechanical: electronics mounting notes and related prototype parts]]
+
+[[2.13. Mechanical: notes for future instrument revisions and potential future accessories|2.13. Mechanical: notes for future instrument revisions and potential future accessories]]
+
+[[2.14. Mechanical: design specific commercial parts and interdependencies|2.14. Mechanical: design specific commercial parts and interdependencies]]
+
+[[2.15. Mechanical: FEA analysis notes|2.15. Mechanical: FEA analysis notes]]
+
+[[3. 1. Electronics: overview|3. 1. Electronics: overview]]
+
+[[3. 2. Electronics: online CAD file organisation and further design notes|3. 2. Electronics: online CAD file organisation and further design notes]]
+
+[[3. 3. Electronics: bill of materials and ordering parts|3. 3. Electronics: bill of materials and ordering parts]]
+
+xxx Assembly notes
+xxx Electronics verification and setup guide
+xxx 
 
 
-
-
-  2. [[Electronics Hardware|Electronics]]
-     1. [[Bill of materials|Electronics#Bill Of Materials]]
-     2. [[CAD files|Electronics#Schematics]]
-     3. [[Assembly Guide|Electronics#Assembly Guide]]
-     4. [[Verification Guide|Electronics#Verification Guide]]
   3. [[Control System| Control-System]]
      1. [[Control software - backend| Control-System#Installation]]
      2. [[Control software - user guide| Control-System#User Guide]]
