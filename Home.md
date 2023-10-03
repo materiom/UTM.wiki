@@ -50,7 +50,7 @@
 
 [[3. 4. Electronics: assembly (overview guide)|3. 4. Electronics: assembly (overview guide)]]
 
-[[3. 5. Electronics: verification and setup|3. 5. Electronics: verification and setup]
+[[3. 5. Electronics: verification and setup|3. 5. Electronics: verification and setup]]
 
 [[3. 6. Electronics: electronics, optical extensiometry and low level Arduino firmware ‐ notes for future instrument revisions and future accessories|3. 6. Electronics: electronics, optical extensiometry and low level Arduino firmware ‐ notes for future instrument revisions and future accessories]]
 
