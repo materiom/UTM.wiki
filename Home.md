@@ -48,9 +48,14 @@
 
 [[3. 3. Electronics: bill of materials and ordering parts|3. 3. Electronics: bill of materials and ordering parts]]
 
-xxx Assembly notes
-xxx Electronics verification and setup guide
-xxx 
+[[3. 4. Electronics: assembly (overview guide)|3. 4. Electronics: assembly (overview guide)]]
+
+[[3. 5. Electronics: verification and setup|3. 5. Electronics: verification and setup]
+
+[[3. 6. Electronics: electronics, optical extensiometry and low level Arduino firmware ‐ notes for future instrument revisions and future accessories|3. 6. Electronics: electronics, optical extensiometry and low level Arduino firmware ‐ notes for future instrument revisions and future accessories]]
+
+
+ 
 
 
   3. [[Control System| Control-System]]
