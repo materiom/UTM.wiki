@@ -12,7 +12,7 @@ Methodology is akin to other verification standards (i.e. published by standards
 
 NB: A very good overview of other tests may be found in this manufacturers website [here](https://www.instron.com/en/resources/test-types/tensile-test)
 
-##Sample choice: 
+## Sample choice: 
 
 1. Parafilm "M"
 Available globally [wikipedia page](https://en.wikipedia.org/wiki/Parafilm) ~8.00 for 50mm x 5M = 450 samples 
@@ -22,11 +22,11 @@ Chosen as it is very extensible.
 Available globally ([manufacturers website](https://www.3m.co.uk/3M/en_GB/scotch-eu/products/catalog/?N=5002385+8709316+8709380+8710660+8711729+8725045+8736247+8737867+3290688879&rt=rud)) ~£2.50 for 19mm x 25M = 250 samples
 Chosen as it has a stress and strain to failure akin to many packaging materials.
 
-##Testing conditions:
+## Testing conditions:
 UTM test conditions: 
 
 
-##Results: 
+## Results: 
 
 For comparison to your data exemplar results are found below, with links to original datafiles.
 
@@ -34,13 +34,13 @@ The range of the
 
 # Compression Testing
 
-##Sample choice: 
+## Sample choice: 
 
-##Testing conditions:
+## Testing conditions:
 
 Insert image of spring mounting 
 
-##Results: 
+## Results: 
 
 For comparison to your data exemplar results are found below, with links to original datafiles.
 
