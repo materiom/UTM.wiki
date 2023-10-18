@@ -27,15 +27,22 @@ These can be re-used, but won't fail and so more useful for checking the lineari
 
 ## Testing conditions:
 
+For film-based samples we have used dogbone shaped samples, with a gage length of 12 mm and width of 2 mm. Thickness was determined by a digital micrometer (note not a calliper).
+
 Samples are mounted using standard tensile grips.
 
 Testing example
+
+0.1 mm.s-1 extension rate
 
 ## Results: 
 
 For comparison to your data exemplar results are found below, with links to original datafiles.
 
-The range of the 
+Please also see a link to data obtained from a commercial instrument on the same batch of samples for comparison. 
+insert link to excel spreadsheet
+Parafilm
+3M Scotch GiftWrap Satin Tape
 
 # Compression Testing
 
