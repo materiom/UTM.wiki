@@ -34,7 +34,39 @@ The range of the
 
 # Compression Testing
 
+NB: A very good overview of other tests may be found in this manufacturers website [here](https://www.instron.com/en/resources/test-types/compression-test)
+
 ## Sample choice: 
+
+For compression testing we propose the use of metal springs, which will provide a linear response to compression strain vs stress once they are under load. This allows you to check for linearity through all the motion of drive.  
+
+Standard springs are somewhat harder to obtain than tensile test samples, and therefore the cost associated is a bit higher, however, they are akin to using a standard weight to calibrate the load cells, once purchased they can be stored and reused indefintely. The added advantage is they are already supplied with specifications that you can compare to. Here are some examples that have been used and rational for them: 
+
+
+
+CL19x38 - a compression spring that covers the 50kg load cell range with a relatively low spring rate (modulus) whilst having an acceptable aspect ratio (not being excessively taller than wide). Probably comparable to a stiff foam or gel sample (33.3N/mm)
+
+CXF38x64 - a heavy duty and similarly acceptable aspect ratio compression spring that permits up to 750kg with a large load cell, whilst having a hopefully reasonable diameter vs the UTM's platterns (40mm).
+
+
+
+T33260 - the highest load extension spring they offer off the shelf (and the shortest/least extensible of the options at this load condition)
+
+E7708250 - a extension spring with a spring rate probably similar to stretchy packaging (3N/mm)
+
+
+Below are purchased from [Spring Masters UK](https://www.springmasters.com/)
+
+CL19x38 : £2.15 Compression spring, 33.3N/mm and a max load of ~50kg. Something similar to compressing a stiff foam, and covers the full range of the 50kg load cell.
+
+1x CXF38x64 : £9.29 Compression spring, 487N/mm and a max load of ~750kg. Emulates a controlled crush test and is appropriate for the 1000kg load cell whilst having a hopefully reasonable diameter vs the UTM's platterns (40mm).
+
+1x T33260 : £8.37 Extension spring, 79.5N/mm - the highest load extension spring offered off the shelf from what I can find (1900N after a maximum 24mm of movement)
+
+1x T33340 : £11.15 Extension spring, 3.18N/mm emulating a prospective packaging material and capable of being stretched to the full travel of any UTM range. 
+
+
+
 
 ## Testing conditions:
 
