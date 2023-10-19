@@ -63,15 +63,24 @@ Load cells operate be converting strain in a flexible resistance unit (strain ga
 
 ## Zero Offset
 
+  - Install the load cell and ensure that the relevant testing grips are attached.
+  - With no load applied to the grips or load cell take note of the `bits` value in the UTM front panel under `Load (abs.)`. You can change the units displayed by clicking on the units text in the value display at the bottom of the window.
+  - Switch to the `Settings` tab and enter the `bits` value that you noted down in the `Zero-offset` input box.
+  - This zero value will be now be automatically subtracted from all readings of the load cell.
+
+  - Note
+    - The load cell bits value will fluctuate, sometimes very quickly. It will also drift overtime as the electronics warm up after being switched on. It is recommended that you turn on the UTM for 15minutes before conducting this zeroing procedure.
+
 
 ## Load linearity (bits to kN conversion)
 
+  - Need: a mass of known amount (eg. 5kg/10kg cast iron weights or some buckets of water of known volume). Ensure this mass is within 70% of the load cell capacity.
+  - After the load cell and grips have been installed and the load cell zero procedure has been completed hang the weight on the upper grip. How this is done is entirely based on what size the weight is and whether it has any holes/handles etc. Once the weight is hanging still and is not resting on any other part of the UTM, take note of the `bits` value in the UTM front panel under `Load (abs.)`. You can change the units displayed by clicking on the units text in the value display at the bottom of the window.
+  - Enter both bits values and mass values in the linked spreadsheet
+  - The spreadsheet will calculate the linearity value for you to enter in the `Linear Factor` box in the `Settings` tab.
 
 
 
 
 
 
-
-
-# <strike>Video Strain Measurement / DIC</strike> TODO in UTM v2?
