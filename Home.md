@@ -83,3 +83,7 @@ The Universal Testing machine is designed to test mechanical properties of mater
 One key area is electrically associated hazards. The instrument is powered via a off-the shelf low voltage "trailing" power supply, mitigating the requirement to work with mains electricity directly, and the instrument itself does not contain any high voltage sources. This power supply should be PAT tested / safety inspected before use and at regular intervals. The risk of fire from faulty / short circuited instrument electronics is abated by a liberal use of fuses and inherent over-current protection in the trailing power supply, however final responsibility falls with the person building the instrument and the user to have sufficient knowledge to safely build and operate the instrument. Some electronics will generate heat in use, but should not be sufficient to present burn hazards.
 
 A second key area is entrapment/crush injuries. Whilst the instrument moves slowly, the high forces the instrument can develop presents a hazard. The use of the suggested guards and interlocks is strongly recommended, as well as use of the emergency stop button to isolate the instrument prior to moving mechanical parts or exchanging samples. Obvious precautions such as keeping fingers and clothing away from the instrument whilst in motion should be observed. Damage may also occur to the instrument from foreign objects in/dropped into the instrument. 
+
+# Licence - KEY INFORMATION AND USE AGREEMENT
+
+:warning: FOR MATERIOM TO ELABORATE
