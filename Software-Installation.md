@@ -101,4 +101,15 @@ git clone https://github.com/materiom/UTM.git
     - ZeroMQ can also complain if it is incorrectly installed for the ARM chips on the Raspberry Pi.
     - These last two help points need expanding as we attempt to install the software on more and more Raspberry Pis 
 
+## 7. Arduino Code Installation on Arduino Pro Micro
 
+  - Use the Arduino IDE application to upload code
+  - Choose the Arduino Leonardo board (not Leonardo Eth.) to upload sketches (.ino files) to the Arduino Pro Micro
+  - Make sure the entire UTM PCB is powered up before connecting the Arduino and Raspberry Pi with a USB cable.
+  - Check that the Arduino board is correctly detected in the Arduino IDE software.
+  - Click on VERTIFY to check the Arduino code is valid before uploading.
+  - Click on UPLOAD to upload the code from the IDE to the Arduino.
+  - Open the serial monitor in the IDE.
+  - Use the UTM software to operate either the motor or LED lights (if available).
+  - Check to see if data is printed out and it changing within the Arduino Serial Monitor.
+  - If all is ok, you can disconnect the Arduino and Raspberry Pi USB cable. All communications take place via the i2c data lines connected to the Pi GPIO pins.
