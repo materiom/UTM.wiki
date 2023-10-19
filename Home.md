@@ -16,6 +16,8 @@ Please see the overview below for an appreciation of the instrument, the design 
 
 Note that at the current time of writing, this is a V1 instrument. The instrument design is subject to improvement. Whilst a functioning instrument can be built with the information outlined here, this Wiki details recommended alterations for a V2 instrument.
 
+Prior to considering build of an instrument, the wiki should be reviewed to fully familiarise yourself with both the requirements of building an instrument, and the recommended alterations at the current stage of development.
+
 
 
 # Contents
