@@ -8,6 +8,16 @@
 
 # UTM
 
+Welcome to the Wiki for the open source "UTM" (Universal Testing Machine) developed by Materiom and the University of Sheffield.
+
+This instrument is designed to be built with modest mechanical / electrical knowledge and tooling access, whilst being a highly capable instrument.
+
+Please see the overview below for an appreciation of the instrument, the design rationale and the instrument capabilities.
+
+Note that at the current time of writing, this is a V1 instrument. The instrument design is subject to improvement. Whilst a functioning instrument can be built with the information outlined here, this Wiki details recommended alterations for a V2 instrument.
+
+
+
 # Contents
 
 [[1. 1. Overview: instrument features and design rationale|1. 1. Overview: instrument features and design rationale]]
