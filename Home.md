@@ -88,7 +88,7 @@ A second key area is entrapment/crush injuries. Whilst the instrument moves slow
 
 Note that it is also possible to cause damage to the instrument, in particular from foreign objects in/dropped into the instrument, or clashes between the instrument static and moving parts, which are noted later in this Wiki (e.g. Step 2. 9. 3. 5). Improper calibration / operation of load cells, particularly on compression tests, also has the potential to subject the instrument to excessive force levels and cause damage. Aspects of instrument operation also require particular user attention to detail, specifically when interchanging gas springs between a compression and tensile test.
 
-DISCLAIMERS ABOUT THE ACCURACY OF THE RESULTS AND RELINQUISHING RESPONSIBILITY FOR ANY DECISIONS MADE FROM DATA ARISING FROM THE MACHINE.
+:warning: DISCLAIMERS ABOUT THE ACCURACY OF THE RESULTS AND RELINQUISHING RESPONSIBILITY FOR ANY DECISIONS MADE FROM DATA ARISING FROM THE MACHINE.
 
 # Licence - KEY INFORMATION AND USE AGREEMENT
 
