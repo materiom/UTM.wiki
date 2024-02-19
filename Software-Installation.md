@@ -23,11 +23,11 @@
   - Use Raspberry Pi Imager ([download here](https://www.raspberrypi.com/software/)) to select an operating system and flash the SD card
   - Click on "Choose OS"
 
-<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/pi_imager_window.png?raw=true" style="max-width:500;margin:auto">
+<img src="https://github.com/materiom/UTM/blob/main/Docs/Doc%20images/Software%20-%20setup/pi_imager_window.png?raw=true" style="max-width:500;margin:auto">
 
   - Select "Raspberry Pi OS (other)" and choose Raspbian Bullseye 64 bit (not Lite as it doesn't include the main desktop environment needed to display the UTM software) (Jessie, Buster or any newer OS versions have not been tested). 32 bit OS has not been tested
 
-<img src="https://github.com/materiom/UTM/blob/main/docs/doc%20images/pi_imager_os_select.png?raw=true" style="max-width:500;margin:auto">
+<img src="https://github.com/materiom/UTM/blob/main/Docs/Doc%20images/Software%20-%20setup/pi_imager_os_select.png?raw=true" style="max-width:500;margin:auto">
 
   - Put the SD card into the computer that you are running Raspberry Pi Imager on, select it and begin to flash the SD card. This process can take up to an hour but is typically completed within 10 minutes on modern laptops/desktops.
   - Once the flashing process has finished, eject the SD card and insert it into the Raspberry Pi.
