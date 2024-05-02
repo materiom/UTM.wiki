@@ -1,10 +1,10 @@
 # Installation Steps
 
-  1. Install an operating system on the Raspberry Pi
-  2. Configure the Raspberry Pi
-  3. Install a database on the Raspberry Pi
-  4. Download the UTM source code form Github
-  5. Install the Python control subsystem
+  1. Install an operating system on the Raspberry Pi - (Raspbian Recommended)
+  2. Configure the Raspberry Pi OS
+  3. Install a database (MongoDB) on the Raspberry Pi
+  4. Download the UTM source code from Github
+  5. Install the Python control subsystem - (Python > 3.10)
   6. Install the Node.js GUI subsystem
   7. Install and run the Arduino microcontroller code
   8. Troubleshooting and FAQ
@@ -13,13 +13,13 @@
 
   - Raspberry Pi 4B - 4/8GB RAM models
   - Micro-SD Card (Class 10) 32-64GB
-  - Wired or Wireless Network connection
+  - Wired or Wireless Network connection to update software and access Github
   - Laptop or Desktop PC running Windows 10/11 or Mac OS. If you only have access to a linux system all of these steps should still work but will not be supported by this guide.
   - Micro SD Card reader or card reader USB dongle.
   
 
 ## 1. Install the operating system
-  - Use a class 10 SD card (minimum 32GB, preferably > 64GB depending on how heavily used the UTM machine will be)
+  - Use a class 10 SD card (minimum 32GB, preferably > 64GB depending on how heavily used the UTM machine will be and how much data it will generate)
   - Use Raspberry Pi Imager ([download here](https://www.raspberrypi.com/software/)) to select an operating system and flash the SD card
   - Click on "Choose OS"
 
@@ -107,9 +107,9 @@ git clone https://github.com/materiom/UTM.git
   - Choose the Arduino Leonardo board (not Leonardo Eth.) to upload sketches (.ino files) to the Arduino Pro Micro
   - Make sure the entire UTM PCB is powered up before connecting the Arduino and Raspberry Pi with a USB cable.
   - Check that the Arduino board is correctly detected in the Arduino IDE software.
-  - Click on VERTIFY to check the Arduino code is valid before uploading.
-  - Click on UPLOAD to upload the code from the IDE to the Arduino.
+  - Click on [VERIFY] to check the Arduino code is valid before uploading.
+  - Click on [UPLOAD] to upload the code from the IDE to the Arduino.
   - Open the serial monitor in the IDE.
   - Use the UTM software to operate either the motor or LED lights (if available).
   - Check to see if data is printed out and it changing within the Arduino Serial Monitor.
-  - If all is ok, you can disconnect the Arduino and Raspberry Pi USB cable. All communications take place via the i2c data lines connected to the Pi GPIO pins.
+  - If all is ok, you can disconnect the Arduino and Raspberry Pi from the micro-USB cable. All communications take place via the I<sup>2</sup>C data lines connected to the Pi GPIO pins.
