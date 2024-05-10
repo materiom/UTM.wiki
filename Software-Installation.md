@@ -1,18 +1,19 @@
-# Installation Steps
+# Installation Steps Overview
 
-  1. Install an operating system on the Raspberry Pi - (Raspbian Recommended)
+  1. Install an operating system on the Raspberry Pi - (Raspbian Bookworm 64bit Recommended as of 2024)
   2. Configure the Raspberry Pi OS
-  3. Install a database (MongoDB) on the Raspberry Pi
+  3. Install a MongoDB on the Raspberry Pi
   4. Download the UTM source code from Github
-  5. Install the Python control subsystem - (Python > 3.10)
-  6. Install the Node.js GUI subsystem
+  5. Install the Python control subsystem - (Python >3.11.0)
+  6. Install the Node.js GUI subsystem - Nodejs, NPM and Electron
   7. Install and run the Arduino microcontroller code
   8. Troubleshooting and FAQ
 
 # Requirements
 
   - Raspberry Pi 4B - 4/8GB RAM models
-  - Micro-SD Card (Class 10) 32-64GB
+    - Raspberry Pi 5 has also been tested for the 2nd Gen UTM.
+  - Micro-SD Card (Class 10) 32-128GB
   - Wired or Wireless Network connection to update software and access Github
   - Laptop or Desktop PC running Windows 10/11 or Mac OS. If you only have access to a linux system all of these steps should still work but will not be supported by this guide.
   - Micro SD Card reader or card reader USB dongle.
@@ -25,7 +26,7 @@
 
 <img src="https://github.com/materiom/UTM/blob/main/Docs/Doc%20images/Software%20-%20setup/pi_imager_window.png?raw=true" style="max-width:500;margin:auto">
 
-  - Select "Raspberry Pi OS (other)" and choose Raspbian Bullseye 64 bit (not Lite as it doesn't include the main desktop environment needed to display the UTM software) (Jessie, Buster or any newer OS versions have not been tested). 32 bit OS has not been tested
+  - Select "Raspberry Pi OS (other)" and choose Raspbian Bookworm 64 bit (not Lite as it doesn't include the main desktop environment needed to display the UTM software) (Bullseye will also work but Jessie, Buster or any older OS versions have not been tested). 32 bit OS has not been tested.
 
 <img src="https://github.com/materiom/UTM/blob/main/Docs/Doc%20images/Software%20-%20setup/pi_imager_os_select.png?raw=true" style="max-width:500;margin:auto">
 
